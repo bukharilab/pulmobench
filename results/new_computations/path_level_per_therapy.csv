@@ -1,0 +1,76 @@
+graph,therapy,disease,has_targets,evaluable,paths,spec_paths,edges,sourced_edges,indep_paths,R,S,P,I,ready,why_ne
+PulmoKG,bosentan,PAH,True,True,2.0,2.0,6.0,0.0,0.0,True,True,False,False,False,
+PulmoKG,ambrisentan,PAH,True,True,2.0,1.0,6.0,0.0,0.0,True,True,False,False,False,
+PulmoKG,macitentan,PAH,True,True,2.0,2.0,6.0,0.0,0.0,True,True,False,False,False,
+PulmoKG,sildenafil,PAH,True,True,1.0,1.0,2.0,0.0,0.0,True,True,False,False,False,
+PulmoKG,tadalafil,PAH,True,True,1.0,1.0,2.0,0.0,0.0,True,True,False,False,False,
+PulmoKG,riociguat,PAH,True,True,3.0,2.0,6.0,0.0,0.0,True,True,False,False,False,
+PulmoKG,epoprostenol,PAH,True,True,1.0,1.0,4.0,0.0,0.0,True,True,False,False,False,
+PulmoKG,treprostinil,PAH,True,True,1.0,1.0,4.0,0.0,0.0,True,True,False,False,False,
+PulmoKG,iloprost,PAH,True,True,1.0,1.0,4.0,0.0,0.0,True,True,False,False,False,
+PulmoKG,selexipag,PAH,True,True,1.0,1.0,4.0,0.0,0.0,True,True,False,False,False,
+PulmoKG,sotatercept,PAH,True,True,1.0,1.0,2.0,0.0,0.0,True,True,False,False,False,
+PulmoKG,imatinib,PAH,True,True,4.0,3.0,8.0,0.0,0.0,True,True,False,False,False,
+PulmoKG,seralutinib,PAH,True,True,4.0,4.0,8.0,0.0,0.0,True,True,False,False,False,
+PulmoKG,pirfenidone,IPF,False,True,0.0,0.0,0.0,0.0,0.0,False,,False,False,False,
+PulmoKG,nintedanib,IPF,True,True,9.0,8.0,18.0,0.0,0.0,True,True,False,False,False,
+PrimeKG,bosentan,PAH,True,True,0.0,0.0,0.0,0.0,,False,False,False,,False,
+PrimeKG,ambrisentan,PAH,True,True,0.0,0.0,0.0,0.0,,False,False,False,,False,
+PrimeKG,macitentan,PAH,True,True,0.0,0.0,0.0,0.0,,False,False,False,,False,
+PrimeKG,sildenafil,PAH,True,True,0.0,0.0,0.0,0.0,,False,False,False,,False,
+PrimeKG,tadalafil,PAH,True,True,0.0,0.0,0.0,0.0,,False,False,False,,False,
+PrimeKG,riociguat,PAH,True,True,0.0,0.0,0.0,0.0,,False,False,False,,False,
+PrimeKG,epoprostenol,PAH,True,True,0.0,0.0,0.0,0.0,,False,False,False,,False,
+PrimeKG,treprostinil,PAH,True,True,0.0,0.0,0.0,0.0,,False,False,False,,False,
+PrimeKG,iloprost,PAH,True,True,0.0,0.0,0.0,0.0,,False,False,False,,False,
+PrimeKG,selexipag,PAH,True,True,0.0,0.0,0.0,0.0,,False,False,False,,False,
+PrimeKG,sotatercept,PAH,True,True,0.0,0.0,0.0,0.0,,False,False,False,,False,
+PrimeKG,imatinib,PAH,True,True,0.0,0.0,0.0,0.0,,False,False,False,,False,
+PrimeKG,seralutinib,PAH,True,False,,,,,,,,,,,drug absent
+PrimeKG,pirfenidone,IPF,False,True,0.0,0.0,0.0,0.0,,False,,False,,False,
+PrimeKG,nintedanib,IPF,True,True,0.0,0.0,0.0,0.0,,False,False,False,,False,
+Hetionet,bosentan,PAH,True,False,,,,,,,,,,,disease absent
+Hetionet,ambrisentan,PAH,True,False,,,,,,,,,,,drug absent
+Hetionet,macitentan,PAH,True,False,,,,,,,,,,,disease absent
+Hetionet,sildenafil,PAH,True,False,,,,,,,,,,,disease absent
+Hetionet,tadalafil,PAH,True,False,,,,,,,,,,,disease absent
+Hetionet,riociguat,PAH,True,False,,,,,,,,,,,drug absent
+Hetionet,epoprostenol,PAH,True,False,,,,,,,,,,,disease absent
+Hetionet,treprostinil,PAH,True,False,,,,,,,,,,,disease absent
+Hetionet,iloprost,PAH,True,False,,,,,,,,,,,disease absent
+Hetionet,selexipag,PAH,True,False,,,,,,,,,,,drug absent
+Hetionet,sotatercept,PAH,True,False,,,,,,,,,,,drug absent
+Hetionet,imatinib,PAH,True,False,,,,,,,,,,,disease absent
+Hetionet,seralutinib,PAH,True,False,,,,,,,,,,,drug absent
+Hetionet,pirfenidone,IPF,False,False,,,,,,,,,,,drug absent
+Hetionet,nintedanib,IPF,True,False,,,,,,,,,,,drug absent
+DRKG,bosentan,PAH,True,False,,,,,,,,,,,disease absent
+DRKG,ambrisentan,PAH,True,False,,,,,,,,,,,disease absent
+DRKG,macitentan,PAH,True,False,,,,,,,,,,,disease absent
+DRKG,sildenafil,PAH,True,False,,,,,,,,,,,disease absent
+DRKG,tadalafil,PAH,True,False,,,,,,,,,,,disease absent
+DRKG,riociguat,PAH,True,False,,,,,,,,,,,disease absent
+DRKG,epoprostenol,PAH,True,False,,,,,,,,,,,disease absent
+DRKG,treprostinil,PAH,True,False,,,,,,,,,,,disease absent
+DRKG,iloprost,PAH,True,False,,,,,,,,,,,disease absent
+DRKG,selexipag,PAH,True,False,,,,,,,,,,,disease absent
+DRKG,sotatercept,PAH,True,False,,,,,,,,,,,drug absent
+DRKG,imatinib,PAH,True,False,,,,,,,,,,,disease absent
+DRKG,seralutinib,PAH,True,False,,,,,,,,,,,drug absent
+DRKG,pirfenidone,IPF,False,True,1.0,0.0,2.0,2.0,,True,,True,,False,
+DRKG,nintedanib,IPF,True,True,3.0,0.0,6.0,6.0,,True,False,True,,False,
+BioKG,bosentan,PAH,True,True,0.0,0.0,0.0,0.0,,False,False,False,,False,
+BioKG,ambrisentan,PAH,True,True,0.0,0.0,0.0,0.0,,False,False,False,,False,
+BioKG,macitentan,PAH,True,True,0.0,0.0,0.0,0.0,,False,False,False,,False,
+BioKG,sildenafil,PAH,True,True,0.0,0.0,0.0,0.0,,False,False,False,,False,
+BioKG,tadalafil,PAH,True,True,0.0,0.0,0.0,0.0,,False,False,False,,False,
+BioKG,riociguat,PAH,True,True,0.0,0.0,0.0,0.0,,False,False,False,,False,
+BioKG,epoprostenol,PAH,True,True,0.0,0.0,0.0,0.0,,False,False,False,,False,
+BioKG,treprostinil,PAH,True,True,0.0,0.0,0.0,0.0,,False,False,False,,False,
+BioKG,iloprost,PAH,True,True,0.0,0.0,0.0,0.0,,False,False,False,,False,
+BioKG,selexipag,PAH,True,True,0.0,0.0,0.0,0.0,,False,False,False,,False,
+BioKG,sotatercept,PAH,True,True,0.0,0.0,0.0,0.0,,False,False,False,,False,
+BioKG,imatinib,PAH,True,True,0.0,0.0,0.0,0.0,,False,False,False,,False,
+BioKG,seralutinib,PAH,True,False,,,,,,,,,,,drug absent
+BioKG,pirfenidone,IPF,False,True,0.0,0.0,0.0,0.0,,False,,False,,False,
+BioKG,nintedanib,IPF,True,True,0.0,0.0,0.0,0.0,,False,False,False,,False,

@@ -1,0 +1,416 @@
+graph	kind	panel_assertion	canonical_entity	canonical_id	graph_id	route	status	deprecated_id	approximate	label_based	manual_review	confidence	reason
+PulmoKG	disease	PB-D-PAH	pulmonary arterial hypertension	MONDO_0015924	MONDO_0015924	exact_id	mapped	False	False	False	False	high	
+PulmoKG	disease_subtype	PB-S-PAH-01	idiopathic pulmonary arterial hypertension	MONDO_0001999	MONDO_0001999	exact_id	mapped	False	False	False	False	high	
+PulmoKG	disease_subtype	PB-S-PAH-02	heritable pulmonary arterial hypertension	MONDO_0017148	MONDO_0017148	exact_id	mapped	False	False	False	False	high	
+PulmoKG	disease_subtype	PB-S-PAH-03	drug- or toxin-induced pulmonary arterial hypertension	MONDO_0017149	MONDO_0017149	exact_id	mapped	False	False	False	False	high	
+PulmoKG	disease_subtype	PB-S-PAH-04	pulmonary arterial hypertension associated with connective tissue disease	EFO_0009196	EFO_0009196	exact_id	mapped	False	False	False	False	high	
+PulmoKG	disease_subtype	PB-S-PAH-05	pulmonary arterial hypertension associated with congenital heart disease	EFO_0009054	EFO_0009054	exact_id	mapped	False	False	False	False	high	
+PulmoKG	disease_subtype	PB-S-PAH-06	pulmonary arterial hypertension associated with HIV infection	EFO_0009194	EFO_0009194	exact_id	mapped	False	False	False	False	high	
+PulmoKG	disease_subtype	PB-S-PAH-07	pulmonary arterial hypertension associated with portal hypertension	EFO_0009197	EFO_0009197	exact_id	mapped	False	False	False	False	high	
+PulmoKG	disease_subtype	PB-S-PAH-08	pulmonary arterial hypertension associated with schistosomiasis	EFO_0009198	EFO_0009198	exact_id	mapped	False	False	False	False	high	
+PulmoKG	disease_subtype	PB-S-PAH-09	pulmonary arterial hypertension associated with chronic hemolytic anemia	EFO_0009195	EFO_0009195	exact_id	mapped	False	False	False	False	high	
+PulmoKG	disease	PB-D-IPF	idiopathic pulmonary fibrosis	MONDO_0800504	EFO_0000768	panel_id	mapped	False	False	False	False	high	
+PulmoKG	drug	PB-T-001	bosentan	CHEMBL957	CHEMBL957	exact_id	mapped	False	False	False	False	high	
+PulmoKG	drug	PB-T-002	ambrisentan	CHEMBL1111	CHEMBL1111	exact_id	mapped	False	False	False	False	high	
+PulmoKG	drug	PB-T-003	macitentan	CHEMBL2103873	CHEMBL2103873	exact_id	mapped	False	False	False	False	high	
+PulmoKG	drug	PB-T-004	sildenafil	CHEMBL192	CHEMBL192	exact_id	mapped	False	False	False	False	high	
+PulmoKG	drug	PB-T-005	tadalafil	CHEMBL779	CHEMBL779	exact_id	mapped	False	False	False	False	high	
+PulmoKG	drug	PB-T-006	riociguat	CHEMBL2107834	CHEMBL2107834	exact_id	mapped	False	False	False	False	high	
+PulmoKG	drug	PB-T-007	epoprostenol	CHEMBL1139	CHEMBL1139	exact_id	mapped	False	False	False	False	high	
+PulmoKG	drug	PB-T-008	treprostinil	CHEMBL1237119	CHEMBL1237119	exact_id	mapped	False	False	False	False	high	
+PulmoKG	drug	PB-T-009	iloprost	CHEMBL494	CHEMBL494	exact_id	mapped	False	False	False	False	high	
+PulmoKG	drug	PB-T-010	selexipag	CHEMBL238804	CHEMBL238804	exact_id	mapped	False	False	False	False	high	
+PulmoKG	drug	PB-T-011	sotatercept	CHEMBL1743073	CHEMBL1743073	exact_id	mapped	False	False	False	False	high	
+PulmoKG	drug	PB-T-012	imatinib	CHEMBL941	CHEMBL941	exact_id	mapped	False	False	False	False	high	
+PulmoKG	drug	PB-T-013	seralutinib	CHEMBL4650333	CHEMBL4650333	exact_id	mapped	False	False	False	False	high	
+PulmoKG	drug	PB-T-014	pirfenidone	CHEMBL1256391	CHEMBL1256391	exact_id	mapped	False	False	False	False	high	
+PulmoKG	drug	PB-T-015	nintedanib	CHEMBL502835	CHEMBL502835	exact_id	mapped	False	False	False	False	high	
+PulmoKG	therapy_target		ABL1	ENSG00000097007	ENSG00000097007	exact_id	mapped	False	False	False	False	high	
+PulmoKG	gene	PB-G-002	ACVRL1	ENSG00000139567	ENSG00000139567	exact_id	mapped	False	False	False	False	high	
+PulmoKG	gene	PB-G-012	AQP1	ENSG00000240583	ENSG00000240583	exact_id	mapped	False	False	False	False	high	
+PulmoKG	gene	PB-G-010	ATP13A3	ENSG00000133657	ENSG00000133657	exact_id	mapped	False	False	False	False	high	
+PulmoKG	gene	PB-G-001	BMPR2	ENSG00000204217	ENSG00000204217	exact_id	mapped	False	False	False	False	high	
+PulmoKG	gene	PB-G-005	CAV1	ENSG00000105974	ENSG00000105974	exact_id	mapped	False	False	False	False	high	
+PulmoKG	gene	PB-G-023	COL1A1	ENSG00000108821	ENSG00000108821	exact_id	mapped	False	False	False	False	high	
+PulmoKG	therapy_target		CSF1R	ENSG00000182578	ENSG00000182578	exact_id	mapped	False	False	False	False	high	
+PulmoKG	therapy_target		EDNRA	ENSG00000151617	ENSG00000151617	exact_id	mapped	False	False	False	False	high	
+PulmoKG	therapy_target		EDNRB	ENSG00000136160	ENSG00000136160	exact_id	mapped	False	False	False	False	high	
+PulmoKG	gene	PB-G-007	EIF2AK4	ENSG00000128829	ENSG00000128829	exact_id	mapped	False	False	False	False	high	
+PulmoKG	gene	PB-G-003	ENG	ENSG00000106991	ENSG00000106991	exact_id	mapped	False	False	False	False	high	
+PulmoKG	therapy_target		FGFR1	ENSG00000077782	ENSG00000077782	exact_id	mapped	False	False	False	False	high	
+PulmoKG	therapy_target		FGFR2	ENSG00000066468	ENSG00000066468	exact_id	mapped	False	False	False	False	high	
+PulmoKG	therapy_target		FGFR3	ENSG00000068078	ENSG00000068078	exact_id	mapped	False	False	False	False	high	
+PulmoKG	therapy_target		FLT1	ENSG00000102755	ENSG00000102755	exact_id	mapped	False	False	False	False	high	
+PulmoKG	therapy_target		FLT4	ENSG00000037280	ENSG00000037280	exact_id	mapped	False	False	False	False	high	
+PulmoKG	gene	PB-G-011	GDF2	ENSG00000263761	ENSG00000263761	exact_id	mapped	False	False	False	False	high	
+PulmoKG	therapy_target		GUCY1A1	ENSG00000164116	ENSG00000164116	exact_id	mapped	False	False	False	False	high	
+PulmoKG	therapy_target		GUCY1B1	ENSG00000061918	ENSG00000061918	exact_id	mapped	False	False	False	False	high	
+PulmoKG	therapy_target		INHBA	ENSG00000122641	ENSG00000122641	exact_id	mapped	False	False	False	False	high	
+PulmoKG	gene	PB-G-006	KCNK3	ENSG00000171303	ENSG00000171303	exact_id	mapped	False	False	False	False	high	
+PulmoKG	therapy_target		KDR	ENSG00000128052	ENSG00000128052	exact_id	mapped	False	False	False	False	high	
+PulmoKG	therapy_target		KIT	ENSG00000157404	ENSG00000157404	exact_id	mapped	False	False	False	False	high	
+PulmoKG	gene	PB-G-022	MMP7	ENSG00000137673	ENSG00000137673	exact_id	mapped	False	False	False	False	high	
+PulmoKG	gene	PB-G-014	MUC5B	ENSG00000117983	ENSG00000117983	exact_id	mapped	False	False	False	False	high	
+PulmoKG	gene	PB-G-018	PARN	ENSG00000140694	ENSG00000140694	exact_id	mapped	False	False	False	False	high	
+PulmoKG	therapy_target		PDE5A	ENSG00000138735	ENSG00000138735	exact_id	mapped	False	False	False	False	high	
+PulmoKG	therapy_target		PDGFRA	ENSG00000134853	ENSG00000134853	exact_id	mapped	False	False	False	False	high	
+PulmoKG	therapy_target		PDGFRB	ENSG00000113721	ENSG00000113721	exact_id	mapped	False	False	False	False	high	
+PulmoKG	therapy_target		PTGIR	ENSG00000160013	ENSG00000160013	exact_id	mapped	False	False	False	False	high	
+PulmoKG	gene	PB-G-017	RTEL1	ENSG00000258366	ENSG00000258366	exact_id	mapped	False	False	False	False	high	
+PulmoKG	gene	PB-G-020	SFTPA2	ENSG00000185303	ENSG00000185303	exact_id	mapped	False	False	False	False	high	
+PulmoKG	gene	PB-G-019	SFTPC	ENSG00000168484	ENSG00000168484	exact_id	mapped	False	False	False	False	high	
+PulmoKG	gene	PB-G-004	SMAD9	ENSG00000120693	ENSG00000120693	exact_id	mapped	False	False	False	False	high	
+PulmoKG	gene	PB-G-013	SMURF1	ENSG00000198742	ENSG00000198742	exact_id	mapped	False	False	False	False	high	
+PulmoKG	gene	PB-G-009	SOX17	ENSG00000164736	ENSG00000164736	exact_id	mapped	False	False	False	False	high	
+PulmoKG	gene	PB-G-008	TBX4	ENSG00000121075	ENSG00000121075	exact_id	mapped	False	False	False	False	high	
+PulmoKG	gene	PB-G-016	TERC	ENSG00000270141	ENSG00000270141	exact_id	mapped	False	False	False	False	high	
+PulmoKG	gene	PB-G-015	TERT	ENSG00000164362	ENSG00000164362	exact_id	mapped	False	False	False	False	high	
+PulmoKG	gene	PB-G-021	TGFB1	ENSG00000105329	ENSG00000105329	exact_id	mapped	False	False	False	False	high	
+PrimeKG	disease	PB-D-PAH	pulmonary arterial hypertension	MONDO_0015924	disease:15924	exact_id	mapped	False	False	False	False	high	
+PrimeKG	disease_subtype	PB-S-PAH-01	idiopathic pulmonary arterial hypertension	MONDO_0001999	disease:17147	panel_id	mapped	True	False	False	False	high	
+PrimeKG	disease_subtype	PB-S-PAH-02	heritable pulmonary arterial hypertension	MONDO_0017148	disease:17148	exact_id	mapped	False	False	False	False	high	
+PrimeKG	disease_subtype	PB-S-PAH-03	drug- or toxin-induced pulmonary arterial hypertension	MONDO_0017149	disease:17149	exact_id	mapped	False	False	False	False	high	
+PrimeKG	disease_subtype	PB-S-PAH-04	pulmonary arterial hypertension associated with connective tissue disease	EFO_0009196	disease:17151	panel_id	mapped	True	False	False	False	high	
+PrimeKG	disease_subtype	PB-S-PAH-05	pulmonary arterial hypertension associated with congenital heart disease	EFO_0009054	disease:17152	panel_id	mapped	True	False	False	False	high	
+PrimeKG	disease_subtype	PB-S-PAH-06	pulmonary arterial hypertension associated with HIV infection	EFO_0009194	disease:17153	panel_id	mapped	True	False	False	False	high	
+PrimeKG	disease_subtype	PB-S-PAH-07	pulmonary arterial hypertension associated with portal hypertension	EFO_0009197	disease:17154	panel_id	mapped	True	False	False	False	high	
+PrimeKG	disease_subtype	PB-S-PAH-08	pulmonary arterial hypertension associated with schistosomiasis	EFO_0009198	disease:17155	panel_id	mapped	True	False	False	False	high	
+PrimeKG	disease_subtype	PB-S-PAH-09	pulmonary arterial hypertension associated with chronic hemolytic anemia	EFO_0009195	disease:17156	panel_id	mapped	True	False	False	False	high	
+PrimeKG	disease	PB-D-IPF	idiopathic pulmonary fibrosis	MONDO_0800504	disease:8345	panel_id	mapped	True	False	False	False	high	
+PrimeKG	drug	PB-T-001	bosentan	CHEMBL957	drug:DB00559	xref	mapped	False	False	False	False	high	
+PrimeKG	drug	PB-T-002	ambrisentan	CHEMBL1111	drug:DB06403	xref	mapped	False	False	False	False	high	
+PrimeKG	drug	PB-T-003	macitentan	CHEMBL2103873	drug:DB08932	xref	mapped	False	False	False	False	high	
+PrimeKG	drug	PB-T-004	sildenafil	CHEMBL192	drug:DB00203	xref	mapped	False	False	False	False	high	
+PrimeKG	drug	PB-T-005	tadalafil	CHEMBL779	drug:DB00820	xref	mapped	False	False	False	False	high	
+PrimeKG	drug	PB-T-006	riociguat	CHEMBL2107834	drug:DB08931	xref	mapped	False	False	False	False	high	
+PrimeKG	drug	PB-T-007	epoprostenol	CHEMBL1139	drug:DB01240	xref	mapped	False	False	False	False	high	
+PrimeKG	drug	PB-T-008	treprostinil	CHEMBL1237119	drug:DB00374	xref	mapped	False	False	False	False	high	
+PrimeKG	drug	PB-T-009	iloprost	CHEMBL494	drug:DB01088	xref	mapped	False	False	False	False	high	
+PrimeKG	drug	PB-T-010	selexipag	CHEMBL238804	drug:DB11362	xref	mapped	False	False	False	False	high	
+PrimeKG	drug	PB-T-011	sotatercept	CHEMBL1743073	drug:DB12118	label	mapped	False	False	True	True	low	
+PrimeKG	drug	PB-T-012	imatinib	CHEMBL941	drug:DB00619	xref	mapped	False	False	False	False	high	
+PrimeKG	drug	PB-T-013	seralutinib	CHEMBL4650333		unmapped	unmapped	False	False	False	False		absent from graph
+PrimeKG	drug	PB-T-014	pirfenidone	CHEMBL1256391	drug:DB04951	xref	mapped	False	False	False	False	high	
+PrimeKG	drug	PB-T-015	nintedanib	CHEMBL502835	drug:DB09079	xref	mapped	False	False	False	False	high	
+PrimeKG	therapy_target		ABL1	ENSG00000097007	gene/protein:25	xref	mapped	False	False	False	False	high	
+PrimeKG	gene	PB-G-002	ACVRL1	ENSG00000139567	gene/protein:94	xref	mapped	False	False	False	False	high	
+PrimeKG	gene	PB-G-012	AQP1	ENSG00000240583	gene/protein:358	xref	mapped	False	False	False	False	high	
+PrimeKG	gene	PB-G-010	ATP13A3	ENSG00000133657	gene/protein:79572	xref	mapped	False	False	False	False	high	
+PrimeKG	gene	PB-G-001	BMPR2	ENSG00000204217	gene/protein:659	xref	mapped	False	False	False	False	high	
+PrimeKG	gene	PB-G-005	CAV1	ENSG00000105974	gene/protein:857	xref	mapped	False	False	False	False	high	
+PrimeKG	gene	PB-G-023	COL1A1	ENSG00000108821	gene/protein:1277	xref	mapped	False	False	False	False	high	
+PrimeKG	therapy_target		CSF1R	ENSG00000182578	gene/protein:1436	xref	mapped	False	False	False	False	high	
+PrimeKG	therapy_target		EDNRA	ENSG00000151617	gene/protein:1909	xref	mapped	False	False	False	False	high	
+PrimeKG	therapy_target		EDNRB	ENSG00000136160	gene/protein:1910	xref	mapped	False	False	False	False	high	
+PrimeKG	gene	PB-G-007	EIF2AK4	ENSG00000128829	gene/protein:440275	xref	mapped	False	False	False	False	high	
+PrimeKG	gene	PB-G-003	ENG	ENSG00000106991	gene/protein:2022	xref	mapped	False	False	False	False	high	
+PrimeKG	therapy_target		FGFR1	ENSG00000077782	gene/protein:2260	xref	mapped	False	False	False	False	high	
+PrimeKG	therapy_target		FGFR2	ENSG00000066468	gene/protein:2263	xref	mapped	False	False	False	False	high	
+PrimeKG	therapy_target		FGFR3	ENSG00000068078	gene/protein:2261	xref	mapped	False	False	False	False	high	
+PrimeKG	therapy_target		FLT1	ENSG00000102755	gene/protein:2321	xref	mapped	False	False	False	False	high	
+PrimeKG	therapy_target		FLT4	ENSG00000037280	gene/protein:2324	xref	mapped	False	False	False	False	high	
+PrimeKG	gene	PB-G-011	GDF2	ENSG00000263761	gene/protein:2658	xref	mapped	False	False	False	False	high	
+PrimeKG	therapy_target		GUCY1A1	ENSG00000164116	gene/protein:2982	xref	mapped	False	False	False	False	high	
+PrimeKG	therapy_target		GUCY1B1	ENSG00000061918	gene/protein:2983	xref	mapped	False	False	False	False	high	
+PrimeKG	therapy_target		INHBA	ENSG00000122641	gene/protein:3624	xref	mapped	False	False	False	False	high	
+PrimeKG	gene	PB-G-006	KCNK3	ENSG00000171303	gene/protein:3777	xref	mapped	False	False	False	False	high	
+PrimeKG	therapy_target		KDR	ENSG00000128052	gene/protein:3791	xref	mapped	False	False	False	False	high	
+PrimeKG	therapy_target		KIT	ENSG00000157404	gene/protein:3815	xref	mapped	False	False	False	False	high	
+PrimeKG	gene	PB-G-022	MMP7	ENSG00000137673	gene/protein:4316	xref	mapped	False	False	False	False	high	
+PrimeKG	gene	PB-G-014	MUC5B	ENSG00000117983	gene/protein:727897	xref	mapped	False	False	False	False	high	
+PrimeKG	gene	PB-G-018	PARN	ENSG00000140694	gene/protein:5073	xref	mapped	False	False	False	False	high	
+PrimeKG	therapy_target		PDE5A	ENSG00000138735	gene/protein:8654	xref	mapped	False	False	False	False	high	
+PrimeKG	therapy_target		PDGFRA	ENSG00000134853	gene/protein:5156	xref	mapped	False	False	False	False	high	
+PrimeKG	therapy_target		PDGFRB	ENSG00000113721	gene/protein:5159	xref	mapped	False	False	False	False	high	
+PrimeKG	therapy_target		PTGIR	ENSG00000160013	gene/protein:5739	xref	mapped	False	False	False	False	high	
+PrimeKG	gene	PB-G-017	RTEL1	ENSG00000258366	gene/protein:51750	xref	mapped	False	False	False	False	high	
+PrimeKG	gene	PB-G-020	SFTPA2	ENSG00000185303	gene/protein:729238	xref	mapped	False	False	False	False	high	
+PrimeKG	gene	PB-G-019	SFTPC	ENSG00000168484	gene/protein:6440	xref	mapped	False	False	False	False	high	
+PrimeKG	gene	PB-G-004	SMAD9	ENSG00000120693	gene/protein:4093	xref	mapped	False	False	False	False	high	
+PrimeKG	gene	PB-G-013	SMURF1	ENSG00000198742	gene/protein:57154	xref	mapped	False	False	False	False	high	
+PrimeKG	gene	PB-G-009	SOX17	ENSG00000164736	gene/protein:64321	xref	mapped	False	False	False	False	high	
+PrimeKG	gene	PB-G-008	TBX4	ENSG00000121075	gene/protein:9496	xref	mapped	False	False	False	False	high	
+PrimeKG	gene	PB-G-016	TERC	ENSG00000270141	gene/protein:7012	xref	mapped	False	False	False	False	high	
+PrimeKG	gene	PB-G-015	TERT	ENSG00000164362	gene/protein:7015	xref	mapped	False	False	False	False	high	
+PrimeKG	gene	PB-G-021	TGFB1	ENSG00000105329	gene/protein:7040	xref	mapped	False	False	False	False	high	
+Hetionet	disease	PB-D-PAH	pulmonary arterial hypertension	MONDO_0015924		unmapped	unmapped	False	False	False	False		no DOID equivalent exists for this concept
+Hetionet	disease_subtype	PB-S-PAH-01	idiopathic pulmonary arterial hypertension	MONDO_0001999		unmapped	unmapped	False	False	False	False		concept absent from graph
+Hetionet	disease_subtype	PB-S-PAH-02	heritable pulmonary arterial hypertension	MONDO_0017148		unmapped	unmapped	False	False	False	False		no DOID equivalent exists for this concept
+Hetionet	disease_subtype	PB-S-PAH-03	drug- or toxin-induced pulmonary arterial hypertension	MONDO_0017149		unmapped	unmapped	False	False	False	False		no DOID equivalent exists for this concept
+Hetionet	disease_subtype	PB-S-PAH-04	pulmonary arterial hypertension associated with connective tissue disease	EFO_0009196		unmapped	unmapped	False	False	False	False		no DOID equivalent exists for this concept
+Hetionet	disease_subtype	PB-S-PAH-05	pulmonary arterial hypertension associated with congenital heart disease	EFO_0009054		unmapped	unmapped	False	False	False	False		no DOID equivalent exists for this concept
+Hetionet	disease_subtype	PB-S-PAH-06	pulmonary arterial hypertension associated with HIV infection	EFO_0009194		unmapped	unmapped	False	False	False	False		no DOID equivalent exists for this concept
+Hetionet	disease_subtype	PB-S-PAH-07	pulmonary arterial hypertension associated with portal hypertension	EFO_0009197		unmapped	unmapped	False	False	False	False		no DOID equivalent exists for this concept
+Hetionet	disease_subtype	PB-S-PAH-08	pulmonary arterial hypertension associated with schistosomiasis	EFO_0009198		unmapped	unmapped	False	False	False	False		no DOID equivalent exists for this concept
+Hetionet	disease_subtype	PB-S-PAH-09	pulmonary arterial hypertension associated with chronic hemolytic anemia	EFO_0009195		unmapped	unmapped	False	False	False	False		no DOID equivalent exists for this concept
+Hetionet	disease	PB-D-IPF	idiopathic pulmonary fibrosis	MONDO_0800504	Disease::DOID:0050156	panel_id	mapped	False	False	False	False	high	
+Hetionet	drug	PB-T-001	bosentan	CHEMBL957	Compound::DB00559	xref	mapped	False	False	False	False	high	
+Hetionet	drug	PB-T-002	ambrisentan	CHEMBL1111		unmapped	unmapped	False	False	False	False		absent from graph
+Hetionet	drug	PB-T-003	macitentan	CHEMBL2103873	Compound::DB08932	xref	mapped	False	False	False	False	high	
+Hetionet	drug	PB-T-004	sildenafil	CHEMBL192	Compound::DB00203	xref	mapped	False	False	False	False	high	
+Hetionet	drug	PB-T-005	tadalafil	CHEMBL779	Compound::DB00820	xref	mapped	False	False	False	False	high	
+Hetionet	drug	PB-T-006	riociguat	CHEMBL2107834		unmapped	unmapped	False	False	False	False		absent from graph
+Hetionet	drug	PB-T-007	epoprostenol	CHEMBL1139	Compound::DB01240	xref	mapped	False	False	False	False	high	
+Hetionet	drug	PB-T-008	treprostinil	CHEMBL1237119	Compound::DB00374	xref	mapped	False	False	False	False	high	
+Hetionet	drug	PB-T-009	iloprost	CHEMBL494	Compound::DB01088	xref	mapped	False	False	False	False	high	
+Hetionet	drug	PB-T-010	selexipag	CHEMBL238804		unmapped	unmapped	False	False	False	False		absent from graph
+Hetionet	drug	PB-T-011	sotatercept	CHEMBL1743073		unmapped	unmapped	False	False	False	False		no DrugBank cross-reference in the reference release and no label match
+Hetionet	drug	PB-T-012	imatinib	CHEMBL941	Compound::DB00619	xref	mapped	False	False	False	False	high	
+Hetionet	drug	PB-T-013	seralutinib	CHEMBL4650333		unmapped	unmapped	False	False	False	False		absent from graph
+Hetionet	drug	PB-T-014	pirfenidone	CHEMBL1256391		unmapped	unmapped	False	False	False	False		absent from graph
+Hetionet	drug	PB-T-015	nintedanib	CHEMBL502835		unmapped	unmapped	False	False	False	False		absent from graph
+Hetionet	therapy_target		ABL1	ENSG00000097007	Gene::25	xref	mapped	False	False	False	False	high	
+Hetionet	gene	PB-G-002	ACVRL1	ENSG00000139567	Gene::94	xref	mapped	False	False	False	False	high	
+Hetionet	gene	PB-G-012	AQP1	ENSG00000240583	Gene::358	xref	mapped	False	False	False	False	high	
+Hetionet	gene	PB-G-010	ATP13A3	ENSG00000133657	Gene::79572	xref	mapped	False	False	False	False	high	
+Hetionet	gene	PB-G-001	BMPR2	ENSG00000204217	Gene::659	xref	mapped	False	False	False	False	high	
+Hetionet	gene	PB-G-005	CAV1	ENSG00000105974	Gene::857	xref	mapped	False	False	False	False	high	
+Hetionet	gene	PB-G-023	COL1A1	ENSG00000108821	Gene::1277	xref	mapped	False	False	False	False	high	
+Hetionet	therapy_target		CSF1R	ENSG00000182578	Gene::1436	xref	mapped	False	False	False	False	high	
+Hetionet	therapy_target		EDNRA	ENSG00000151617	Gene::1909	xref	mapped	False	False	False	False	high	
+Hetionet	therapy_target		EDNRB	ENSG00000136160	Gene::1910	xref	mapped	False	False	False	False	high	
+Hetionet	gene	PB-G-007	EIF2AK4	ENSG00000128829	Gene::440275	xref	mapped	False	False	False	False	high	
+Hetionet	gene	PB-G-003	ENG	ENSG00000106991	Gene::2022	xref	mapped	False	False	False	False	high	
+Hetionet	therapy_target		FGFR1	ENSG00000077782	Gene::2260	xref	mapped	False	False	False	False	high	
+Hetionet	therapy_target		FGFR2	ENSG00000066468	Gene::2263	xref	mapped	False	False	False	False	high	
+Hetionet	therapy_target		FGFR3	ENSG00000068078	Gene::2261	xref	mapped	False	False	False	False	high	
+Hetionet	therapy_target		FLT1	ENSG00000102755	Gene::2321	xref	mapped	False	False	False	False	high	
+Hetionet	therapy_target		FLT4	ENSG00000037280	Gene::2324	xref	mapped	False	False	False	False	high	
+Hetionet	gene	PB-G-011	GDF2	ENSG00000263761	Gene::2658	xref	mapped	False	False	False	False	high	
+Hetionet	therapy_target		GUCY1A1	ENSG00000164116	Gene::2982	xref	mapped	False	False	False	False	high	
+Hetionet	therapy_target		GUCY1B1	ENSG00000061918	Gene::2983	xref	mapped	False	False	False	False	high	
+Hetionet	therapy_target		INHBA	ENSG00000122641	Gene::3624	xref	mapped	False	False	False	False	high	
+Hetionet	gene	PB-G-006	KCNK3	ENSG00000171303	Gene::3777	xref	mapped	False	False	False	False	high	
+Hetionet	therapy_target		KDR	ENSG00000128052	Gene::3791	xref	mapped	False	False	False	False	high	
+Hetionet	therapy_target		KIT	ENSG00000157404	Gene::3815	xref	mapped	False	False	False	False	high	
+Hetionet	gene	PB-G-022	MMP7	ENSG00000137673	Gene::4316	xref	mapped	False	False	False	False	high	
+Hetionet	gene	PB-G-014	MUC5B	ENSG00000117983	Gene::727897	xref	mapped	False	False	False	False	high	
+Hetionet	gene	PB-G-018	PARN	ENSG00000140694	Gene::5073	xref	mapped	False	False	False	False	high	
+Hetionet	therapy_target		PDE5A	ENSG00000138735	Gene::8654	xref	mapped	False	False	False	False	high	
+Hetionet	therapy_target		PDGFRA	ENSG00000134853	Gene::5156	xref	mapped	False	False	False	False	high	
+Hetionet	therapy_target		PDGFRB	ENSG00000113721	Gene::5159	xref	mapped	False	False	False	False	high	
+Hetionet	therapy_target		PTGIR	ENSG00000160013	Gene::5739	xref	mapped	False	False	False	False	high	
+Hetionet	gene	PB-G-017	RTEL1	ENSG00000258366	Gene::51750	xref	mapped	False	False	False	False	high	
+Hetionet	gene	PB-G-020	SFTPA2	ENSG00000185303	Gene::729238	xref	mapped	False	False	False	False	high	
+Hetionet	gene	PB-G-019	SFTPC	ENSG00000168484	Gene::6440	xref	mapped	False	False	False	False	high	
+Hetionet	gene	PB-G-004	SMAD9	ENSG00000120693	Gene::4093	xref	mapped	False	False	False	False	high	
+Hetionet	gene	PB-G-013	SMURF1	ENSG00000198742	Gene::57154	xref	mapped	False	False	False	False	high	
+Hetionet	gene	PB-G-009	SOX17	ENSG00000164736	Gene::64321	xref	mapped	False	False	False	False	high	
+Hetionet	gene	PB-G-008	TBX4	ENSG00000121075	Gene::9496	xref	mapped	False	False	False	False	high	
+Hetionet	gene	PB-G-016	TERC	ENSG00000270141		unmapped	unmapped	False	False	False	False		absent from graph
+Hetionet	gene	PB-G-015	TERT	ENSG00000164362	Gene::7015	xref	mapped	False	False	False	False	high	
+Hetionet	gene	PB-G-021	TGFB1	ENSG00000105329	Gene::7040	xref	mapped	False	False	False	False	high	
+DRKG	disease	PB-D-PAH	pulmonary arterial hypertension	MONDO_0015924		unmapped	unmapped	False	False	False	False		concept absent from graph
+DRKG	disease_subtype	PB-S-PAH-01	idiopathic pulmonary arterial hypertension	MONDO_0001999		unmapped	unmapped	False	False	False	False		no exact MeSH equivalent for this concept
+DRKG	disease_subtype	PB-S-PAH-02	heritable pulmonary arterial hypertension	MONDO_0017148		unmapped	unmapped	False	False	False	False		no exact MeSH equivalent for this concept
+DRKG	disease_subtype	PB-S-PAH-03	drug- or toxin-induced pulmonary arterial hypertension	MONDO_0017149		unmapped	unmapped	False	False	False	False		no exact MeSH equivalent for this concept
+DRKG	disease_subtype	PB-S-PAH-04	pulmonary arterial hypertension associated with connective tissue disease	EFO_0009196		unmapped	unmapped	False	False	False	False		no exact MeSH equivalent for this concept
+DRKG	disease_subtype	PB-S-PAH-05	pulmonary arterial hypertension associated with congenital heart disease	EFO_0009054		unmapped	unmapped	False	False	False	False		no exact MeSH equivalent for this concept
+DRKG	disease_subtype	PB-S-PAH-06	pulmonary arterial hypertension associated with HIV infection	EFO_0009194		unmapped	unmapped	False	False	False	False		no exact MeSH equivalent for this concept
+DRKG	disease_subtype	PB-S-PAH-07	pulmonary arterial hypertension associated with portal hypertension	EFO_0009197		unmapped	unmapped	False	False	False	False		no exact MeSH equivalent for this concept
+DRKG	disease_subtype	PB-S-PAH-08	pulmonary arterial hypertension associated with schistosomiasis	EFO_0009198		unmapped	unmapped	False	False	False	False		no exact MeSH equivalent for this concept
+DRKG	disease_subtype	PB-S-PAH-09	pulmonary arterial hypertension associated with chronic hemolytic anemia	EFO_0009195		unmapped	unmapped	False	False	False	False		no exact MeSH equivalent for this concept
+DRKG	disease	PB-D-IPF	idiopathic pulmonary fibrosis	MONDO_0800504	Disease::MESH:D054990	xref	mapped	False	False	False	False	high	
+DRKG	drug	PB-T-001	bosentan	CHEMBL957	Compound::DB00559	xref	mapped	False	False	False	False	high	
+DRKG	drug	PB-T-002	ambrisentan	CHEMBL1111	Compound::DB06403	xref	mapped	False	False	False	False	high	
+DRKG	drug	PB-T-003	macitentan	CHEMBL2103873	Compound::DB08932	xref	mapped	False	False	False	False	high	
+DRKG	drug	PB-T-004	sildenafil	CHEMBL192	Compound::DB00203	xref	mapped	False	False	False	False	high	
+DRKG	drug	PB-T-005	tadalafil	CHEMBL779	Compound::DB00820	xref	mapped	False	False	False	False	high	
+DRKG	drug	PB-T-006	riociguat	CHEMBL2107834	Compound::DB08931	xref	mapped	False	False	False	False	high	
+DRKG	drug	PB-T-007	epoprostenol	CHEMBL1139	Compound::DB01240	xref	mapped	False	False	False	False	high	
+DRKG	drug	PB-T-008	treprostinil	CHEMBL1237119	Compound::DB00374	xref	mapped	False	False	False	False	high	
+DRKG	drug	PB-T-009	iloprost	CHEMBL494	Compound::DB01088	xref	mapped	False	False	False	False	high	
+DRKG	drug	PB-T-010	selexipag	CHEMBL238804	Compound::DB11362	xref	mapped	False	False	False	False	high	
+DRKG	drug	PB-T-011	sotatercept	CHEMBL1743073		unmapped	unmapped	False	False	False	False		no DrugBank cross-reference in the reference release and no label match
+DRKG	drug	PB-T-012	imatinib	CHEMBL941	Compound::DB00619	xref	mapped	False	False	False	False	high	
+DRKG	drug	PB-T-013	seralutinib	CHEMBL4650333		unmapped	unmapped	False	False	False	False		absent from graph
+DRKG	drug	PB-T-014	pirfenidone	CHEMBL1256391	Compound::DB04951	xref	mapped	False	False	False	False	high	
+DRKG	drug	PB-T-015	nintedanib	CHEMBL502835	Compound::DB09079	xref	mapped	False	False	False	False	high	
+DRKG	therapy_target		ABL1	ENSG00000097007	Gene::25	xref	mapped	False	False	False	False	high	
+DRKG	gene	PB-G-002	ACVRL1	ENSG00000139567	Gene::94	xref	mapped	False	False	False	False	high	
+DRKG	gene	PB-G-012	AQP1	ENSG00000240583	Gene::358	xref	mapped	False	False	False	False	high	
+DRKG	gene	PB-G-010	ATP13A3	ENSG00000133657	Gene::79572	xref	mapped	False	False	False	False	high	
+DRKG	gene	PB-G-001	BMPR2	ENSG00000204217	Gene::659	xref	mapped	False	False	False	False	high	
+DRKG	gene	PB-G-005	CAV1	ENSG00000105974	Gene::857	xref	mapped	False	False	False	False	high	
+DRKG	gene	PB-G-023	COL1A1	ENSG00000108821	Gene::1277	xref	mapped	False	False	False	False	high	
+DRKG	therapy_target		CSF1R	ENSG00000182578	Gene::1436	xref	mapped	False	False	False	False	high	
+DRKG	therapy_target		EDNRA	ENSG00000151617	Gene::1909	xref	mapped	False	False	False	False	high	
+DRKG	therapy_target		EDNRB	ENSG00000136160	Gene::1910	xref	mapped	False	False	False	False	high	
+DRKG	gene	PB-G-007	EIF2AK4	ENSG00000128829	Gene::440275	xref	mapped	False	False	False	False	high	
+DRKG	gene	PB-G-003	ENG	ENSG00000106991	Gene::2022	xref	mapped	False	False	False	False	high	
+DRKG	therapy_target		FGFR1	ENSG00000077782	Gene::2260	xref	mapped	False	False	False	False	high	
+DRKG	therapy_target		FGFR2	ENSG00000066468	Gene::2263	xref	mapped	False	False	False	False	high	
+DRKG	therapy_target		FGFR3	ENSG00000068078	Gene::2261	xref	mapped	False	False	False	False	high	
+DRKG	therapy_target		FLT1	ENSG00000102755	Gene::2321	xref	mapped	False	False	False	False	high	
+DRKG	therapy_target		FLT4	ENSG00000037280	Gene::2324	xref	mapped	False	False	False	False	high	
+DRKG	gene	PB-G-011	GDF2	ENSG00000263761	Gene::2658	xref	mapped	False	False	False	False	high	
+DRKG	therapy_target		GUCY1A1	ENSG00000164116	Gene::2982	xref	mapped	False	False	False	False	high	
+DRKG	therapy_target		GUCY1B1	ENSG00000061918	Gene::2983	xref	mapped	False	False	False	False	high	
+DRKG	therapy_target		INHBA	ENSG00000122641	Gene::3624	xref	mapped	False	False	False	False	high	
+DRKG	gene	PB-G-006	KCNK3	ENSG00000171303	Gene::3777	xref	mapped	False	False	False	False	high	
+DRKG	therapy_target		KDR	ENSG00000128052	Gene::3791	xref	mapped	False	False	False	False	high	
+DRKG	therapy_target		KIT	ENSG00000157404	Gene::3815	xref	mapped	False	False	False	False	high	
+DRKG	gene	PB-G-022	MMP7	ENSG00000137673	Gene::4316	xref	mapped	False	False	False	False	high	
+DRKG	gene	PB-G-014	MUC5B	ENSG00000117983	Gene::727897	xref	mapped	False	False	False	False	high	
+DRKG	gene	PB-G-018	PARN	ENSG00000140694	Gene::5073	xref	mapped	False	False	False	False	high	
+DRKG	therapy_target		PDE5A	ENSG00000138735	Gene::8654	xref	mapped	False	False	False	False	high	
+DRKG	therapy_target		PDGFRA	ENSG00000134853	Gene::5156	xref	mapped	False	False	False	False	high	
+DRKG	therapy_target		PDGFRB	ENSG00000113721	Gene::5159	xref	mapped	False	False	False	False	high	
+DRKG	therapy_target		PTGIR	ENSG00000160013	Gene::5739	xref	mapped	False	False	False	False	high	
+DRKG	gene	PB-G-017	RTEL1	ENSG00000258366	Gene::51750	xref	mapped	False	False	False	False	high	
+DRKG	gene	PB-G-020	SFTPA2	ENSG00000185303	Gene::729238	xref	mapped	False	False	False	False	high	
+DRKG	gene	PB-G-019	SFTPC	ENSG00000168484	Gene::6440	xref	mapped	False	False	False	False	high	
+DRKG	gene	PB-G-004	SMAD9	ENSG00000120693	Gene::4093	xref	mapped	False	False	False	False	high	
+DRKG	gene	PB-G-013	SMURF1	ENSG00000198742	Gene::57154	xref	mapped	False	False	False	False	high	
+DRKG	gene	PB-G-009	SOX17	ENSG00000164736	Gene::64321	xref	mapped	False	False	False	False	high	
+DRKG	gene	PB-G-008	TBX4	ENSG00000121075	Gene::9496	xref	mapped	False	False	False	False	high	
+DRKG	gene	PB-G-016	TERC	ENSG00000270141	Gene::7012	xref	mapped	False	False	False	False	high	
+DRKG	gene	PB-G-015	TERT	ENSG00000164362	Gene::7015	xref	mapped	False	False	False	False	high	
+DRKG	gene	PB-G-021	TGFB1	ENSG00000105329	Gene::7040	xref	mapped	False	False	False	False	high	
+BioKG	disease	PB-D-PAH	pulmonary arterial hypertension	MONDO_0015924	D000081029	xref	mapped	False	False	False	False	high	
+BioKG	disease_subtype	PB-S-PAH-01	idiopathic pulmonary arterial hypertension	MONDO_0001999		unmapped	unmapped	False	False	False	False		no exact MeSH equivalent for this concept
+BioKG	disease_subtype	PB-S-PAH-02	heritable pulmonary arterial hypertension	MONDO_0017148		unmapped	unmapped	False	False	False	False		no exact MeSH equivalent for this concept
+BioKG	disease_subtype	PB-S-PAH-03	drug- or toxin-induced pulmonary arterial hypertension	MONDO_0017149		unmapped	unmapped	False	False	False	False		no exact MeSH equivalent for this concept
+BioKG	disease_subtype	PB-S-PAH-04	pulmonary arterial hypertension associated with connective tissue disease	EFO_0009196		unmapped	unmapped	False	False	False	False		no exact MeSH equivalent for this concept
+BioKG	disease_subtype	PB-S-PAH-05	pulmonary arterial hypertension associated with congenital heart disease	EFO_0009054		unmapped	unmapped	False	False	False	False		no exact MeSH equivalent for this concept
+BioKG	disease_subtype	PB-S-PAH-06	pulmonary arterial hypertension associated with HIV infection	EFO_0009194		unmapped	unmapped	False	False	False	False		no exact MeSH equivalent for this concept
+BioKG	disease_subtype	PB-S-PAH-07	pulmonary arterial hypertension associated with portal hypertension	EFO_0009197		unmapped	unmapped	False	False	False	False		no exact MeSH equivalent for this concept
+BioKG	disease_subtype	PB-S-PAH-08	pulmonary arterial hypertension associated with schistosomiasis	EFO_0009198		unmapped	unmapped	False	False	False	False		no exact MeSH equivalent for this concept
+BioKG	disease_subtype	PB-S-PAH-09	pulmonary arterial hypertension associated with chronic hemolytic anemia	EFO_0009195		unmapped	unmapped	False	False	False	False		no exact MeSH equivalent for this concept
+BioKG	disease	PB-D-IPF	idiopathic pulmonary fibrosis	MONDO_0800504	D054990	xref	mapped	False	False	False	False	high	
+BioKG	drug	PB-T-001	bosentan	CHEMBL957	DB00559	xref	mapped	False	False	False	False	high	
+BioKG	drug	PB-T-002	ambrisentan	CHEMBL1111	DB06403	xref	mapped	False	False	False	False	high	
+BioKG	drug	PB-T-003	macitentan	CHEMBL2103873	DB08932	xref	mapped	False	False	False	False	high	
+BioKG	drug	PB-T-004	sildenafil	CHEMBL192	DB00203	xref	mapped	False	False	False	False	high	
+BioKG	drug	PB-T-005	tadalafil	CHEMBL779	DB00820	xref	mapped	False	False	False	False	high	
+BioKG	drug	PB-T-006	riociguat	CHEMBL2107834	DB08931	xref	mapped	False	False	False	False	high	
+BioKG	drug	PB-T-007	epoprostenol	CHEMBL1139	DB01240	xref	mapped	False	False	False	False	high	
+BioKG	drug	PB-T-008	treprostinil	CHEMBL1237119	DB00374	xref	mapped	False	False	False	False	high	
+BioKG	drug	PB-T-009	iloprost	CHEMBL494	DB01088	xref	mapped	False	False	False	False	high	
+BioKG	drug	PB-T-010	selexipag	CHEMBL238804	DB11362	xref	mapped	False	False	False	False	high	
+BioKG	drug	PB-T-011	sotatercept	CHEMBL1743073	DB12118	label	mapped	False	False	True	True	low	
+BioKG	drug	PB-T-012	imatinib	CHEMBL941	DB00619	xref	mapped	False	False	False	False	high	
+BioKG	drug	PB-T-013	seralutinib	CHEMBL4650333		unmapped	unmapped	False	False	False	False		absent from graph
+BioKG	drug	PB-T-014	pirfenidone	CHEMBL1256391	DB04951	xref	mapped	False	False	False	False	high	
+BioKG	drug	PB-T-015	nintedanib	CHEMBL502835	DB09079	xref	mapped	False	False	False	False	high	
+BioKG	therapy_target		ABL1	ENSG00000097007	P00519	xref	mapped	False	False	False	False	high	
+BioKG	gene	PB-G-002	ACVRL1	ENSG00000139567	P37023	xref	mapped	False	False	False	False	high	
+BioKG	gene	PB-G-012	AQP1	ENSG00000240583	P29972	xref	mapped	False	False	False	False	high	
+BioKG	gene	PB-G-010	ATP13A3	ENSG00000133657		unmapped	unmapped	False	False	False	False		absent from graph
+BioKG	gene	PB-G-001	BMPR2	ENSG00000204217	Q13873	xref	mapped	False	False	False	False	high	
+BioKG	gene	PB-G-005	CAV1	ENSG00000105974	Q03135	xref	mapped	False	False	False	False	high	
+BioKG	gene	PB-G-023	COL1A1	ENSG00000108821	P02452	xref	mapped	False	False	False	False	high	
+BioKG	therapy_target		CSF1R	ENSG00000182578	P07333	xref	mapped	False	False	False	False	high	
+BioKG	therapy_target		EDNRA	ENSG00000151617	P25101	xref	mapped	False	False	False	False	high	
+BioKG	therapy_target		EDNRB	ENSG00000136160	P24530	xref	mapped	False	False	False	False	high	
+BioKG	gene	PB-G-007	EIF2AK4	ENSG00000128829	Q9P2K8	xref	mapped	False	False	False	False	high	
+BioKG	gene	PB-G-003	ENG	ENSG00000106991	P17813	xref	mapped	False	False	False	False	high	
+BioKG	therapy_target		FGFR1	ENSG00000077782	P11362	xref	mapped	False	False	False	False	high	
+BioKG	therapy_target		FGFR2	ENSG00000066468	P21802	xref	mapped	False	False	False	False	high	
+BioKG	therapy_target		FGFR3	ENSG00000068078	P22607	xref	mapped	False	False	False	False	high	
+BioKG	therapy_target		FLT1	ENSG00000102755	P17948	xref	mapped	False	False	False	False	high	
+BioKG	therapy_target		FLT4	ENSG00000037280	P35916	xref	mapped	False	False	False	False	high	
+BioKG	gene	PB-G-011	GDF2	ENSG00000263761	Q9UK05	xref	mapped	False	False	False	False	high	
+BioKG	therapy_target		GUCY1A1	ENSG00000164116	Q02108	xref	mapped	False	False	False	False	high	
+BioKG	therapy_target		GUCY1B1	ENSG00000061918		unmapped	unmapped	False	False	False	False		absent from graph
+BioKG	therapy_target		INHBA	ENSG00000122641	P08476	xref	mapped	False	False	False	False	high	
+BioKG	gene	PB-G-006	KCNK3	ENSG00000171303	O14649	xref	mapped	False	False	False	False	high	
+BioKG	therapy_target		KDR	ENSG00000128052	P35968	xref	mapped	False	False	False	False	high	
+BioKG	therapy_target		KIT	ENSG00000157404	P10721	xref	mapped	False	False	False	False	high	
+BioKG	gene	PB-G-022	MMP7	ENSG00000137673	P09237	xref	mapped	False	False	False	False	high	
+BioKG	gene	PB-G-014	MUC5B	ENSG00000117983	Q9HC84	xref	mapped	False	False	False	False	high	
+BioKG	gene	PB-G-018	PARN	ENSG00000140694	O95453	xref	mapped	False	False	False	False	high	
+BioKG	therapy_target		PDE5A	ENSG00000138735	O76074	xref	mapped	False	False	False	False	high	
+BioKG	therapy_target		PDGFRA	ENSG00000134853	P16234	xref	mapped	False	False	False	False	high	
+BioKG	therapy_target		PDGFRB	ENSG00000113721	P09619	xref	mapped	False	False	False	False	high	
+BioKG	therapy_target		PTGIR	ENSG00000160013	P43119	xref	mapped	False	False	False	False	high	
+BioKG	gene	PB-G-017	RTEL1	ENSG00000258366	Q9NZ71	xref	mapped	False	False	False	False	high	
+BioKG	gene	PB-G-020	SFTPA2	ENSG00000185303	Q8IWL1	xref	mapped	False	False	False	False	high	
+BioKG	gene	PB-G-019	SFTPC	ENSG00000168484	P11686	xref	mapped	False	False	False	False	high	
+BioKG	gene	PB-G-004	SMAD9	ENSG00000120693	O15198	xref	mapped	False	False	False	False	high	
+BioKG	gene	PB-G-013	SMURF1	ENSG00000198742	Q9HCE7	xref	mapped	False	False	False	False	high	
+BioKG	gene	PB-G-009	SOX17	ENSG00000164736	Q9H6I2	xref	mapped	False	False	False	False	high	
+BioKG	gene	PB-G-008	TBX4	ENSG00000121075	P57082	xref	mapped	False	False	False	False	high	
+BioKG	gene	PB-G-016	TERC	ENSG00000270141		unmapped	unmapped	False	False	False	False		no UniProt cross-reference
+BioKG	gene	PB-G-015	TERT	ENSG00000164362	O14746	xref	mapped	False	False	False	False	high	
+BioKG	gene	PB-G-021	TGFB1	ENSG00000105329	P01137	xref	mapped	False	False	False	False	high	
+PulmoKG	extension_disease	PB-X-CF	cystic fibrosis	MONDO_0009061	MONDO_0009061	exact_id	mapped	False	False	False	False	high	
+PulmoKG	extension_drug	PB-X-CF-T01	acetylcysteine	CHEMBL600	CHEMBL600	exact_id	mapped	False	False	False	False	high	
+PulmoKG	extension_drug	PB-X-CF-T02	aztreonam	CHEMBL158	CHEMBL158	exact_id	mapped	False	False	False	False	high	
+PulmoKG	extension_drug	PB-X-CF-T03	deutivacaftor	CHEMBL4297603	CHEMBL4297603	exact_id	mapped	False	False	False	False	high	
+PulmoKG	extension_drug	PB-X-CF-T04	dornase alfa	CHEMBL1201431	CHEMBL1201431	exact_id	mapped	False	False	False	False	high	
+PulmoKG	extension_drug	PB-X-CF-T05	elexacaftor	CHEMBL4298128	CHEMBL4298128	exact_id	mapped	False	False	False	False	high	
+PulmoKG	extension_drug	PB-X-CF-T06	ivacaftor	CHEMBL2010601	CHEMBL2010601	exact_id	mapped	False	False	False	False	high	
+PulmoKG	extension_drug	PB-X-CF-T07	lumacaftor	CHEMBL2103870	CHEMBL2103870	exact_id	mapped	False	False	False	False	high	
+PulmoKG	extension_drug	PB-X-CF-T08	tezacaftor	CHEMBL3544914	CHEMBL3544914	exact_id	mapped	False	False	False	False	high	
+PulmoKG	extension_drug	PB-X-CF-T09	tobramycin	CHEMBL1747	CHEMBL1747	exact_id	mapped	False	False	False	False	high	
+PulmoKG	extension_drug	PB-X-CF-T10	vanzacaftor	CHEMBL5314934	CHEMBL5314934	exact_id	mapped	False	False	False	False	high	
+PulmoKG	extension_disease	PB-X-LAM	lymphangioleiomyomatosis	MONDO_0011705	MONDO_0011705	exact_id	mapped	False	False	False	False	high	
+PulmoKG	extension_drug	PB-X-LAM-T01	sirolimus	CHEMBL413	CHEMBL413	exact_id	mapped	False	False	False	False	high	
+PulmoKG	extension_disease	PB-X-CTEPH	chronic thromboembolic pulmonary hypertension	MONDO_0013024	EFO_0022954	panel_id	mapped	False	False	False	False	high	
+PulmoKG	extension_drug	PB-X-CTEPH-T01	riociguat	CHEMBL2107834	CHEMBL2107834	exact_id	mapped	False	False	False	False	high	
+PulmoKG	extension_disease	PB-X-AATD	alpha 1-antitrypsin deficiency	MONDO_0013282	MONDO_0013282	exact_id	mapped	False	False	False	False	high	
+PrimeKG	extension_disease	PB-X-CF	cystic fibrosis	MONDO_0009061	disease:9061	exact_id	mapped	False	False	False	False	high	
+PrimeKG	extension_drug	PB-X-CF-T01	acetylcysteine	CHEMBL600	drug:DB06151	xref	mapped	False	False	False	False	high	
+PrimeKG	extension_drug	PB-X-CF-T02	aztreonam	CHEMBL158	drug:DB00355	xref	mapped	False	False	False	False	high	
+PrimeKG	extension_drug	PB-X-CF-T03	deutivacaftor	CHEMBL4297603		unmapped	unmapped	False	False	False	False		absent from graph
+PrimeKG	extension_drug	PB-X-CF-T04	dornase alfa	CHEMBL1201431	drug:DB00003	label	mapped	False	False	True	True	low	
+PrimeKG	extension_drug	PB-X-CF-T05	elexacaftor	CHEMBL4298128	drug:DB15444	xref	mapped	False	False	False	False	high	
+PrimeKG	extension_drug	PB-X-CF-T06	ivacaftor	CHEMBL2010601	drug:DB08820	xref	mapped	False	False	False	False	high	
+PrimeKG	extension_drug	PB-X-CF-T07	lumacaftor	CHEMBL2103870	drug:DB09280	xref	mapped	False	False	False	False	high	
+PrimeKG	extension_drug	PB-X-CF-T08	tezacaftor	CHEMBL3544914	drug:DB11712	xref	mapped	False	False	False	False	high	
+PrimeKG	extension_drug	PB-X-CF-T09	tobramycin	CHEMBL1747	drug:DB00684	xref	mapped	False	False	False	False	high	
+PrimeKG	extension_drug	PB-X-CF-T10	vanzacaftor	CHEMBL5314934		unmapped	unmapped	False	False	False	False		absent from graph
+PrimeKG	extension_disease	PB-X-LAM	lymphangioleiomyomatosis	MONDO_0011705	disease:6277_11705	xref	mapped	False	True	False	True	medium	
+PrimeKG	extension_drug	PB-X-LAM-T01	sirolimus	CHEMBL413	drug:DB00877	xref	mapped	False	False	False	False	high	
+PrimeKG	extension_disease	PB-X-CTEPH	chronic thromboembolic pulmonary hypertension	MONDO_0013024	disease:13024	exact_id	mapped	False	False	False	False	high	
+PrimeKG	extension_drug	PB-X-CTEPH-T01	riociguat	CHEMBL2107834	drug:DB08931	xref	mapped	False	False	False	False	high	
+PrimeKG	extension_disease	PB-X-AATD	alpha 1-antitrypsin deficiency	MONDO_0013282	disease:13282	exact_id	mapped	False	False	False	False	high	
+Hetionet	extension_disease	PB-X-CF	cystic fibrosis	MONDO_0009061		unmapped	unmapped	False	False	False	False		concept absent from graph
+Hetionet	extension_drug	PB-X-CF-T01	acetylcysteine	CHEMBL600	Compound::DB06151	xref	mapped	False	False	False	False	high	
+Hetionet	extension_drug	PB-X-CF-T02	aztreonam	CHEMBL158	Compound::DB00355	xref	mapped	False	False	False	False	high	
+Hetionet	extension_drug	PB-X-CF-T03	deutivacaftor	CHEMBL4297603		unmapped	unmapped	False	False	False	False		absent from graph
+Hetionet	extension_drug	PB-X-CF-T04	dornase alfa	CHEMBL1201431		unmapped	unmapped	False	False	False	False		no DrugBank cross-reference in the reference release and no label match
+Hetionet	extension_drug	PB-X-CF-T05	elexacaftor	CHEMBL4298128		unmapped	unmapped	False	False	False	False		absent from graph
+Hetionet	extension_drug	PB-X-CF-T06	ivacaftor	CHEMBL2010601	Compound::DB08820	xref	mapped	False	False	False	False	high	
+Hetionet	extension_drug	PB-X-CF-T07	lumacaftor	CHEMBL2103870		unmapped	unmapped	False	False	False	False		absent from graph
+Hetionet	extension_drug	PB-X-CF-T08	tezacaftor	CHEMBL3544914		unmapped	unmapped	False	False	False	False		absent from graph
+Hetionet	extension_drug	PB-X-CF-T09	tobramycin	CHEMBL1747	Compound::DB00684	xref	mapped	False	False	False	False	high	
+Hetionet	extension_drug	PB-X-CF-T10	vanzacaftor	CHEMBL5314934		unmapped	unmapped	False	False	False	False		absent from graph
+Hetionet	extension_disease	PB-X-LAM	lymphangioleiomyomatosis	MONDO_0011705		unmapped	unmapped	False	False	False	False		no DOID equivalent exists for this concept
+Hetionet	extension_drug	PB-X-LAM-T01	sirolimus	CHEMBL413	Compound::DB00877	xref	mapped	False	False	False	False	high	
+Hetionet	extension_disease	PB-X-CTEPH	chronic thromboembolic pulmonary hypertension	MONDO_0013024		unmapped	unmapped	False	False	False	False		no DOID equivalent exists for this concept
+Hetionet	extension_drug	PB-X-CTEPH-T01	riociguat	CHEMBL2107834		unmapped	unmapped	False	False	False	False		absent from graph
+Hetionet	extension_disease	PB-X-AATD	alpha 1-antitrypsin deficiency	MONDO_0013282		unmapped	unmapped	False	False	False	False		concept absent from graph
+DRKG	extension_disease	PB-X-CF	cystic fibrosis	MONDO_0009061	Disease::MESH:D003550	xref	mapped	False	False	False	False	high	
+DRKG	extension_drug	PB-X-CF-T01	acetylcysteine	CHEMBL600	Compound::DB06151	xref	mapped	False	False	False	False	high	
+DRKG	extension_drug	PB-X-CF-T02	aztreonam	CHEMBL158	Compound::DB00355	xref	mapped	False	False	False	False	high	
+DRKG	extension_drug	PB-X-CF-T03	deutivacaftor	CHEMBL4297603		unmapped	unmapped	False	False	False	False		absent from graph
+DRKG	extension_drug	PB-X-CF-T04	dornase alfa	CHEMBL1201431		unmapped	unmapped	False	False	False	False		no DrugBank cross-reference in the reference release and no label match
+DRKG	extension_drug	PB-X-CF-T05	elexacaftor	CHEMBL4298128	Compound::DB15444	xref	mapped	False	False	False	False	high	
+DRKG	extension_drug	PB-X-CF-T06	ivacaftor	CHEMBL2010601	Compound::DB08820	xref	mapped	False	False	False	False	high	
+DRKG	extension_drug	PB-X-CF-T07	lumacaftor	CHEMBL2103870	Compound::DB09280	xref	mapped	False	False	False	False	high	
+DRKG	extension_drug	PB-X-CF-T08	tezacaftor	CHEMBL3544914	Compound::DB11712	xref	mapped	False	False	False	False	high	
+DRKG	extension_drug	PB-X-CF-T09	tobramycin	CHEMBL1747	Compound::DB00684	xref	mapped	False	False	False	False	high	
+DRKG	extension_drug	PB-X-CF-T10	vanzacaftor	CHEMBL5314934		unmapped	unmapped	False	False	False	False		absent from graph
+DRKG	extension_disease	PB-X-LAM	lymphangioleiomyomatosis	MONDO_0011705	Disease::MESH:D018192	xref	mapped	False	False	False	False	high	
+DRKG	extension_drug	PB-X-LAM-T01	sirolimus	CHEMBL413	Compound::DB00877	xref	mapped	False	False	False	False	high	
+DRKG	extension_disease	PB-X-CTEPH	chronic thromboembolic pulmonary hypertension	MONDO_0013024		unmapped	unmapped	False	False	False	False		no exact MeSH equivalent for this concept
+DRKG	extension_drug	PB-X-CTEPH-T01	riociguat	CHEMBL2107834	Compound::DB08931	xref	mapped	False	False	False	False	high	
+DRKG	extension_disease	PB-X-AATD	alpha 1-antitrypsin deficiency	MONDO_0013282	Disease::MESH:D019896	xref	mapped	False	False	False	False	high	
+BioKG	extension_disease	PB-X-CF	cystic fibrosis	MONDO_0009061	D003550	xref	mapped	False	False	False	False	high	
+BioKG	extension_drug	PB-X-CF-T01	acetylcysteine	CHEMBL600	DB06151	xref	mapped	False	False	False	False	high	
+BioKG	extension_drug	PB-X-CF-T02	aztreonam	CHEMBL158	DB00355	xref	mapped	False	False	False	False	high	
+BioKG	extension_drug	PB-X-CF-T03	deutivacaftor	CHEMBL4297603	DB15141	label	mapped	False	False	True	True	low	
+BioKG	extension_drug	PB-X-CF-T04	dornase alfa	CHEMBL1201431	DB00003	label	mapped	False	False	True	True	low	
+BioKG	extension_drug	PB-X-CF-T05	elexacaftor	CHEMBL4298128	DB15444	xref	mapped	False	False	False	False	high	
+BioKG	extension_drug	PB-X-CF-T06	ivacaftor	CHEMBL2010601	DB08820	xref	mapped	False	False	False	False	high	
+BioKG	extension_drug	PB-X-CF-T07	lumacaftor	CHEMBL2103870	DB09280	xref	mapped	False	False	False	False	high	
+BioKG	extension_drug	PB-X-CF-T08	tezacaftor	CHEMBL3544914	DB11712	xref	mapped	False	False	False	False	high	
+BioKG	extension_drug	PB-X-CF-T09	tobramycin	CHEMBL1747	DB00684	xref	mapped	False	False	False	False	high	
+BioKG	extension_drug	PB-X-CF-T10	vanzacaftor	CHEMBL5314934		unmapped	unmapped	False	False	False	False		absent from graph
+BioKG	extension_disease	PB-X-LAM	lymphangioleiomyomatosis	MONDO_0011705	D018192	xref	mapped	False	False	False	False	high	
+BioKG	extension_drug	PB-X-LAM-T01	sirolimus	CHEMBL413	DB00877	xref	mapped	False	False	False	False	high	
+BioKG	extension_disease	PB-X-CTEPH	chronic thromboembolic pulmonary hypertension	MONDO_0013024		unmapped	unmapped	False	False	False	False		no exact MeSH equivalent for this concept
+BioKG	extension_drug	PB-X-CTEPH-T01	riociguat	CHEMBL2107834	DB08931	xref	mapped	False	False	False	False	high	
+BioKG	extension_disease	PB-X-AATD	alpha 1-antitrypsin deficiency	MONDO_0013282	D019896	xref	mapped	False	False	False	False	high	

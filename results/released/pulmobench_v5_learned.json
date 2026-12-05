@@ -1,0 +1,5369 @@
+{
+  "generated": "2026-10-13 03:51:41",
+  "purpose": "robustness check of the downstream conclusion; not a model comparison",
+  "models": [
+    "distmult",
+    "complex",
+    "rotate",
+    "rgcn"
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "hyperparameters": {
+    "distmult": {
+      "dim": 128,
+      "epochs": 60,
+      "lr": 0.01
+    },
+    "complex": {
+      "dim": 128,
+      "epochs": 60,
+      "lr": 0.01
+    },
+    "rotate": {
+      "dim": 128,
+      "epochs": 60,
+      "lr": 0.01,
+      "gamma": 6.0
+    },
+    "rgcn": {
+      "dim": 64,
+      "layers": 2,
+      "steps": 300,
+      "lr": 0.01,
+      "batch": 16384
+    }
+  },
+  "negatives_per_positive": 8,
+  "batch": 8192,
+  "hyperparameter_policy": "fixed before any v5 result; shared across graphs; no tuning on held-out edges",
+  "results": {
+    "DRKG__PAH-classout": {
+      "task": "DRKG__PAH-classout",
+      "evaluable": false,
+      "reason": "PAH absent from DRKG"
+    },
+    "DRKG__PAH": {
+      "task": "DRKG__PAH",
+      "evaluable": false,
+      "reason": "PAH absent from DRKG"
+    },
+    "BioKG__CF": {
+      "task": "BioKG__CF",
+      "evaluable": true,
+      "graph": "BioKG",
+      "disease": "CF",
+      "n_ent": 38384,
+      "disease_idx": 24841,
+      "composition": {
+        "drug_target": 15231,
+        "gene_disease": 109276,
+        "indication": 66861
+      },
+      "held_out_concepts": 8,
+      "merged_salt_forms": 0,
+      "candidates": 1441,
+      "positives": 4,
+      "models": {
+        "complex": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.04885014275785725,
+              "lift": 17.598263928518076,
+              "MRR": 0.02591331160184801,
+              "Hits@10": 0.0,
+              "Hits@50": 0.5,
+              "positive_ranks": {
+                "Acetylcysteine": 19,
+                "Ivacaftor": 74,
+                "Aztreonam": 73,
+                "Tobramycin": 42
+              },
+              "seconds": 895.3
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.019932383686949093,
+              "lift": 7.180641223223411,
+              "MRR": 0.013748495780411887,
+              "Hits@10": 0.0,
+              "Hits@50": 0.25,
+              "positive_ranks": {
+                "Acetylcysteine": 25,
+                "Ivacaftor": 121,
+                "Aztreonam": 269,
+                "Tobramycin": 332
+              },
+              "seconds": 575.2
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.03821813104202391,
+              "lift": 13.768081707889113,
+              "MRR": 0.02428594615919879,
+              "Hits@10": 0.0,
+              "Hits@50": 0.5,
+              "positive_ranks": {
+                "Acetylcysteine": 18,
+                "Ivacaftor": 32,
+                "Aztreonam": 153,
+                "Tobramycin": 263
+              },
+              "seconds": 518.1
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.04956895138616787,
+              "lift": 17.857214736866975,
+              "MRR": 0.027929699378933664,
+              "Hits@10": 0.0,
+              "Hits@50": 0.75,
+              "positive_ranks": {
+                "Acetylcysteine": 29,
+                "Ivacaftor": 46,
+                "Aztreonam": 19,
+                "Tobramycin": 349
+              },
+              "seconds": 503.6
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.037191375583115256,
+              "lift": 13.398193053817272,
+              "MRR": 0.02212835488805451,
+              "Hits@10": 0.0,
+              "Hits@50": 0.5,
+              "positive_ranks": {
+                "Acetylcysteine": 22,
+                "Ivacaftor": 99,
+                "Aztreonam": 34,
+                "Tobramycin": 282
+              },
+              "seconds": 431.4
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.038752196891222675,
+            "sd": 0.01073198441165726
+          },
+          "lift": {
+            "mean": 13.960478930062967,
+            "sd": 3.8661973842995287
+          },
+          "MRR": {
+            "mean": 0.02280116156168937,
+            "sd": 0.004911117793007318
+          },
+          "Hits@10": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "Hits@50": {
+            "mean": 0.5,
+            "sd": 0.15811388300841897
+          },
+          "median_positive_rank": {
+            "Acetylcysteine": 22.0,
+            "Ivacaftor": 74.0,
+            "Aztreonam": 73.0,
+            "Tobramycin": 282.0
+          }
+        },
+        "distmult": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.08974358974358974,
+              "lift": 32.330128205128204,
+              "MRR": 0.04551282051282051,
+              "Hits@10": 0.0,
+              "Hits@50": 0.75,
+              "positive_ranks": {
+                "Acetylcysteine": 20,
+                "Ivacaftor": 60,
+                "Aztreonam": 13,
+                "Tobramycin": 26
+              },
+              "seconds": 274.9
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.011303059133664563,
+              "lift": 4.071927052902659,
+              "MRR": 0.006367196229192297,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Acetylcysteine": 76,
+                "Ivacaftor": 144,
+                "Aztreonam": 484,
+                "Tobramycin": 303
+              },
+              "seconds": 241.2
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.021153948274440667,
+              "lift": 7.6207098658672505,
+              "MRR": 0.012934342020760518,
+              "Hits@10": 0.0,
+              "Hits@50": 0.25,
+              "positive_ranks": {
+                "Acetylcysteine": 36,
+                "Ivacaftor": 59,
+                "Aztreonam": 524,
+                "Tobramycin": 196
+              },
+              "seconds": 225.6
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.01803341378997381,
+              "lift": 6.496537317838065,
+              "MRR": 0.012187340946849685,
+              "Hits@10": 0.0,
+              "Hits@50": 0.25,
+              "positive_ranks": {
+                "Acetylcysteine": 61,
+                "Ivacaftor": 907,
+                "Aztreonam": 34,
+                "Tobramycin": 543
+              },
+              "seconds": 193.7
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.052444895428780225,
+              "lift": 18.89327357821808,
+              "MRR": 0.04294143029570768,
+              "Hits@10": 0.25,
+              "Hits@50": 0.5,
+              "positive_ranks": {
+                "Acetylcysteine": 44,
+                "Ivacaftor": 307,
+                "Aztreonam": 7,
+                "Tobramycin": 342
+              },
+              "seconds": 194.9
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.038535781274089805,
+            "sd": 0.029256792205832254
+          },
+          "lift": {
+            "mean": 13.882515203990852,
+            "sd": 10.539759392151069
+          },
+          "MRR": {
+            "mean": 0.02398862600106614,
+            "sd": 0.016700191917843436
+          },
+          "Hits@10": {
+            "mean": 0.05,
+            "sd": 0.1
+          },
+          "Hits@50": {
+            "mean": 0.35,
+            "sd": 0.25495097567963926
+          },
+          "median_positive_rank": {
+            "Acetylcysteine": 44.0,
+            "Ivacaftor": 144.0,
+            "Aztreonam": 34.0,
+            "Tobramycin": 303.0
+          }
+        },
+        "rgcn": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.007524997748205147,
+              "lift": 2.7108804387909045,
+              "MRR": 0.0042184002171969616,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Acetylcysteine": 369,
+                "Ivacaftor": 1434,
+                "Aztreonam": 129,
+                "Tobramycin": 175
+              },
+              "seconds": 178.4
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.003951310037649464,
+              "lift": 1.4234594410632193,
+              "MRR": 0.0019004836924837475,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Acetylcysteine": 428,
+                "Ivacaftor": 1349,
+                "Aztreonam": 549,
+                "Tobramycin": 370
+              },
+              "seconds": 169.3
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.006897013926646749,
+              "lift": 2.4846492670744915,
+              "MRR": 0.004510578629015811,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Acetylcysteine": 741,
+                "Ivacaftor": 1439,
+                "Aztreonam": 210,
+                "Tobramycin": 89
+              },
+              "seconds": 155.6
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.007441913557843369,
+              "lift": 2.680949359213074,
+              "MRR": 0.0042502855332757815,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Acetylcysteine": 414,
+                "Ivacaftor": 1414,
+                "Aztreonam": 172,
+                "Tobramycin": 124
+              },
+              "seconds": 148.6
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.004785585357755576,
+              "lift": 1.7240071251314464,
+              "MRR": 0.0023135080818682367,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Acetylcysteine": 389,
+                "Ivacaftor": 1387,
+                "Aztreonam": 387,
+                "Tobramycin": 296
+              },
+              "seconds": 146.4
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.006120164125620062,
+            "sd": 0.0014703131111858344
+          },
+          "lift": {
+            "mean": 2.204789126254627,
+            "sd": 0.5296802983046969
+          },
+          "MRR": {
+            "mean": 0.0034386512307681078,
+            "sd": 0.001099790302858333
+          },
+          "Hits@10": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "Hits@50": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "median_positive_rank": {
+            "Acetylcysteine": 414.0,
+            "Ivacaftor": 1414.0,
+            "Aztreonam": 210.0,
+            "Tobramycin": 175.0
+          }
+        },
+        "rotate": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.011242324129766525,
+              "lift": 4.050047267748391,
+              "MRR": 0.009960207367859695,
+              "Hits@10": 0.0,
+              "Hits@50": 0.25,
+              "positive_ranks": {
+                "Acetylcysteine": 1095,
+                "Ivacaftor": 27,
+                "Aztreonam": 1417,
+                "Tobramycin": 844
+              },
+              "seconds": 964.8
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.0074971047588889795,
+              "lift": 2.700831989389755,
+              "MRR": 0.0060942400569945964,
+              "Hits@10": 0.0,
+              "Hits@50": 0.25,
+              "positive_ranks": {
+                "Acetylcysteine": 1383,
+                "Ivacaftor": 47,
+                "Aztreonam": 762,
+                "Tobramycin": 939
+              },
+              "seconds": 634.9
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.010651000487608983,
+              "lift": 3.8370229256611363,
+              "MRR": 0.009334027111564327,
+              "Hits@10": 0.0,
+              "Hits@50": 0.25,
+              "positive_ranks": {
+                "Acetylcysteine": 1026,
+                "Ivacaftor": 29,
+                "Aztreonam": 1389,
+                "Tobramycin": 863
+              },
+              "seconds": 583.7
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.004880488895027537,
+              "lift": 1.7581961244336703,
+              "MRR": 0.003059940099490625,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Acetylcysteine": 814,
+                "Ivacaftor": 119,
+                "Aztreonam": 667,
+                "Tobramycin": 902
+              },
+              "seconds": 540.9
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.004804033995846819,
+              "lift": 1.7306532470038167,
+              "MRR": 0.0036132927874991958,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Acetylcysteine": 1402,
+                "Ivacaftor": 84,
+                "Aztreonam": 955,
+                "Tobramycin": 1269
+              },
+              "seconds": 369.2
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.00781499045342777,
+            "sd": 0.002741086592701387
+          },
+          "lift": {
+            "mean": 2.815350310847354,
+            "sd": 0.9874764450206746
+          },
+          "MRR": {
+            "mean": 0.006412341484681688,
+            "sd": 0.002838945452180354
+          },
+          "Hits@10": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "Hits@50": {
+            "mean": 0.15,
+            "sd": 0.12247448713915891
+          },
+          "median_positive_rank": {
+            "Acetylcysteine": 1095.0,
+            "Ivacaftor": 47.0,
+            "Aztreonam": 955.0,
+            "Tobramycin": 902.0
+          }
+        }
+      },
+      "random_baseline": 0.002775850104094379
+    },
+    "BioKG__PAH-classout": {
+      "task": "BioKG__PAH-classout",
+      "evaluable": true,
+      "graph": "BioKG",
+      "disease": "PAH",
+      "n_ent": 38384,
+      "disease_idx": 19886,
+      "composition": {
+        "drug_target": 15231,
+        "gene_disease": 109276,
+        "indication": 66860
+      },
+      "held_out_concepts": 4,
+      "merged_salt_forms": 0,
+      "candidates": 1441,
+      "positives": 7,
+      "models": {
+        "rgcn": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.007776359163444749,
+              "lift": 1.6008190792176977,
+              "MRR": 0.002632251800023266,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 166,
+                "Macitentan": 266,
+                "Epoprostenol": 753,
+                "Iloprost": 769,
+                "Bosentan": 527,
+                "Treprostinil": 504,
+                "Tadalafil": 469
+              },
+              "seconds": 112.6
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.006749522171821503,
+              "lift": 1.3894373499421124,
+              "MRR": 0.0024466621534704257,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 179,
+                "Macitentan": 240,
+                "Epoprostenol": 1002,
+                "Iloprost": 1059,
+                "Bosentan": 507,
+                "Treprostinil": 449,
+                "Tadalafil": 812
+              },
+              "seconds": 111.5
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.009661732123375566,
+              "lift": 1.9889365699691701,
+              "MRR": 0.0042598472921813535,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 68,
+                "Macitentan": 160,
+                "Epoprostenol": 1041,
+                "Iloprost": 574,
+                "Bosentan": 677,
+                "Treprostinil": 481,
+                "Tadalafil": 384
+              },
+              "seconds": 107.0
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.004923294718236376,
+              "lift": 1.0134953841398024,
+              "MRR": 0.0018955094407273226,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 162,
+                "Macitentan": 1125,
+                "Epoprostenol": 952,
+                "Iloprost": 487,
+                "Bosentan": 1176,
+                "Treprostinil": 779,
+                "Tadalafil": 1032
+              },
+              "seconds": 105.4
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.00566149900767939,
+              "lift": 1.1654600100094288,
+              "MRR": 0.0019812617884798216,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 203,
+                "Macitentan": 1093,
+                "Epoprostenol": 987,
+                "Iloprost": 590,
+                "Bosentan": 674,
+                "Treprostinil": 376,
+                "Tadalafil": 850
+              },
+              "seconds": 106.4
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.006954481436911517,
+            "sd": 0.001663984412517319
+          },
+          "lift": {
+            "mean": 1.4316296786556424,
+            "sd": 0.3425430769196367
+          },
+          "MRR": {
+            "mean": 0.0026431064949764375,
+            "sd": 0.0008543417091654358
+          },
+          "Hits@10": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "Hits@50": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "median_positive_rank": {
+            "Sildenafil": 166.0,
+            "Macitentan": 266.0,
+            "Epoprostenol": 987.0,
+            "Iloprost": 590.0,
+            "Bosentan": 674.0,
+            "Treprostinil": 481.0,
+            "Tadalafil": 812.0
+          }
+        },
+        "distmult": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.007023776493527665,
+              "lift": 1.4458945610247664,
+              "MRR": 0.002521261824507526,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 319,
+                "Macitentan": 491,
+                "Epoprostenol": 1140,
+                "Iloprost": 361,
+                "Bosentan": 1277,
+                "Treprostinil": 163,
+                "Tadalafil": 523
+              },
+              "seconds": 172.4
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.05038999542828037,
+              "lift": 10.373140487450287,
+              "MRR": 0.039998248769132216,
+              "Hits@10": 0.14285714285714285,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "Sildenafil": 169,
+                "Macitentan": 84,
+                "Epoprostenol": 378,
+                "Iloprost": 194,
+                "Bosentan": 702,
+                "Treprostinil": 4,
+                "Tadalafil": 340
+              },
+              "seconds": 161.2
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.006961649449980086,
+              "lift": 1.4331052653459004,
+              "MRR": 0.0025220083827733933,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 147,
+                "Macitentan": 442,
+                "Epoprostenol": 719,
+                "Iloprost": 898,
+                "Bosentan": 487,
+                "Treprostinil": 335,
+                "Tadalafil": 956
+              },
+              "seconds": 158.0
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.016807336077298313,
+              "lift": 3.45991018391241,
+              "MRR": 0.008133991714176284,
+              "Hits@10": 0.0,
+              "Hits@50": 0.2857142857142857,
+              "positive_ranks": {
+                "Sildenafil": 177,
+                "Macitentan": 47,
+                "Epoprostenol": 426,
+                "Iloprost": 1040,
+                "Bosentan": 524,
+                "Treprostinil": 43,
+                "Tadalafil": 650
+              },
+              "seconds": 166.4
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.008046586584540582,
+              "lift": 1.65644732404614,
+              "MRR": 0.002819415673380044,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 304,
+                "Macitentan": 744,
+                "Epoprostenol": 195,
+                "Iloprost": 183,
+                "Bosentan": 541,
+                "Treprostinil": 1014,
+                "Tadalafil": 597
+              },
+              "seconds": 165.6
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.017845868806725403,
+            "sd": 0.016684175573884644
+          },
+          "lift": {
+            "mean": 3.673699564355901,
+            "sd": 3.4345567145668237
+          },
+          "MRR": {
+            "mean": 0.011198985272793895,
+            "sd": 0.014557484413951487
+          },
+          "Hits@10": {
+            "mean": 0.02857142857142857,
+            "sd": 0.05714285714285714
+          },
+          "Hits@50": {
+            "mean": 0.08571428571428572,
+            "sd": 0.11428571428571428
+          },
+          "median_positive_rank": {
+            "Sildenafil": 177.0,
+            "Macitentan": 442.0,
+            "Epoprostenol": 426.0,
+            "Iloprost": 361.0,
+            "Bosentan": 541.0,
+            "Treprostinil": 163.0,
+            "Tadalafil": 597.0
+          }
+        }
+      },
+      "random_baseline": 0.004857737682165163
+    },
+    "BioKG__PAH": {
+      "task": "BioKG__PAH",
+      "evaluable": true,
+      "graph": "BioKG",
+      "disease": "PAH",
+      "n_ent": 38384,
+      "disease_idx": 19886,
+      "composition": {
+        "drug_target": 15231,
+        "gene_disease": 109276,
+        "indication": 66861
+      },
+      "held_out_concepts": 4,
+      "merged_salt_forms": 0,
+      "candidates": 1441,
+      "positives": 7,
+      "models": {
+        "complex": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.021402273056380764,
+              "lift": 4.405810782034955,
+              "MRR": 0.007386123652988701,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 154,
+                "Macitentan": 71,
+                "Epoprostenol": 499,
+                "Iloprost": 545,
+                "Bosentan": 92,
+                "Treprostinil": 135,
+                "Tadalafil": 111
+              },
+              "seconds": 895.6
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.011379404326079723,
+              "lift": 2.3425316619829832,
+              "MRR": 0.0037691074654866716,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 156,
+                "Macitentan": 361,
+                "Epoprostenol": 327,
+                "Iloprost": 844,
+                "Bosentan": 490,
+                "Treprostinil": 163,
+                "Tadalafil": 209
+              },
+              "seconds": 574.5
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.033875925636775744,
+              "lift": 6.9736012632276925,
+              "MRR": 0.022363676537266824,
+              "Hits@10": 0.14285714285714285,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "Sildenafil": 155,
+                "Macitentan": 113,
+                "Epoprostenol": 8,
+                "Iloprost": 974,
+                "Bosentan": 435,
+                "Treprostinil": 118,
+                "Tadalafil": 225
+              },
+              "seconds": 518.3
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.025914731829829025,
+              "lift": 5.334732652397661,
+              "MRR": 0.016993275040391758,
+              "Hits@10": 0.0,
+              "Hits@50": 0.2857142857142857,
+              "positive_ranks": {
+                "Sildenafil": 12,
+                "Macitentan": 314,
+                "Epoprostenol": 649,
+                "Iloprost": 507,
+                "Bosentan": 373,
+                "Treprostinil": 806,
+                "Tadalafil": 40
+              },
+              "seconds": 503.5
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.016864781602406086,
+              "lift": 3.471735755581024,
+              "MRR": 0.007410270836352849,
+              "Hits@10": 0.0,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "Sildenafil": 182,
+                "Macitentan": 155,
+                "Epoprostenol": 866,
+                "Iloprost": 872,
+                "Bosentan": 307,
+                "Treprostinil": 90,
+                "Tadalafil": 43
+              },
+              "seconds": 431.5
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.021887423290294267,
+            "sd": 0.0076918679839278635
+          },
+          "lift": {
+            "mean": 4.505682423044862,
+            "sd": 1.583425966405722
+          },
+          "MRR": {
+            "mean": 0.011584490706497362,
+            "sd": 0.006950919475709809
+          },
+          "Hits@10": {
+            "mean": 0.02857142857142857,
+            "sd": 0.05714285714285714
+          },
+          "Hits@50": {
+            "mean": 0.11428571428571428,
+            "sd": 0.10690449676496976
+          },
+          "median_positive_rank": {
+            "Sildenafil": 155.0,
+            "Macitentan": 155.0,
+            "Epoprostenol": 499.0,
+            "Iloprost": 844.0,
+            "Bosentan": 373.0,
+            "Treprostinil": 135.0,
+            "Tadalafil": 111.0
+          }
+        },
+        "distmult": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.018567700715147694,
+              "lift": 3.8222938186468327,
+              "MRR": 0.008234668774604373,
+              "Hits@10": 0.0,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "Sildenafil": 85,
+                "Macitentan": 43,
+                "Epoprostenol": 730,
+                "Iloprost": 1063,
+                "Bosentan": 592,
+                "Treprostinil": 183,
+                "Tadalafil": 76
+              },
+              "seconds": 274.9
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.008392342992928436,
+              "lift": 1.727623750401411,
+              "MRR": 0.003200286638060268,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 184,
+                "Macitentan": 124,
+                "Epoprostenol": 853,
+                "Iloprost": 665,
+                "Bosentan": 765,
+                "Treprostinil": 669,
+                "Tadalafil": 292
+              },
+              "seconds": 241.7
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.022380508776854713,
+              "lift": 4.6071875924925205,
+              "MRR": 0.010373754449945208,
+              "Hits@10": 0.0,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "Sildenafil": 278,
+                "Macitentan": 169,
+                "Epoprostenol": 197,
+                "Iloprost": 392,
+                "Bosentan": 191,
+                "Treprostinil": 22,
+                "Tadalafil": 209
+              },
+              "seconds": 225.6
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.01608616546321662,
+              "lift": 3.3114520617850216,
+              "MRR": 0.007915289884551976,
+              "Hits@10": 0.0,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "Sildenafil": 451,
+                "Macitentan": 30,
+                "Epoprostenol": 496,
+                "Iloprost": 443,
+                "Bosentan": 325,
+                "Treprostinil": 108,
+                "Tadalafil": 308
+              },
+              "seconds": 194.2
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.016240854916585525,
+              "lift": 3.3432959906856774,
+              "MRR": 0.0058497696601081135,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 92,
+                "Macitentan": 94,
+                "Epoprostenol": 122,
+                "Iloprost": 576,
+                "Bosentan": 595,
+                "Treprostinil": 289,
+                "Tadalafil": 229
+              },
+              "seconds": 195.8
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.016333514572946597,
+            "sd": 0.004575799385405594
+          },
+          "lift": {
+            "mean": 3.3623706428022926,
+            "sd": 0.941960987767066
+          },
+          "MRR": {
+            "mean": 0.007114753881453988,
+            "sd": 0.0024264950379276977
+          },
+          "Hits@10": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "Hits@50": {
+            "mean": 0.08571428571428572,
+            "sd": 0.06998542122237651
+          },
+          "median_positive_rank": {
+            "Sildenafil": 184.0,
+            "Macitentan": 94.0,
+            "Epoprostenol": 496.0,
+            "Iloprost": 576.0,
+            "Bosentan": 592.0,
+            "Treprostinil": 183.0,
+            "Tadalafil": 229.0
+          }
+        },
+        "rgcn": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.02855312128376259,
+              "lift": 5.877863967128842,
+              "MRR": 0.02246392400658151,
+              "Hits@10": 0.14285714285714285,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "Sildenafil": 241,
+                "Macitentan": 7,
+                "Epoprostenol": 428,
+                "Iloprost": 634,
+                "Bosentan": 477,
+                "Treprostinil": 582,
+                "Tadalafil": 398
+              },
+              "seconds": 179.8
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.0065867776855322285,
+              "lift": 1.3559352349788487,
+              "MRR": 0.002398799243246492,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 330,
+                "Macitentan": 150,
+                "Epoprostenol": 712,
+                "Iloprost": 505,
+                "Bosentan": 686,
+                "Treprostinil": 848,
+                "Tadalafil": 932
+              },
+              "seconds": 167.9
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.01060517775622513,
+              "lift": 2.18315159238863,
+              "MRR": 0.005046161938690252,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 120,
+                "Macitentan": 57,
+                "Epoprostenol": 943,
+                "Iloprost": 709,
+                "Bosentan": 850,
+                "Treprostinil": 798,
+                "Tadalafil": 220
+              },
+              "seconds": 154.5
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.007290978192340887,
+              "lift": 1.5008999393090312,
+              "MRR": 0.0027493436186853725,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 116,
+                "Macitentan": 777,
+                "Epoprostenol": 823,
+                "Iloprost": 336,
+                "Bosentan": 529,
+                "Treprostinil": 649,
+                "Tadalafil": 583
+              },
+              "seconds": 146.7
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.006155319673676809,
+              "lift": 1.267116521395469,
+              "MRR": 0.0019503814126337591,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 236,
+                "Macitentan": 640,
+                "Epoprostenol": 773,
+                "Iloprost": 501,
+                "Bosentan": 999,
+                "Treprostinil": 507,
+                "Tadalafil": 629
+              },
+              "seconds": 145.8
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.01183827491830753,
+            "sd": 0.008502455276497622
+          },
+          "lift": {
+            "mean": 2.436993451040164,
+            "sd": 1.7502911504904395
+          },
+          "MRR": {
+            "mean": 0.006921722043967478,
+            "sd": 0.007844202542170643
+          },
+          "Hits@10": {
+            "mean": 0.02857142857142857,
+            "sd": 0.05714285714285714
+          },
+          "Hits@50": {
+            "mean": 0.02857142857142857,
+            "sd": 0.05714285714285714
+          },
+          "median_positive_rank": {
+            "Sildenafil": 236.0,
+            "Macitentan": 150.0,
+            "Epoprostenol": 773.0,
+            "Iloprost": 505.0,
+            "Bosentan": 686.0,
+            "Treprostinil": 649.0,
+            "Tadalafil": 583.0
+          }
+        },
+        "rotate": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.005589542152574056,
+              "lift": 1.1506471774084592,
+              "MRR": 0.0018088107792793577,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 664,
+                "Macitentan": 261,
+                "Epoprostenol": 900,
+                "Iloprost": 849,
+                "Bosentan": 874,
+                "Treprostinil": 376,
+                "Tadalafil": 812
+              },
+              "seconds": 963.3
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.004502769861422661,
+              "lift": 0.9269273386157221,
+              "MRR": 0.0014579362522736561,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 706,
+                "Macitentan": 335,
+                "Epoprostenol": 1332,
+                "Iloprost": 1222,
+                "Bosentan": 1137,
+                "Treprostinil": 568,
+                "Tadalafil": 627
+              },
+              "seconds": 635.3
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.00581159809184512,
+              "lift": 1.1963589786212598,
+              "MRR": 0.002427997323598163,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 1356,
+                "Macitentan": 234,
+                "Epoprostenol": 1090,
+                "Iloprost": 957,
+                "Bosentan": 909,
+                "Treprostinil": 134,
+                "Tadalafil": 685
+              },
+              "seconds": 583.3
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.006399100531908089,
+              "lift": 1.3173005523542225,
+              "MRR": 0.002833375917631987,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 364,
+                "Macitentan": 93,
+                "Epoprostenol": 1186,
+                "Iloprost": 1355,
+                "Bosentan": 515,
+                "Treprostinil": 642,
+                "Tadalafil": 798
+              },
+              "seconds": 541.2
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.006004131928988464,
+              "lift": 1.2359934442389109,
+              "MRR": 0.0021750087728471985,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 971,
+                "Macitentan": 291,
+                "Epoprostenol": 589,
+                "Iloprost": 830,
+                "Bosentan": 1028,
+                "Treprostinil": 182,
+                "Tadalafil": 720
+              },
+              "seconds": 369.9
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.005661428513347677,
+            "sd": 0.0006374659302128899
+          },
+          "lift": {
+            "mean": 1.165445498247715,
+            "sd": 0.1312269150623964
+          },
+          "MRR": {
+            "mean": 0.0021406258091260727,
+            "sd": 0.00047745859159234157
+          },
+          "Hits@10": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "Hits@50": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "median_positive_rank": {
+            "Sildenafil": 706.0,
+            "Macitentan": 261.0,
+            "Epoprostenol": 1090.0,
+            "Iloprost": 957.0,
+            "Bosentan": 909.0,
+            "Treprostinil": 376.0,
+            "Tadalafil": 720.0
+          }
+        }
+      },
+      "random_baseline": 0.004857737682165163
+    },
+    "DRKG__CF": {
+      "task": "DRKG__CF",
+      "evaluable": true,
+      "graph": "DRKG",
+      "disease": "CF",
+      "n_ent": 37611,
+      "disease_idx": 24048,
+      "composition": {
+        "drug_target": 36036,
+        "gene_disease": 120598,
+        "indication": 5719
+      },
+      "held_out_concepts": 8,
+      "merged_salt_forms": 0,
+      "candidates": 1441,
+      "positives": 4,
+      "models": {
+        "distmult": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.0019044377159531116,
+              "lift": 0.6860736871721085,
+              "MRR": 0.0008194272839101539,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "DB06151": 1379,
+                "DB08820": 906,
+                "DB00355": 1388,
+                "DB00684": 1373
+              },
+              "seconds": 125.4
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.0029655600343629672,
+              "lift": 1.068343002379259,
+              "MRR": 0.0015510419700583468,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "DB06151": 317,
+                "DB08820": 794,
+                "DB00355": 1222,
+                "DB00684": 1029
+              },
+              "seconds": 127.2
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.05303648014575064,
+              "lift": 19.106391972506668,
+              "MRR": 0.0511850915056989,
+              "Hits@10": 0.25,
+              "Hits@50": 0.25,
+              "positive_ranks": {
+                "DB06151": 346,
+                "DB08820": 5,
+                "DB00355": 966,
+                "DB00684": 1227
+              },
+              "seconds": 128.7
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.0027911711741620145,
+              "lift": 1.0055194154918659,
+              "MRR": 0.0016628675738849415,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "DB06151": 1261,
+                "DB08820": 229,
+                "DB00355": 1357,
+                "DB00684": 1325
+              },
+              "seconds": 132.8
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.002334124561646498,
+              "lift": 0.8408683733331509,
+              "MRR": 0.0011782703225914073,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "DB06151": 922,
+                "DB08820": 453,
+                "DB00355": 1435,
+                "DB00684": 1381
+              },
+              "seconds": 133.5
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.012606354726375047,
+            "sd": 0.020218444708427596
+          },
+          "lift": {
+            "mean": 4.54143929017661,
+            "sd": 7.283694706211042
+          },
+          "MRR": {
+            "mean": 0.011279339731228749,
+            "sd": 0.019955083113694462
+          },
+          "Hits@10": {
+            "mean": 0.05,
+            "sd": 0.10000000000000002
+          },
+          "Hits@50": {
+            "mean": 0.05,
+            "sd": 0.10000000000000002
+          },
+          "median_positive_rank": {
+            "DB06151": 922.0,
+            "DB08820": 453.0,
+            "DB00355": 1357.0,
+            "DB00684": 1325.0
+          }
+        },
+        "complex": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.003230714140812607,
+              "lift": 1.1638647692277417,
+              "MRR": 0.0018875020980438897,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "DB06151": 222,
+                "DB08820": 1079,
+                "DB00355": 705,
+                "DB00684": 1428
+              },
+              "seconds": 501.3
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.004262135500812375,
+              "lift": 1.5354343141676583,
+              "MRR": 0.001957502687296387,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "DB06151": 482,
+                "DB08820": 444,
+                "DB00355": 1065,
+                "DB00684": 390
+              },
+              "seconds": 507.2
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.008429919959086055,
+              "lift": 3.036878665260751,
+              "MRR": 0.006445247321941831,
+              "Hits@10": 0.0,
+              "Hits@50": 0.25,
+              "positive_ranks": {
+                "DB06151": 231,
+                "DB08820": 50,
+                "DB00355": 1340,
+                "DB00684": 1417
+              },
+              "seconds": 506.0
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.0028753924484596132,
+              "lift": 1.0358601295575758,
+              "MRR": 0.0014805054892491703,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "DB06151": 343,
+                "DB08820": 806,
+                "DB00355": 1043,
+                "DB00684": 1239
+              },
+              "seconds": 502.6
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.002058363178784531,
+              "lift": 0.7415253351571274,
+              "MRR": 0.0008571777913639418,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "DB06151": 1350,
+                "DB08820": 1182,
+                "DB00355": 1051,
+                "DB00684": 1123
+              },
+              "seconds": 504.7
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.004171305045591036,
+            "sd": 0.0022437769583939253
+          },
+          "lift": {
+            "mean": 1.5027126426741708,
+            "sd": 0.8083206492614116
+          },
+          "MRR": {
+            "mean": 0.002525587077579044,
+            "sd": 0.001998469105061383
+          },
+          "Hits@10": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "Hits@50": {
+            "mean": 0.05,
+            "sd": 0.10000000000000002
+          },
+          "median_positive_rank": {
+            "DB06151": 343.0,
+            "DB08820": 806.0,
+            "DB00355": 1051.0,
+            "DB00684": 1239.0
+          }
+        },
+        "rotate": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.004392307520381503,
+              "lift": 1.5823287842174367,
+              "MRR": 0.0024040533270883947,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "DB06151": 1131,
+                "DB08820": 222,
+                "DB00355": 932,
+                "DB00684": 317
+              },
+              "seconds": 535.4
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.0038328611246256036,
+              "lift": 1.3807882201463737,
+              "MRR": 0.0019393891924165915,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "DB06151": 1217,
+                "DB08820": 286,
+                "DB00355": 565,
+                "DB00684": 599
+              },
+              "seconds": 498.8
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.004060673150290765,
+              "lift": 1.462857502392248,
+              "MRR": 0.0019818946611031936,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "DB06151": 1117,
+                "DB08820": 372,
+                "DB00355": 680,
+                "DB00684": 348
+              },
+              "seconds": 482.1
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.003854710468062886,
+              "lift": 1.3886594461196549,
+              "MRR": 0.0019839525658054274,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "DB06151": 1372,
+                "DB08820": 274,
+                "DB00355": 550,
+                "DB00684": 575
+              },
+              "seconds": 450.7
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.0035614761881988502,
+              "lift": 1.283021796798636,
+              "MRR": 0.0017379245506452929,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "DB06151": 971,
+                "DB08820": 349,
+                "DB00355": 871,
+                "DB00684": 524
+              },
+              "seconds": 733.1
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.0039404056903119215,
+            "sd": 0.0002761074422201004
+          },
+          "lift": {
+            "mean": 1.4195311499348697,
+            "sd": 0.09946770605979116
+          },
+          "MRR": {
+            "mean": 0.00200944285941178,
+            "sd": 0.000217143172931147
+          },
+          "Hits@10": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "Hits@50": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "median_positive_rank": {
+            "DB06151": 1131.0,
+            "DB08820": 286.0,
+            "DB00355": 680.0,
+            "DB00684": 524.0
+          }
+        },
+        "rgcn": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.0025870733462702283,
+              "lift": 0.9319931729938498,
+              "MRR": 0.0014565325757158203,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "DB06151": 291,
+                "DB08820": 1039,
+                "DB00355": 1418,
+                "DB00684": 1385
+              },
+              "seconds": 164.4
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.006778634231607291,
+              "lift": 2.4420029819365268,
+              "MRR": 0.0053474229745551285,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "DB06151": 56,
+                "DB08820": 486,
+                "DB00355": 1394,
+                "DB00684": 1320
+              },
+              "seconds": 131.3
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.0028598047059159035,
+              "lift": 1.0302446453062042,
+              "MRR": 0.0012814697941622543,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "DB06151": 628,
+                "DB08820": 1130,
+                "DB00355": 968,
+                "DB00684": 619
+              },
+              "seconds": 128.0
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.002416405100575003,
+              "lift": 0.8705099374821449,
+              "MRR": 0.001151875634059414,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "DB06151": 560,
+                "DB08820": 759,
+                "DB00355": 1295,
+                "DB00684": 1366
+              },
+              "seconds": 140.7
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.00217532905945489,
+              "lift": 0.7836622936686242,
+              "MRR": 0.001052916412729579,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "DB06151": 530,
+                "DB08820": 1147,
+                "DB00355": 1349,
+                "DB00684": 1405
+              },
+              "seconds": 140.5
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.0033634492887646633,
+            "sd": 0.0017221166068193494
+          },
+          "lift": {
+            "mean": 1.21168260627747,
+            "sd": 0.6203925076066708
+          },
+          "MRR": {
+            "mean": 0.002058043478244439,
+            "sd": 0.0016502315051582543
+          },
+          "Hits@10": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "Hits@50": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "median_positive_rank": {
+            "DB06151": 530.0,
+            "DB08820": 1039.0,
+            "DB00355": 1349.0,
+            "DB00684": 1366.0
+          }
+        }
+      },
+      "random_baseline": 0.002775850104094379
+    },
+    "PrimeKG__CF": {
+      "task": "PrimeKG__CF",
+      "evaluable": true,
+      "graph": "PrimeKG",
+      "disease": "CF",
+      "n_ent": 22090,
+      "disease_idx": 13553,
+      "composition": {
+        "drug_target": 16380,
+        "gene_disease": 80411,
+        "indication": 9382
+      },
+      "held_out_concepts": 7,
+      "merged_salt_forms": 0,
+      "candidates": 1441,
+      "positives": 4,
+      "models": {
+        "distmult": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.022036196136332883,
+              "lift": 7.938539658113921,
+              "MRR": 0.01965035048797959,
+              "Hits@10": 0.0,
+              "Hits@50": 0.25,
+              "positive_ranks": {
+                "Acetylcysteine": 14,
+                "Ivacaftor": 179,
+                "Aztreonam": 1247,
+                "Tobramycin": 1275
+              },
+              "seconds": 81.1
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.08644712501049245,
+              "lift": 31.142576785029906,
+              "MRR": 0.08461852301229685,
+              "Hits@10": 0.25,
+              "Hits@50": 0.25,
+              "positive_ranks": {
+                "Acetylcysteine": 3,
+                "Ivacaftor": 273,
+                "Aztreonam": 1279,
+                "Tobramycin": 1437
+              },
+              "seconds": 85.2
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.005335101067604319,
+              "lift": 1.921970159604456,
+              "MRR": 0.0035879618100354725,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Acetylcysteine": 326,
+                "Ivacaftor": 103,
+                "Aztreonam": 1241,
+                "Tobramycin": 1299
+              },
+              "seconds": 86.0
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.032662710938559734,
+              "lift": 11.766741615616144,
+              "MRR": 0.029941589770098507,
+              "Hits@10": 0.25,
+              "Hits@50": 0.25,
+              "positive_ranks": {
+                "Acetylcysteine": 9,
+                "Ivacaftor": 140,
+                "Aztreonam": 1395,
+                "Tobramycin": 1257
+              },
+              "seconds": 76.7
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.12757386882553862,
+              "lift": 45.95848624440029,
+              "MRR": 0.12600073419062197,
+              "Hits@10": 0.25,
+              "Hits@50": 0.25,
+              "positive_ranks": {
+                "Acetylcysteine": 2,
+                "Ivacaftor": 410,
+                "Aztreonam": 1378,
+                "Tobramycin": 1193
+              },
+              "seconds": 123.0
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.0548110003957056,
+            "sd": 0.045404578044998145
+          },
+          "lift": {
+            "mean": 19.745662892552943,
+            "sd": 16.356999240710586
+          },
+          "MRR": {
+            "mean": 0.052759831854206476,
+            "sd": 0.045637678970669095
+          },
+          "Hits@10": {
+            "mean": 0.15,
+            "sd": 0.12247448713915891
+          },
+          "Hits@50": {
+            "mean": 0.2,
+            "sd": 0.1
+          },
+          "median_positive_rank": {
+            "Acetylcysteine": 9.0,
+            "Ivacaftor": 179.0,
+            "Aztreonam": 1279.0,
+            "Tobramycin": 1275.0
+          }
+        },
+        "complex": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.012260358307141141,
+              "lift": 4.4167940801475964,
+              "MRR": 0.009737688571028153,
+              "Hits@10": 0.0,
+              "Hits@50": 0.25,
+              "positive_ranks": {
+                "Acetylcysteine": 32,
+                "Ivacaftor": 166,
+                "Aztreonam": 1038,
+                "Tobramycin": 1402
+              },
+              "seconds": 477.9
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.013440397065923012,
+              "lift": 4.841903042998765,
+              "MRR": 0.009113421771205782,
+              "Hits@10": 0.0,
+              "Hits@50": 0.25,
+              "positive_ranks": {
+                "Acetylcysteine": 46,
+                "Ivacaftor": 78,
+                "Aztreonam": 1430,
+                "Tobramycin": 837
+              },
+              "seconds": 427.9
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.00568375514065054,
+              "lift": 2.047572789419357,
+              "MRR": 0.004550401042321368,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Acetylcysteine": 1167,
+                "Ivacaftor": 63,
+                "Aztreonam": 1364,
+                "Tobramycin": 1354
+              },
+              "seconds": 323.7
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.01389535048611556,
+              "lift": 5.005800012623131,
+              "MRR": 0.01145250695167012,
+              "Hits@10": 0.0,
+              "Hits@50": 0.25,
+              "positive_ranks": {
+                "Acetylcysteine": 177,
+                "Ivacaftor": 26,
+                "Aztreonam": 1381,
+                "Tobramycin": 1026
+              },
+              "seconds": 293.5
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.004346883699194529,
+              "lift": 1.565964852634829,
+              "MRR": 0.002960647790957347,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Acetylcysteine": 117,
+                "Ivacaftor": 562,
+                "Aztreonam": 1277,
+                "Tobramycin": 1364
+              },
+              "seconds": 298.4
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.009925348939804957,
+            "sd": 0.004066426852899393
+          },
+          "lift": {
+            "mean": 3.575606955564736,
+            "sd": 1.4649302737570065
+          },
+          "MRR": {
+            "mean": 0.007562933225436554,
+            "sd": 0.0032409486478582623
+          },
+          "Hits@10": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "Hits@50": {
+            "mean": 0.15,
+            "sd": 0.12247448713915891
+          },
+          "median_positive_rank": {
+            "Acetylcysteine": 117.0,
+            "Ivacaftor": 78.0,
+            "Aztreonam": 1364.0,
+            "Tobramycin": 1354.0
+          }
+        },
+        "rotate": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.05290432324466537,
+              "lift": 19.0587824488907,
+              "MRR": 0.051181206731812576,
+              "Hits@10": 0.25,
+              "Hits@50": 0.25,
+              "positive_ranks": {
+                "Acetylcysteine": 1380,
+                "Ivacaftor": 5,
+                "Aztreonam": 305,
+                "Tobramycin": 1386
+              },
+              "seconds": 315.4
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.003689997447994297,
+              "lift": 1.3293215806399457,
+              "MRR": 0.0022086727597956136,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Acetylcysteine": 1066,
+                "Ivacaftor": 188,
+                "Aztreonam": 543,
+                "Tobramycin": 1359
+              },
+              "seconds": 319.8
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.017781251369938116,
+              "lift": 6.405695806020207,
+              "MRR": 0.016395091622242123,
+              "Hits@10": 0.0,
+              "Hits@50": 0.25,
+              "positive_ranks": {
+                "Acetylcysteine": 1180,
+                "Ivacaftor": 16,
+                "Aztreonam": 1237,
+                "Tobramycin": 702
+              },
+              "seconds": 318.6
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.002870678892919396,
+              "lift": 1.0341620711742125,
+              "MRR": 0.0012814195217052743,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Acetylcysteine": 989,
+                "Ivacaftor": 593,
+                "Aztreonam": 678,
+                "Tobramycin": 1049
+              },
+              "seconds": 328.4
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.004566191230222861,
+              "lift": 1.6449703906877855,
+              "MRR": 0.0029401147635735726,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Acetylcysteine": 604,
+                "Ivacaftor": 124,
+                "Aztreonam": 786,
+                "Tobramycin": 1302
+              },
+              "seconds": 317.0
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.016362488437148007,
+            "sd": 0.019074025059233706
+          },
+          "lift": {
+            "mean": 5.89458645948257,
+            "sd": 6.8714175275889415
+          },
+          "MRR": {
+            "mean": 0.01480130107982583,
+            "sd": 0.019016240058021133
+          },
+          "Hits@10": {
+            "mean": 0.05,
+            "sd": 0.10000000000000002
+          },
+          "Hits@50": {
+            "mean": 0.1,
+            "sd": 0.12247448713915891
+          },
+          "median_positive_rank": {
+            "Acetylcysteine": 1066.0,
+            "Ivacaftor": 124.0,
+            "Aztreonam": 678.0,
+            "Tobramycin": 1302.0
+          }
+        },
+        "rgcn": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.03552977684593173,
+              "lift": 12.799602108746907,
+              "MRR": 0.031295941617477015,
+              "Hits@10": 0.25,
+              "Hits@50": 0.25,
+              "positive_ranks": {
+                "Acetylcysteine": 9,
+                "Ivacaftor": 83,
+                "Aztreonam": 1193,
+                "Tobramycin": 843
+              },
+              "seconds": 74.2
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.12707890982719594,
+              "lift": 45.78017726524734,
+              "MRR": 0.1257119449233374,
+              "Hits@10": 0.25,
+              "Hits@50": 0.25,
+              "positive_ranks": {
+                "Acetylcysteine": 2,
+                "Ivacaftor": 917,
+                "Aztreonam": 1159,
+                "Tobramycin": 1118
+              },
+              "seconds": 73.5
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.009471719578264839,
+              "lift": 3.4121869780699083,
+              "MRR": 0.005971988487277037,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Acetylcysteine": 105,
+                "Ivacaftor": 80,
+                "Aztreonam": 1339,
+                "Tobramycin": 895
+              },
+              "seconds": 73.2
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.01775668014053139,
+              "lift": 6.396844020626433,
+              "MRR": 0.015486080131627162,
+              "Hits@10": 0.0,
+              "Hits@50": 0.25,
+              "positive_ranks": {
+                "Acetylcysteine": 18,
+                "Ivacaftor": 219,
+                "Aztreonam": 1148,
+                "Tobramycin": 1051
+              },
+              "seconds": 73.0
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.00767310743203032,
+              "lift": 2.7642369523889228,
+              "MRR": 0.0048240972986251275,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Acetylcysteine": 95,
+                "Ivacaftor": 145,
+                "Aztreonam": 1329,
+                "Tobramycin": 892
+              },
+              "seconds": 75.3
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.039502038764790845,
+            "sd": 0.04488484994240488
+          },
+          "lift": {
+            "mean": 14.230609465015903,
+            "sd": 16.169767191751358
+          },
+          "MRR": {
+            "mean": 0.036658010491668745,
+            "sd": 0.04552501648803262
+          },
+          "Hits@10": {
+            "mean": 0.1,
+            "sd": 0.12247448713915891
+          },
+          "Hits@50": {
+            "mean": 0.15,
+            "sd": 0.12247448713915891
+          },
+          "median_positive_rank": {
+            "Acetylcysteine": 18.0,
+            "Ivacaftor": 145.0,
+            "Aztreonam": 1193.0,
+            "Tobramycin": 895.0
+          }
+        }
+      },
+      "random_baseline": 0.002775850104094379
+    },
+    "PrimeKG__PAH-classout": {
+      "task": "PrimeKG__PAH-classout",
+      "evaluable": true,
+      "graph": "PrimeKG",
+      "disease": "PAH",
+      "n_ent": 22091,
+      "disease_idx": 19830,
+      "composition": {
+        "drug_target": 16380,
+        "gene_disease": 80411,
+        "indication": 9373
+      },
+      "held_out_concepts": 21,
+      "merged_salt_forms": 0,
+      "candidates": 1441,
+      "positives": 7,
+      "models": {
+        "rgcn": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.03078709902911658,
+              "lift": 6.337744242993856,
+              "MRR": 0.025621521306780772,
+              "Hits@10": 0.14285714285714285,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "Sildenafil": 306,
+                "Macitentan": 6,
+                "Epoprostenol": 1424,
+                "Iloprost": 396,
+                "Bosentan": 580,
+                "Treprostinil": 563,
+                "Tadalafil": 372
+              },
+              "seconds": 78.1
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.01804936166899746,
+              "lift": 3.715590023575049,
+              "MRR": 0.00850156112460931,
+              "Hits@10": 0.0,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "Sildenafil": 183,
+                "Macitentan": 28,
+                "Epoprostenol": 1329,
+                "Iloprost": 191,
+                "Bosentan": 326,
+                "Treprostinil": 271,
+                "Tadalafil": 179
+              },
+              "seconds": 77.9
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.0075860495862912,
+              "lift": 1.561642493406517,
+              "MRR": 0.0025210510577476906,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 297,
+                "Macitentan": 233,
+                "Epoprostenol": 1400,
+                "Iloprost": 700,
+                "Bosentan": 271,
+                "Treprostinil": 780,
+                "Tadalafil": 348
+              },
+              "seconds": 77.5
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.018346481630117057,
+              "lift": 3.7767542898569544,
+              "MRR": 0.011614430548791882,
+              "Hits@10": 0.0,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "Sildenafil": 159,
+                "Macitentan": 16,
+                "Epoprostenol": 1323,
+                "Iloprost": 538,
+                "Bosentan": 231,
+                "Treprostinil": 571,
+                "Tadalafil": 262
+              },
+              "seconds": 74.2
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.011601887862895897,
+              "lift": 2.3883314872047126,
+              "MRR": 0.003977713439092401,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 202,
+                "Macitentan": 203,
+                "Epoprostenol": 1223,
+                "Iloprost": 216,
+                "Bosentan": 399,
+                "Treprostinil": 513,
+                "Tadalafil": 124
+              },
+              "seconds": 72.6
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.01727417595548364,
+            "sd": 0.007878889351868866
+          },
+          "lift": {
+            "mean": 3.556012507407418,
+            "sd": 1.621925650863291
+          },
+          "MRR": {
+            "mean": 0.010447255495404411,
+            "sd": 0.00824725479550642
+          },
+          "Hits@10": {
+            "mean": 0.02857142857142857,
+            "sd": 0.05714285714285714
+          },
+          "Hits@50": {
+            "mean": 0.08571428571428572,
+            "sd": 0.06998542122237651
+          },
+          "median_positive_rank": {
+            "Sildenafil": 202.0,
+            "Macitentan": 28.0,
+            "Epoprostenol": 1329.0,
+            "Iloprost": 396.0,
+            "Bosentan": 326.0,
+            "Treprostinil": 563.0,
+            "Tadalafil": 262.0
+          }
+        },
+        "distmult": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.005589889998564338,
+              "lift": 1.150718783990173,
+              "MRR": 0.002185549436072054,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 1114,
+                "Macitentan": 782,
+                "Epoprostenol": 678,
+                "Iloprost": 141,
+                "Bosentan": 1148,
+                "Treprostinil": 823,
+                "Tadalafil": 405
+              },
+              "seconds": 75.4
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.005794686914247699,
+              "lift": 1.192877691918705,
+              "MRR": 0.0020442566269979422,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 1411,
+                "Macitentan": 564,
+                "Epoprostenol": 1247,
+                "Iloprost": 312,
+                "Bosentan": 274,
+                "Treprostinil": 290,
+                "Tadalafil": 1383
+              },
+              "seconds": 75.4
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.015980475720789495,
+              "lift": 3.2896950733796664,
+              "MRR": 0.011486758989669592,
+              "Hits@10": 0.0,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "Sildenafil": 1404,
+                "Macitentan": 180,
+                "Epoprostenol": 720,
+                "Iloprost": 258,
+                "Bosentan": 751,
+                "Treprostinil": 15,
+                "Tadalafil": 1141
+              },
+              "seconds": 79.2
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.009939058032281418,
+              "lift": 2.046026089216789,
+              "MRR": 0.005339225569919603,
+              "Hits@10": 0.0,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "Sildenafil": 341,
+                "Macitentan": 207,
+                "Epoprostenol": 1133,
+                "Iloprost": 1240,
+                "Bosentan": 533,
+                "Treprostinil": 604,
+                "Tadalafil": 41
+              },
+              "seconds": 83.2
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.011190088330253862,
+              "lift": 2.3035596119851163,
+              "MRR": 0.007555652441619847,
+              "Hits@10": 0.0,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "Sildenafil": 973,
+                "Macitentan": 683,
+                "Epoprostenol": 296,
+                "Iloprost": 23,
+                "Bosentan": 1116,
+                "Treprostinil": 595,
+                "Tadalafil": 1037
+              },
+              "seconds": 81.7
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.009698839799227362,
+            "sd": 0.003843601307250891
+          },
+          "lift": {
+            "mean": 1.99657545009809,
+            "sd": 0.7912327833926478
+          },
+          "MRR": {
+            "mean": 0.0057222886128558085,
+            "sd": 0.0035432618374102165
+          },
+          "Hits@10": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "Hits@50": {
+            "mean": 0.08571428571428572,
+            "sd": 0.06998542122237651
+          },
+          "median_positive_rank": {
+            "Sildenafil": 1114.0,
+            "Macitentan": 564.0,
+            "Epoprostenol": 720.0,
+            "Iloprost": 258.0,
+            "Bosentan": 751.0,
+            "Treprostinil": 595.0,
+            "Tadalafil": 1037.0
+          }
+        }
+      },
+      "random_baseline": 0.004857737682165163
+    },
+    "PrimeKG__PAH": {
+      "task": "PrimeKG__PAH",
+      "evaluable": true,
+      "graph": "PrimeKG",
+      "disease": "PAH",
+      "n_ent": 22091,
+      "disease_idx": 19830,
+      "composition": {
+        "drug_target": 16380,
+        "gene_disease": 80411,
+        "indication": 9376
+      },
+      "held_out_concepts": 21,
+      "merged_salt_forms": 0,
+      "candidates": 1441,
+      "positives": 7,
+      "models": {
+        "distmult": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.0066854099186229934,
+              "lift": 1.3762393846765335,
+              "MRR": 0.0024322348836987974,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 690,
+                "Macitentan": 540,
+                "Epoprostenol": 1334,
+                "Iloprost": 376,
+                "Bosentan": 159,
+                "Treprostinil": 874,
+                "Tadalafil": 347
+              },
+              "seconds": 63.5
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.0035216747109766437,
+              "lift": 0.7249618940739062,
+              "MRR": 0.0009756583990694121,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 1218,
+                "Macitentan": 824,
+                "Epoprostenol": 1385,
+                "Iloprost": 917,
+                "Bosentan": 1366,
+                "Treprostinil": 838,
+                "Tadalafil": 946
+              },
+              "seconds": 62.2
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.005435481126442913,
+              "lift": 1.1189326147434626,
+              "MRR": 0.002325186973464634,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 1048,
+                "Macitentan": 1013,
+                "Epoprostenol": 1265,
+                "Iloprost": 467,
+                "Bosentan": 1179,
+                "Treprostinil": 116,
+                "Tadalafil": 517
+              },
+              "seconds": 66.3
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.010048724304100181,
+              "lift": 2.0686016746011946,
+              "MRR": 0.005722042956499721,
+              "Hits@10": 0.0,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "Sildenafil": 1198,
+                "Macitentan": 337,
+                "Epoprostenol": 957,
+                "Iloprost": 237,
+                "Bosentan": 401,
+                "Treprostinil": 36,
+                "Tadalafil": 1396
+              },
+              "seconds": 65.0
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.004524338610249758,
+              "lift": 0.9313674196242716,
+              "MRR": 0.0014550625633082345,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 1071,
+                "Macitentan": 783,
+                "Epoprostenol": 1313,
+                "Iloprost": 383,
+                "Bosentan": 1201,
+                "Treprostinil": 706,
+                "Tadalafil": 425
+              },
+              "seconds": 64.6
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.006043125734078498,
+            "sd": 0.0022579198584747736
+          },
+          "lift": {
+            "mean": 1.2440205975438736,
+            "sd": 0.4648089308660213
+          },
+          "MRR": {
+            "mean": 0.0025820371552081603,
+            "sd": 0.0016612389116269566
+          },
+          "Hits@10": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "Hits@50": {
+            "mean": 0.02857142857142857,
+            "sd": 0.05714285714285714
+          },
+          "median_positive_rank": {
+            "Sildenafil": 1071.0,
+            "Macitentan": 783.0,
+            "Epoprostenol": 1313.0,
+            "Iloprost": 383.0,
+            "Bosentan": 1179.0,
+            "Treprostinil": 706.0,
+            "Tadalafil": 517.0
+          }
+        },
+        "complex": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.007270976949808859,
+              "lift": 1.4967825406677953,
+              "MRR": 0.004277615994975267,
+              "Hits@10": 0.0,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "Sildenafil": 1082,
+                "Macitentan": 670,
+                "Epoprostenol": 1351,
+                "Iloprost": 43,
+                "Bosentan": 795,
+                "Treprostinil": 828,
+                "Tadalafil": 939
+              },
+              "seconds": 261.9
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.006799802163442205,
+              "lift": 1.399787845360031,
+              "MRR": 0.0023499815235674764,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 761,
+                "Macitentan": 556,
+                "Epoprostenol": 578,
+                "Iloprost": 289,
+                "Bosentan": 854,
+                "Treprostinil": 177,
+                "Tadalafil": 754
+              },
+              "seconds": 266.4
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.01955517152008441,
+              "lift": 4.025571737205948,
+              "MRR": 0.01584076554664762,
+              "Hits@10": 0.14285714285714285,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "Sildenafil": 824,
+                "Macitentan": 757,
+                "Epoprostenol": 999,
+                "Iloprost": 185,
+                "Bosentan": 1307,
+                "Treprostinil": 10,
+                "Tadalafil": 848
+              },
+              "seconds": 305.7
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.0055012524517987675,
+              "lift": 1.1324721118631462,
+              "MRR": 0.002013975642330626,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 1268,
+                "Macitentan": 184,
+                "Epoprostenol": 723,
+                "Iloprost": 397,
+                "Bosentan": 754,
+                "Treprostinil": 543,
+                "Tadalafil": 1243
+              },
+              "seconds": 315.2
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.008549710220936589,
+              "lift": 1.7600189183385178,
+              "MRR": 0.0043367109593709765,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 1188,
+                "Macitentan": 304,
+                "Epoprostenol": 545,
+                "Iloprost": 283,
+                "Bosentan": 890,
+                "Treprostinil": 53,
+                "Tadalafil": 1155
+              },
+              "seconds": 350.2
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.009535382661214165,
+            "sd": 0.005103976084740527
+          },
+          "lift": {
+            "mean": 1.9629266306870874,
+            "sd": 1.0506899340158715
+          },
+          "MRR": {
+            "mean": 0.005763809933378394,
+            "sd": 0.005128467606564504
+          },
+          "Hits@10": {
+            "mean": 0.02857142857142857,
+            "sd": 0.05714285714285714
+          },
+          "Hits@50": {
+            "mean": 0.05714285714285714,
+            "sd": 0.06998542122237653
+          },
+          "median_positive_rank": {
+            "Sildenafil": 1082.0,
+            "Macitentan": 556.0,
+            "Epoprostenol": 723.0,
+            "Iloprost": 283.0,
+            "Bosentan": 854.0,
+            "Treprostinil": 177.0,
+            "Tadalafil": 939.0
+          }
+        },
+        "rotate": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.009700188471848809,
+              "lift": 1.9968530839905905,
+              "MRR": 0.004728789247481229,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 947,
+                "Macitentan": 57,
+                "Epoprostenol": 1224,
+                "Iloprost": 232,
+                "Bosentan": 1335,
+                "Treprostinil": 421,
+                "Tadalafil": 160
+              },
+              "seconds": 363.8
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.007424748295278982,
+              "lift": 1.5284374704995733,
+              "MRR": 0.004131490954822218,
+              "Hits@10": 0.0,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "Sildenafil": 1069,
+                "Macitentan": 273,
+                "Epoprostenol": 1110,
+                "Iloprost": 908,
+                "Bosentan": 658,
+                "Treprostinil": 50,
+                "Tadalafil": 1250
+              },
+              "seconds": 376.0
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.004675123571255889,
+              "lift": 0.9624075808828194,
+              "MRR": 0.0013724160629274456,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 693,
+                "Macitentan": 821,
+                "Epoprostenol": 1053,
+                "Iloprost": 1043,
+                "Bosentan": 636,
+                "Treprostinil": 428,
+                "Tadalafil": 886
+              },
+              "seconds": 399.5
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.0056215389556790426,
+              "lift": 1.1572339478762144,
+              "MRR": 0.0026286426622053904,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 1252,
+                "Macitentan": 433,
+                "Epoprostenol": 1039,
+                "Iloprost": 1359,
+                "Bosentan": 853,
+                "Treprostinil": 91,
+                "Tadalafil": 698
+              },
+              "seconds": 410.1
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.005279751168954535,
+              "lift": 1.0868744906376409,
+              "MRR": 0.0019185082956415854,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 416,
+                "Macitentan": 183,
+                "Epoprostenol": 1092,
+                "Iloprost": 975,
+                "Bosentan": 955,
+                "Treprostinil": 712,
+                "Tadalafil": 856
+              },
+              "seconds": 356.5
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.006540270092603452,
+            "sd": 0.0018264244993662943
+          },
+          "lift": {
+            "mean": 1.3463613147773679,
+            "sd": 0.37598252908383284
+          },
+          "MRR": {
+            "mean": 0.0029559694446155737,
+            "sd": 0.0012818619773720154
+          },
+          "Hits@10": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "Hits@50": {
+            "mean": 0.02857142857142857,
+            "sd": 0.05714285714285714
+          },
+          "median_positive_rank": {
+            "Sildenafil": 947.0,
+            "Macitentan": 273.0,
+            "Epoprostenol": 1092.0,
+            "Iloprost": 975.0,
+            "Bosentan": 853.0,
+            "Treprostinil": 421.0,
+            "Tadalafil": 856.0
+          }
+        },
+        "rgcn": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.0341294549654129,
+              "lift": 7.025792086451427,
+              "MRR": 0.0158870397745769,
+              "Hits@10": 0.0,
+              "Hits@50": 0.2857142857142857,
+              "positive_ranks": {
+                "Sildenafil": 83,
+                "Macitentan": 25,
+                "Epoprostenol": 1327,
+                "Iloprost": 636,
+                "Bosentan": 26,
+                "Treprostinil": 505,
+                "Tadalafil": 61
+              },
+              "seconds": 87.9
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.08686100419151498,
+              "lift": 17.880958148567583,
+              "MRR": 0.04602166333062917,
+              "Hits@10": 0.14285714285714285,
+              "Hits@50": 0.42857142857142855,
+              "positive_ranks": {
+                "Sildenafil": 7,
+                "Macitentan": 133,
+                "Epoprostenol": 1405,
+                "Iloprost": 536,
+                "Bosentan": 13,
+                "Treprostinil": 732,
+                "Tadalafil": 11
+              },
+              "seconds": 86.4
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.22268795427610025,
+              "lift": 45.841906015980065,
+              "MRR": 0.18062384682849858,
+              "Hits@10": 0.2857142857142857,
+              "Hits@50": 0.2857142857142857,
+              "positive_ranks": {
+                "Sildenafil": 256,
+                "Macitentan": 4,
+                "Epoprostenol": 1276,
+                "Iloprost": 922,
+                "Bosentan": 1,
+                "Treprostinil": 369,
+                "Tadalafil": 170
+              },
+              "seconds": 86.4
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.022342560144511327,
+              "lift": 4.599375595462975,
+              "MRR": 0.015172856133903085,
+              "Hits@10": 0.0,
+              "Hits@50": 0.2857142857142857,
+              "positive_ranks": {
+                "Sildenafil": 312,
+                "Macitentan": 13,
+                "Epoprostenol": 1343,
+                "Iloprost": 730,
+                "Bosentan": 50,
+                "Treprostinil": 1037,
+                "Tadalafil": 333
+              },
+              "seconds": 86.2
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.013777755331734169,
+              "lift": 2.8362493475755626,
+              "MRR": 0.00566424122987484,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "Sildenafil": 106,
+                "Macitentan": 197,
+                "Epoprostenol": 1116,
+                "Iloprost": 285,
+                "Bosentan": 333,
+                "Treprostinil": 538,
+                "Tadalafil": 63
+              },
+              "seconds": 87.1
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.07595974578185472,
+            "sd": 0.07763914008364763
+          },
+          "lift": {
+            "mean": 15.636856238807521,
+            "sd": 15.982571551505174
+          },
+          "MRR": {
+            "mean": 0.05267392945949652,
+            "sd": 0.0653987011187408
+          },
+          "Hits@10": {
+            "mean": 0.08571428571428572,
+            "sd": 0.11428571428571428
+          },
+          "Hits@50": {
+            "mean": 0.2571428571428571,
+            "sd": 0.13997084244475302
+          },
+          "median_positive_rank": {
+            "Sildenafil": 106.0,
+            "Macitentan": 25.0,
+            "Epoprostenol": 1327.0,
+            "Iloprost": 636.0,
+            "Bosentan": 26.0,
+            "Treprostinil": 538.0,
+            "Tadalafil": 63.0
+          }
+        }
+      },
+      "random_baseline": 0.004857737682165163
+    },
+    "PulmoKG-noKD__CF": {
+      "task": "PulmoKG-noKD__CF",
+      "evaluable": true,
+      "graph": "PulmoKG-noKD",
+      "disease": "CF",
+      "n_ent": 39764,
+      "disease_idx": 29164,
+      "composition": {
+        "drug_target": 14602,
+        "gene_disease": 304530,
+        "indication": 9317
+      },
+      "held_out_concepts": 6,
+      "merged_salt_forms": 4,
+      "candidates": 1441,
+      "positives": 4,
+      "models": {
+        "distmult": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.0034915431629816565,
+              "lift": 1.2578284244641418,
+              "MRR": 0.0020954622812548417,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 798,
+                "IVACAFTOR": 186,
+                "AZTREONAM": 1080,
+                "TOBRAMYCIN": 1210
+              },
+              "seconds": 229.6
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.004198097617275845,
+              "lift": 1.512364666623623,
+              "MRR": 0.0023673637185710936,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 206,
+                "IVACAFTOR": 383,
+                "AZTREONAM": 769,
+                "TOBRAMYCIN": 1421
+              },
+              "seconds": 236.7
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.015790627494502996,
+              "lift": 5.688573554894704,
+              "MRR": 0.008813470814573435,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 149,
+                "IVACAFTOR": 628,
+                "AZTREONAM": 103,
+                "TOBRAMYCIN": 58
+              },
+              "seconds": 245.9
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.015158508801191467,
+              "lift": 5.460852795629226,
+              "MRR": 0.011750986620220465,
+              "Hits@10": 0.0,
+              "Hits@50": 0.25,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 811,
+                "IVACAFTOR": 27,
+                "AZTREONAM": 823,
+                "TOBRAMYCIN": 133
+              },
+              "seconds": 256.4
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.0028397823067239526,
+              "lift": 1.0230315759973039,
+              "MRR": 0.0015847341301969732,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 884,
+                "IVACAFTOR": 275,
+                "AZTREONAM": 1340,
+                "TOBRAMYCIN": 1212
+              },
+              "seconds": 288.7
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.008295711876535184,
+            "sd": 0.005880635830694538
+          },
+          "lift": {
+            "mean": 2.9885302035217998,
+            "sd": 2.118499058007707
+          },
+          "MRR": {
+            "mean": 0.005322403512963362,
+            "sd": 0.004162446732043405
+          },
+          "Hits@10": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "Hits@50": {
+            "mean": 0.05,
+            "sd": 0.1
+          },
+          "median_positive_rank": {
+            "ACETYLCYSTEINE": 798.0,
+            "IVACAFTOR": 275.0,
+            "AZTREONAM": 823.0,
+            "TOBRAMYCIN": 1210.0
+          }
+        },
+        "complex": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.003665530277128793,
+              "lift": 1.3205072823356478,
+              "MRR": 0.002468951171859842,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 1281,
+                "IVACAFTOR": 135,
+                "AZTREONAM": 1301,
+                "TOBRAMYCIN": 1088
+              },
+              "seconds": 1120.2
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.007680355286303015,
+              "lift": 2.7668479918906614,
+              "MRR": 0.00610434885502057,
+              "Hits@10": 0.0,
+              "Hits@50": 0.25,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 897,
+                "IVACAFTOR": 600,
+                "AZTREONAM": 48,
+                "TOBRAMYCIN": 1246
+              },
+              "seconds": 1220.2
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.008602856831052445,
+              "lift": 3.099179173386643,
+              "MRR": 0.005718800439801807,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 1112,
+                "IVACAFTOR": 144,
+                "AZTREONAM": 71,
+                "TOBRAMYCIN": 1056
+              },
+              "seconds": 1125.8
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.006435900326981621,
+              "lift": 2.318533092795129,
+              "MRR": 0.0040257732927425115,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 112,
+                "IVACAFTOR": 1200,
+                "AZTREONAM": 181,
+                "TOBRAMYCIN": 1225
+              },
+              "seconds": 1269.5
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.0077943629961022606,
+              "lift": 2.8079192693458395,
+              "MRR": 0.006345139979183963,
+              "Hits@10": 0.0,
+              "Hits@50": 0.25,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 823,
+                "IVACAFTOR": 45,
+                "AZTREONAM": 1405,
+                "TOBRAMYCIN": 812
+              },
+              "seconds": 987.2
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.006835801143513627,
+            "sd": 0.0017300367832803769
+          },
+          "lift": {
+            "mean": 2.462597361950784,
+            "sd": 0.6232457511767557
+          },
+          "MRR": {
+            "mean": 0.004932602747721738,
+            "sd": 0.001475010232434588
+          },
+          "Hits@10": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "Hits@50": {
+            "mean": 0.1,
+            "sd": 0.12247448713915891
+          },
+          "median_positive_rank": {
+            "ACETYLCYSTEINE": 897.0,
+            "IVACAFTOR": 144.0,
+            "AZTREONAM": 181.0,
+            "TOBRAMYCIN": 1088.0
+          }
+        },
+        "rotate": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.004943699724193613,
+              "lift": 1.7809678256407493,
+              "MRR": 0.0025014402352890753,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 814,
+                "IVACAFTOR": 633,
+                "AZTREONAM": 342,
+                "TOBRAMYCIN": 234
+              },
+              "seconds": 1054.9
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.0027069040547704434,
+              "lift": 0.9751621857310523,
+              "MRR": 0.0012820951144579171,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 1195,
+                "IVACAFTOR": 512,
+                "AZTREONAM": 1176,
+                "TOBRAMYCIN": 672
+              },
+              "seconds": 981.1
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.002378140456882862,
+              "lift": 0.8567250995920511,
+              "MRR": 0.0010890455383825335,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 1292,
+                "IVACAFTOR": 599,
+                "AZTREONAM": 1009,
+                "TOBRAMYCIN": 1085
+              },
+              "seconds": 1110.3
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.0021717069418260657,
+              "lift": 0.7823574257928402,
+              "MRR": 0.0009427512922061808,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 991,
+                "IVACAFTOR": 850,
+                "AZTREONAM": 1177,
+                "TOBRAMYCIN": 1359
+              },
+              "seconds": 1111.0
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.0020940418054116315,
+              "lift": 0.7543785603995403,
+              "MRR": 0.0009594653997553229,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 1201,
+                "IVACAFTOR": 665,
+                "AZTREONAM": 1252,
+                "TOBRAMYCIN": 1423
+              },
+              "seconds": 1102.4
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.0028588985966169233,
+            "sd": 0.0010637541776823973
+          },
+          "lift": {
+            "mean": 1.0299182194312464,
+            "sd": 0.3832174425100837
+          },
+          "MRR": {
+            "mean": 0.001354959516018206,
+            "sd": 0.0005859639442753176
+          },
+          "Hits@10": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "Hits@50": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "median_positive_rank": {
+            "ACETYLCYSTEINE": 1195.0,
+            "IVACAFTOR": 633.0,
+            "AZTREONAM": 1176.0,
+            "TOBRAMYCIN": 1085.0
+          }
+        },
+        "rgcn": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.01456685133763592,
+              "lift": 5.24770819438334,
+              "MRR": 0.00799908295090333,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 291,
+                "IVACAFTOR": 93,
+                "AZTREONAM": 347,
+                "TOBRAMYCIN": 67
+              },
+              "seconds": 121.2
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.009902539524531436,
+              "lift": 3.56738986371245,
+              "MRR": 0.004929143223031173,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 149,
+                "IVACAFTOR": 341,
+                "AZTREONAM": 410,
+                "TOBRAMYCIN": 131
+              },
+              "seconds": 118.8
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.01757344032238431,
+              "lift": 6.330831876138948,
+              "MRR": 0.009625581975946625,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 166,
+                "IVACAFTOR": 51,
+                "AZTREONAM": 291,
+                "TOBRAMYCIN": 106
+              },
+              "seconds": 121.8
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.012864146943238428,
+              "lift": 4.634308936301644,
+              "MRR": 0.006708931350993221,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 130,
+                "IVACAFTOR": 527,
+                "AZTREONAM": 178,
+                "TOBRAMYCIN": 86
+              },
+              "seconds": 120.2
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.009139403080308682,
+              "lift": 3.292469959681203,
+              "MRR": 0.005145211130437532,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 100,
+                "IVACAFTOR": 1303,
+                "AZTREONAM": 259,
+                "TOBRAMYCIN": 168
+              },
+              "seconds": 120.5
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.012809276241619755,
+            "sd": 0.003088897141798679
+          },
+          "lift": {
+            "mean": 4.6145417660435175,
+            "sd": 1.112775195332974
+          },
+          "MRR": {
+            "mean": 0.006881590126262377,
+            "sd": 0.0017683412263482328
+          },
+          "Hits@10": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "Hits@50": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "median_positive_rank": {
+            "ACETYLCYSTEINE": 149.0,
+            "IVACAFTOR": 341.0,
+            "AZTREONAM": 291.0,
+            "TOBRAMYCIN": 106.0
+          }
+        }
+      },
+      "random_baseline": 0.002775850104094379
+    },
+    "PulmoKG-noKD__PAH-classout": {
+      "task": "PulmoKG-noKD__PAH-classout",
+      "evaluable": true,
+      "graph": "PulmoKG-noKD",
+      "disease": "PAH",
+      "n_ent": 39762,
+      "disease_idx": 32410,
+      "composition": {
+        "drug_target": 14597,
+        "gene_disease": 304530,
+        "indication": 9294
+      },
+      "held_out_concepts": 33,
+      "merged_salt_forms": 5,
+      "candidates": 1441,
+      "positives": 7,
+      "models": {
+        "rgcn": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.0739398606516104,
+              "lift": 15.2210484569958,
+              "MRR": 0.042179598691639265,
+              "Hits@10": 0.14285714285714285,
+              "Hits@50": 0.5714285714285714,
+              "positive_ranks": {
+                "SILDENAFIL": 1256,
+                "MACITENTAN": 6,
+                "EPOPROSTENOL": 27,
+                "ILOPROST": 15,
+                "BOSENTAN": 353,
+                "TREPROSTINIL": 49,
+                "TADALAFIL": 1177
+              },
+              "seconds": 125.3
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.20276582163402437,
+              "lift": 41.7407927106613,
+              "MRR": 0.12628796105257864,
+              "Hits@10": 0.42857142857142855,
+              "Hits@50": 0.42857142857142855,
+              "positive_ranks": {
+                "SILDENAFIL": 1019,
+                "MACITENTAN": 247,
+                "EPOPROSTENOL": 2,
+                "ILOPROST": 8,
+                "BOSENTAN": 382,
+                "TREPROSTINIL": 4,
+                "TADALAFIL": 731
+              },
+              "seconds": 123.3
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.1521711213865067,
+              "lift": 31.325512273993738,
+              "MRR": 0.08141819303754469,
+              "Hits@10": 0.42857142857142855,
+              "Hits@50": 0.42857142857142855,
+              "positive_ranks": {
+                "SILDENAFIL": 558,
+                "MACITENTAN": 227,
+                "EPOPROSTENOL": 7,
+                "ILOPROST": 4,
+                "BOSENTAN": 477,
+                "TREPROSTINIL": 6,
+                "TADALAFIL": 474
+              },
+              "seconds": 115.2
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.013085157928236784,
+              "lift": 2.6936732249413153,
+              "MRR": 0.00459024513274634,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "SILDENAFIL": 1113,
+                "MACITENTAN": 157,
+                "EPOPROSTENOL": 136,
+                "ILOPROST": 138,
+                "BOSENTAN": 605,
+                "TREPROSTINIL": 137,
+                "TADALAFIL": 762
+              },
+              "seconds": 116.4
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.07137353944640232,
+              "lift": 14.692752906037963,
+              "MRR": 0.03629077261204526,
+              "Hits@10": 0.14285714285714285,
+              "Hits@50": 0.42857142857142855,
+              "positive_ranks": {
+                "SILDENAFIL": 1140,
+                "MACITENTAN": 21,
+                "EPOPROSTENOL": 9,
+                "ILOPROST": 14,
+                "BOSENTAN": 469,
+                "TREPROSTINIL": 51,
+                "TADALAFIL": 794
+              },
+              "seconds": 117.9
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.1026671002093561,
+            "sd": 0.06678303342055031
+          },
+          "lift": {
+            "mean": 21.134755914526025,
+            "sd": 13.747764451287571
+          },
+          "MRR": {
+            "mean": 0.05815335410531084,
+            "sd": 0.04191829521527267
+          },
+          "Hits@10": {
+            "mean": 0.22857142857142856,
+            "sd": 0.17142857142857143
+          },
+          "Hits@50": {
+            "mean": 0.37142857142857144,
+            "sd": 0.19378085666072192
+          },
+          "median_positive_rank": {
+            "SILDENAFIL": 1113.0,
+            "MACITENTAN": 157.0,
+            "EPOPROSTENOL": 9.0,
+            "ILOPROST": 14.0,
+            "BOSENTAN": 469.0,
+            "TREPROSTINIL": 49.0,
+            "TADALAFIL": 762.0
+          }
+        },
+        "distmult": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.16229930049035837,
+              "lift": 33.41047028665806,
+              "MRR": 0.15120643322329924,
+              "Hits@10": 0.14285714285714285,
+              "Hits@50": 0.2857142857142857,
+              "positive_ranks": {
+                "SILDENAFIL": 816,
+                "MACITENTAN": 268,
+                "EPOPROSTENOL": 1042,
+                "ILOPROST": 1030,
+                "BOSENTAN": 1,
+                "TREPROSTINIL": 642,
+                "TADALAFIL": 20
+              },
+              "seconds": 285.1
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.020365622712111616,
+              "lift": 4.192408904021835,
+              "MRR": 0.013475128482892748,
+              "Hits@10": 0.0,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "SILDENAFIL": 973,
+                "MACITENTAN": 111,
+                "EPOPROSTENOL": 492,
+                "ILOPROST": 962,
+                "BOSENTAN": 14,
+                "TREPROSTINIL": 915,
+                "TADALAFIL": 115
+              },
+              "seconds": 277.3
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.004256002431617057,
+              "lift": 0.87612850056574,
+              "MRR": 0.0013943544567938215,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "SILDENAFIL": 1037,
+                "MACITENTAN": 284,
+                "EPOPROSTENOL": 669,
+                "ILOPROST": 1040,
+                "BOSENTAN": 1211,
+                "TREPROSTINIL": 1050,
+                "TADALAFIL": 961
+              },
+              "seconds": 280.4
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.009520814097098717,
+              "lift": 1.9599275877027502,
+              "MRR": 0.005753325358031088,
+              "Hits@10": 0.0,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "SILDENAFIL": 622,
+                "MACITENTAN": 261,
+                "EPOPROSTENOL": 1171,
+                "ILOPROST": 675,
+                "BOSENTAN": 1026,
+                "TREPROSTINIL": 819,
+                "TADALAFIL": 33
+              },
+              "seconds": 270.0
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.004887596988024289,
+              "lift": 1.0061467513918574,
+              "MRR": 0.0015132624110808842,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "SILDENAFIL": 1163,
+                "MACITENTAN": 1157,
+                "EPOPROSTENOL": 902,
+                "ILOPROST": 727,
+                "BOSENTAN": 508,
+                "TREPROSTINIL": 383,
+                "TADALAFIL": 554
+              },
+              "seconds": 377.9
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.04026586734384201,
+            "sd": 0.06128910054069825
+          },
+          "lift": {
+            "mean": 8.289016406068049,
+            "sd": 12.616799125592312
+          },
+          "MRR": {
+            "mean": 0.03466850078641955,
+            "sd": 0.058434193315222524
+          },
+          "Hits@10": {
+            "mean": 0.02857142857142857,
+            "sd": 0.05714285714285714
+          },
+          "Hits@50": {
+            "mean": 0.11428571428571428,
+            "sd": 0.10690449676496976
+          },
+          "median_positive_rank": {
+            "SILDENAFIL": 973.0,
+            "MACITENTAN": 268.0,
+            "EPOPROSTENOL": 902.0,
+            "ILOPROST": 962.0,
+            "BOSENTAN": 508.0,
+            "TREPROSTINIL": 819.0,
+            "TADALAFIL": 115.0
+          }
+        }
+      },
+      "random_baseline": 0.004857737682165163
+    },
+    "PulmoKG-noKD__PAH": {
+      "task": "PulmoKG-noKD__PAH",
+      "evaluable": true,
+      "graph": "PulmoKG-noKD",
+      "disease": "PAH",
+      "n_ent": 39763,
+      "disease_idx": 32410,
+      "composition": {
+        "drug_target": 14597,
+        "gene_disease": 304530,
+        "indication": 9297
+      },
+      "held_out_concepts": 33,
+      "merged_salt_forms": 5,
+      "candidates": 1441,
+      "positives": 7,
+      "models": {
+        "distmult": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.01863823749699198,
+              "lift": 3.836814319023635,
+              "MRR": 0.007125692979892404,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "SILDENAFIL": 910,
+                "MACITENTAN": 173,
+                "EPOPROSTENOL": 57,
+                "ILOPROST": 258,
+                "BOSENTAN": 78,
+                "TREPROSTINIL": 208,
+                "TADALAFIL": 253
+              },
+              "seconds": 228.2
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.01762951737848703,
+              "lift": 3.6291620774856876,
+              "MRR": 0.011179819137393332,
+              "Hits@10": 0.0,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "SILDENAFIL": 358,
+                "MACITENTAN": 1054,
+                "EPOPROSTENOL": 387,
+                "ILOPROST": 198,
+                "BOSENTAN": 1417,
+                "TREPROSTINIL": 136,
+                "TADALAFIL": 17
+              },
+              "seconds": 236.0
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.005291067781240559,
+              "lift": 1.0892040961096636,
+              "MRR": 0.0017971670979692583,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "SILDENAFIL": 1403,
+                "MACITENTAN": 267,
+                "EPOPROSTENOL": 749,
+                "ILOPROST": 480,
+                "BOSENTAN": 386,
+                "TREPROSTINIL": 872,
+                "TADALAFIL": 1035
+              },
+              "seconds": 245.0
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.003285532633743195,
+              "lift": 0.6763503607462777,
+              "MRR": 0.000978511634400842,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "SILDENAFIL": 769,
+                "MACITENTAN": 599,
+                "EPOPROSTENOL": 1434,
+                "ILOPROST": 1428,
+                "BOSENTAN": 1241,
+                "TREPROSTINIL": 1433,
+                "TADALAFIL": 1022
+              },
+              "seconds": 255.5
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.010596750720792041,
+              "lift": 2.1814168269516188,
+              "MRR": 0.00632896722016188,
+              "Hits@10": 0.0,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "SILDENAFIL": 277,
+                "MACITENTAN": 185,
+                "EPOPROSTENOL": 1293,
+                "ILOPROST": 1063,
+                "BOSENTAN": 32,
+                "TREPROSTINIL": 1066,
+                "TADALAFIL": 722
+              },
+              "seconds": 288.8
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.011088221202250961,
+            "sd": 0.00623733567533599
+          },
+          "lift": {
+            "mean": 2.2825895360633766,
+            "sd": 1.2840001011655948
+          },
+          "MRR": {
+            "mean": 0.005482031613963543,
+            "sd": 0.0037347991639872704
+          },
+          "Hits@10": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "Hits@50": {
+            "mean": 0.05714285714285714,
+            "sd": 0.06998542122237653
+          },
+          "median_positive_rank": {
+            "SILDENAFIL": 769.0,
+            "MACITENTAN": 267.0,
+            "EPOPROSTENOL": 749.0,
+            "ILOPROST": 480.0,
+            "BOSENTAN": 386.0,
+            "TREPROSTINIL": 872.0,
+            "TADALAFIL": 722.0
+          }
+        },
+        "complex": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.022451609386205874,
+              "lift": 4.621824160788952,
+              "MRR": 0.009561705508739023,
+              "Hits@10": 0.0,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "SILDENAFIL": 269,
+                "MACITENTAN": 59,
+                "EPOPROSTENOL": 607,
+                "ILOPROST": 796,
+                "BOSENTAN": 39,
+                "TREPROSTINIL": 95,
+                "TADALAFIL": 139
+              },
+              "seconds": 1114.7
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.005338543781940869,
+              "lift": 1.0989773699681133,
+              "MRR": 0.0024308192080605097,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "SILDENAFIL": 1002,
+                "MACITENTAN": 96,
+                "EPOPROSTENOL": 842,
+                "ILOPROST": 679,
+                "BOSENTAN": 1162,
+                "TREPROSTINIL": 1397,
+                "TADALAFIL": 733
+              },
+              "seconds": 1222.0
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.004542972499426473,
+              "lift": 0.9352033388105069,
+              "MRR": 0.0013263397270719044,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "SILDENAFIL": 898,
+                "MACITENTAN": 935,
+                "EPOPROSTENOL": 1430,
+                "ILOPROST": 657,
+                "BOSENTAN": 512,
+                "TREPROSTINIL": 785,
+                "TADALAFIL": 605
+              },
+              "seconds": 1119.3
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.01367151007757421,
+              "lift": 2.8143780031120627,
+              "MRR": 0.007560296468163921,
+              "Hits@10": 0.0,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "SILDENAFIL": 275,
+                "MACITENTAN": 79,
+                "EPOPROSTENOL": 850,
+                "ILOPROST": 802,
+                "BOSENTAN": 32,
+                "TREPROSTINIL": 963,
+                "TADALAFIL": 522
+              },
+              "seconds": 1278.5
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.005837673765880084,
+              "lift": 1.2017268423761716,
+              "MRR": 0.002568659699526195,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "SILDENAFIL": 1302,
+                "MACITENTAN": 636,
+                "EPOPROSTENOL": 413,
+                "ILOPROST": 802,
+                "BOSENTAN": 101,
+                "TREPROSTINIL": 762,
+                "TADALAFIL": 1318
+              },
+              "seconds": 983.5
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.010368461902205502,
+            "sd": 0.006880073031351273
+          },
+          "lift": {
+            "mean": 2.1344219430111613,
+            "sd": 1.416312176882455
+          },
+          "MRR": {
+            "mean": 0.004689564122312311,
+            "sd": 0.003252393222900422
+          },
+          "Hits@10": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "Hits@50": {
+            "mean": 0.05714285714285714,
+            "sd": 0.06998542122237653
+          },
+          "median_positive_rank": {
+            "SILDENAFIL": 898.0,
+            "MACITENTAN": 96.0,
+            "EPOPROSTENOL": 842.0,
+            "ILOPROST": 796.0,
+            "BOSENTAN": 101.0,
+            "TREPROSTINIL": 785.0,
+            "TADALAFIL": 605.0
+          }
+        },
+        "rotate": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.00715033786276801,
+              "lift": 1.4719481228926719,
+              "MRR": 0.002320570853888042,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "SILDENAFIL": 811,
+                "MACITENTAN": 1092,
+                "EPOPROSTENOL": 725,
+                "ILOPROST": 378,
+                "BOSENTAN": 243,
+                "TREPROSTINIL": 365,
+                "TADALAFIL": 311
+              },
+              "seconds": 1053.0
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.004337008987221744,
+              "lift": 0.8928042786552192,
+              "MRR": 0.0015389894267208398,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "SILDENAFIL": 1087,
+                "MACITENTAN": 814,
+                "EPOPROSTENOL": 782,
+                "ILOPROST": 245,
+                "BOSENTAN": 1370,
+                "TREPROSTINIL": 544,
+                "TADALAFIL": 1437
+              },
+              "seconds": 983.7
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.006532739607372142,
+              "lift": 1.3448111106033225,
+              "MRR": 0.003064538747111175,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "SILDENAFIL": 940,
+                "MACITENTAN": 761,
+                "EPOPROSTENOL": 1283,
+                "ILOPROST": 441,
+                "BOSENTAN": 79,
+                "TREPROSTINIL": 1143,
+                "TADALAFIL": 401
+              },
+              "seconds": 1109.5
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.015690106348416714,
+              "lift": 3.229920464009784,
+              "MRR": 0.0050232818407563214,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "SILDENAFIL": 264,
+                "MACITENTAN": 186,
+                "EPOPROSTENOL": 140,
+                "ILOPROST": 138,
+                "BOSENTAN": 593,
+                "TREPROSTINIL": 132,
+                "TADALAFIL": 426
+              },
+              "seconds": 1110.8
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.006989205058101321,
+              "lift": 1.438777784103429,
+              "MRR": 0.0033768253703097243,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "SILDENAFIL": 420,
+                "MACITENTAN": 1255,
+                "EPOPROSTENOL": 72,
+                "ILOPROST": 305,
+                "BOSENTAN": 1189,
+                "TREPROSTINIL": 1104,
+                "TADALAFIL": 647
+              },
+              "seconds": 1100.8
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.008139879572775986,
+            "sd": 0.003907784348119569
+          },
+          "lift": {
+            "mean": 1.6756523520528852,
+            "sd": 0.804445320805757
+          },
+          "MRR": {
+            "mean": 0.0030648412477572206,
+            "sd": 0.0011674747054637533
+          },
+          "Hits@10": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "Hits@50": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "median_positive_rank": {
+            "SILDENAFIL": 811.0,
+            "MACITENTAN": 814.0,
+            "EPOPROSTENOL": 725.0,
+            "ILOPROST": 305.0,
+            "BOSENTAN": 593.0,
+            "TREPROSTINIL": 544.0,
+            "TADALAFIL": 426.0
+          }
+        },
+        "rgcn": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.018823495340887564,
+              "lift": 3.8749509694598543,
+              "MRR": 0.005987819774296985,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "SILDENAFIL": 286,
+                "MACITENTAN": 736,
+                "EPOPROSTENOL": 111,
+                "ILOPROST": 208,
+                "BOSENTAN": 136,
+                "TREPROSTINIL": 115,
+                "TADALAFIL": 139
+              },
+              "seconds": 122.9
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.033289303390456666,
+              "lift": 6.852840883664008,
+              "MRR": 0.023839846334756398,
+              "Hits@10": 0.14285714285714285,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "SILDENAFIL": 308,
+                "MACITENTAN": 404,
+                "EPOPROSTENOL": 420,
+                "ILOPROST": 346,
+                "BOSENTAN": 7,
+                "TREPROSTINIL": 194,
+                "TADALAFIL": 127
+              },
+              "seconds": 119.4
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.07910615786279684,
+              "lift": 16.284567640041466,
+              "MRR": 0.05674302983873991,
+              "Hits@10": 0.14285714285714285,
+              "Hits@50": 0.2857142857142857,
+              "positive_ranks": {
+                "SILDENAFIL": 346,
+                "MACITENTAN": 155,
+                "EPOPROSTENOL": 131,
+                "ILOPROST": 77,
+                "BOSENTAN": 3,
+                "TREPROSTINIL": 121,
+                "TADALAFIL": 39
+              },
+              "seconds": 121.9
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.02572412135823689,
+              "lift": 5.2954941253170515,
+              "MRR": 0.012539989203265137,
+              "Hits@10": 0.0,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "SILDENAFIL": 127,
+                "MACITENTAN": 200,
+                "EPOPROSTENOL": 280,
+                "ILOPROST": 281,
+                "BOSENTAN": 18,
+                "TREPROSTINIL": 290,
+                "TADALAFIL": 114
+              },
+              "seconds": 120.6
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.04855992120898765,
+              "lift": 9.996406637450173,
+              "MRR": 0.034801275598004645,
+              "Hits@10": 0.14285714285714285,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "SILDENAFIL": 55,
+                "MACITENTAN": 230,
+                "EPOPROSTENOL": 421,
+                "ILOPROST": 283,
+                "BOSENTAN": 5,
+                "TREPROSTINIL": 458,
+                "TADALAFIL": 77
+              },
+              "seconds": 121.0
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.04110059983227312,
+            "sd": 0.021418616871764436
+          },
+          "lift": {
+            "mean": 8.46085205118651,
+            "sd": 4.409175273173222
+          },
+          "MRR": {
+            "mean": 0.026782392149812616,
+            "sd": 0.01792127875085339
+          },
+          "Hits@10": {
+            "mean": 0.08571428571428572,
+            "sd": 0.06998542122237651
+          },
+          "Hits@50": {
+            "mean": 0.14285714285714285,
+            "sd": 0.09035079029052512
+          },
+          "median_positive_rank": {
+            "SILDENAFIL": 286.0,
+            "MACITENTAN": 230.0,
+            "EPOPROSTENOL": 280.0,
+            "ILOPROST": 281.0,
+            "BOSENTAN": 7.0,
+            "TREPROSTINIL": 194.0,
+            "TADALAFIL": 114.0
+          }
+        }
+      },
+      "random_baseline": 0.004857737682165163
+    },
+    "PulmoKG__CF": {
+      "task": "PulmoKG__CF",
+      "evaluable": true,
+      "graph": "PulmoKG",
+      "disease": "CF",
+      "n_ent": 40002,
+      "disease_idx": 29491,
+      "composition": {
+        "drug_target": 14602,
+        "gene_disease": 331217,
+        "indication": 9317
+      },
+      "held_out_concepts": 6,
+      "merged_salt_forms": 4,
+      "candidates": 1441,
+      "positives": 4,
+      "models": {
+        "distmult": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.003834474829700581,
+              "lift": 1.3813695573996343,
+              "MRR": 0.0020622149250206947,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 1162,
+                "IVACAFTOR": 249,
+                "AZTREONAM": 447,
+                "TOBRAMYCIN": 881
+              },
+              "seconds": 248.1
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.00803988474274371,
+              "lift": 2.896368478573421,
+              "MRR": 0.0043966209696444936,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 586,
+                "IVACAFTOR": 353,
+                "AZTREONAM": 264,
+                "TOBRAMYCIN": 108
+              },
+              "seconds": 256.8
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.0034211537018564667,
+              "lift": 1.2324706210937921,
+              "MRR": 0.0019604405944847617,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 223,
+                "IVACAFTOR": 926,
+                "AZTREONAM": 1423,
+                "TOBRAMYCIN": 635
+              },
+              "seconds": 268.1
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.015478873168451826,
+              "lift": 5.576264058934771,
+              "MRR": 0.011422596184307209,
+              "Hits@10": 0.0,
+              "Hits@50": 0.25,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 285,
+                "IVACAFTOR": 27,
+                "AZTREONAM": 368,
+                "TOBRAMYCIN": 412
+              },
+              "seconds": 291.3
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.004009347696977585,
+              "lift": 1.444367507836175,
+              "MRR": 0.002356966391957123,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 175,
+                "IVACAFTOR": 614,
+                "AZTREONAM": 785,
+                "TOBRAMYCIN": 1233
+              },
+              "seconds": 311.6
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.0069567468279460335,
+            "sd": 0.004576810853149339
+          },
+          "lift": {
+            "mean": 2.5061680447675587,
+            "sd": 1.6487961098470496
+          },
+          "MRR": {
+            "mean": 0.004439767813082856,
+            "sd": 0.003602766622037345
+          },
+          "Hits@10": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "Hits@50": {
+            "mean": 0.05,
+            "sd": 0.1
+          },
+          "median_positive_rank": {
+            "ACETYLCYSTEINE": 285.0,
+            "IVACAFTOR": 353.0,
+            "AZTREONAM": 447.0,
+            "TOBRAMYCIN": 635.0
+          }
+        },
+        "complex": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.003838664357293458,
+              "lift": 1.3828788347149683,
+              "MRR": 0.002357450375028761,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 1075,
+                "IVACAFTOR": 996,
+                "AZTREONAM": 888,
+                "TOBRAMYCIN": 157
+              },
+              "seconds": 1239.3
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.023276433812856014,
+              "lift": 8.38533528108138,
+              "MRR": 0.017861406433011984,
+              "Hits@10": 0.0,
+              "Hits@50": 0.25,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 90,
+                "IVACAFTOR": 1009,
+                "AZTREONAM": 264,
+                "TOBRAMYCIN": 18
+              },
+              "seconds": 1280.6
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.011931557545930229,
+              "lift": 4.298343605921365,
+              "MRR": 0.008662819062502429,
+              "Hits@10": 0.0,
+              "Hits@50": 0.25,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 372,
+                "IVACAFTOR": 36,
+                "AZTREONAM": 496,
+                "TOBRAMYCIN": 461
+              },
+              "seconds": 1398.9
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.03746457790575438,
+              "lift": 13.496614190548016,
+              "MRR": 0.027623520270579096,
+              "Hits@10": 0.0,
+              "Hits@50": 0.5,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 34,
+                "IVACAFTOR": 13,
+                "AZTREONAM": 396,
+                "TOBRAMYCIN": 612
+              },
+              "seconds": 1147.1
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.003418309604840941,
+              "lift": 1.231446035143949,
+              "MRR": 0.001718435670943663,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 476,
+                "IVACAFTOR": 354,
+                "AZTREONAM": 1246,
+                "TOBRAMYCIN": 873
+              },
+              "seconds": 1073.3
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.015985908645335004,
+            "sd": 0.012933853584218212
+          },
+          "lift": {
+            "mean": 5.758923589481936,
+            "sd": 4.6594207537146115
+          },
+          "MRR": {
+            "mean": 0.011644726362413187,
+            "sd": 0.009875682043914568
+          },
+          "Hits@10": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "Hits@50": {
+            "mean": 0.2,
+            "sd": 0.18708286933869708
+          },
+          "median_positive_rank": {
+            "ACETYLCYSTEINE": 372.0,
+            "IVACAFTOR": 354.0,
+            "AZTREONAM": 496.0,
+            "TOBRAMYCIN": 461.0
+          }
+        },
+        "rotate": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.002995618506969974,
+              "lift": 1.0791715671359332,
+              "MRR": 0.0013492263093355405,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 580,
+                "IVACAFTOR": 825,
+                "AZTREONAM": 1176,
+                "TOBRAMYCIN": 621
+              },
+              "seconds": 1085.0
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.0039695865942575275,
+              "lift": 1.4300435705812744,
+              "MRR": 0.0020029503409568247,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 837,
+                "IVACAFTOR": 262,
+                "AZTREONAM": 582,
+                "TOBRAMYCIN": 780
+              },
+              "seconds": 1164.6
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.003156339365031937,
+              "lift": 1.1370712562527554,
+              "MRR": 0.0014514245220688385,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 815,
+                "IVACAFTOR": 536,
+                "AZTREONAM": 532,
+                "TOBRAMYCIN": 1200
+              },
+              "seconds": 1206.1
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.0024814509609619876,
+              "lift": 0.893942708686556,
+              "MRR": 0.0012980818452906408,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 376,
+                "IVACAFTOR": 1392,
+                "AZTREONAM": 1309,
+                "TOBRAMYCIN": 952
+              },
+              "seconds": 1195.1
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.003408870596323346,
+              "lift": 1.2280456323254856,
+              "MRR": 0.0016819617001797749,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 347,
+                "IVACAFTOR": 612,
+                "AZTREONAM": 734,
+                "TOBRAMYCIN": 1177
+              },
+              "seconds": 1088.6
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.0032023732047089548,
+            "sd": 0.0004890507251416494
+          },
+          "lift": {
+            "mean": 1.1536549469964008,
+            "sd": 0.17618052373227924
+          },
+          "MRR": {
+            "mean": 0.0015567289435663239,
+            "sd": 0.0002591684643872399
+          },
+          "Hits@10": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "Hits@50": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "median_positive_rank": {
+            "ACETYLCYSTEINE": 580.0,
+            "IVACAFTOR": 612.0,
+            "AZTREONAM": 734.0,
+            "TOBRAMYCIN": 952.0
+          }
+        },
+        "rgcn": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.008327337614766906,
+              "lift": 2.9999233757197783,
+              "MRR": 0.004281246323410412,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 154,
+                "IVACAFTOR": 1425,
+                "AZTREONAM": 241,
+                "TOBRAMYCIN": 173
+              },
+              "seconds": 109.9
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.005264217188190899,
+              "lift": 1.8964342420457716,
+              "MRR": 0.0025283438937836315,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 465,
+                "IVACAFTOR": 596,
+                "AZTREONAM": 532,
+                "TOBRAMYCIN": 227
+              },
+              "seconds": 114.7
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.00873328763682293,
+              "lift": 3.1461668711654607,
+              "MRR": 0.004598907512234862,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 244,
+                "IVACAFTOR": 1043,
+                "AZTREONAM": 183,
+                "TOBRAMYCIN": 127
+              },
+              "seconds": 117.0
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.0032298172850277595,
+              "lift": 1.1635416769312503,
+              "MRR": 0.0016459425155186617,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 650,
+                "IVACAFTOR": 1440,
+                "AZTREONAM": 334,
+                "TOBRAMYCIN": 737
+              },
+              "seconds": 143.8
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.006754627401610483,
+              "lift": 2.4333545214301764,
+              "MRR": 0.0031946358349416977,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "ACETYLCYSTEINE": 254,
+                "IVACAFTOR": 1176,
+                "AZTREONAM": 258,
+                "TOBRAMYCIN": 243
+              },
+              "seconds": 209.7
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.006461857425283796,
+            "sd": 0.002030051792837571
+          },
+          "lift": {
+            "mean": 2.3278841374584878,
+            "sd": 0.7313261583697349
+          },
+          "MRR": {
+            "mean": 0.0032498152159778533,
+            "sd": 0.0010936062751573836
+          },
+          "Hits@10": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "Hits@50": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "median_positive_rank": {
+            "ACETYLCYSTEINE": 254.0,
+            "IVACAFTOR": 1176.0,
+            "AZTREONAM": 258.0,
+            "TOBRAMYCIN": 227.0
+          }
+        }
+      },
+      "random_baseline": 0.002775850104094379
+    },
+    "PulmoKG__PAH-classout": {
+      "task": "PulmoKG__PAH-classout",
+      "evaluable": true,
+      "graph": "PulmoKG",
+      "disease": "PAH",
+      "n_ent": 40000,
+      "disease_idx": 32766,
+      "composition": {
+        "drug_target": 14597,
+        "gene_disease": 331217,
+        "indication": 9294
+      },
+      "held_out_concepts": 33,
+      "merged_salt_forms": 5,
+      "candidates": 1441,
+      "positives": 7,
+      "models": {
+        "rgcn": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.0313642431510001,
+              "lift": 6.456553482941593,
+              "MRR": 0.018598420087790522,
+              "Hits@10": 0.0,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "SILDENAFIL": 719,
+                "MACITENTAN": 11,
+                "EPOPROSTENOL": 85,
+                "ILOPROST": 101,
+                "BOSENTAN": 353,
+                "TREPROSTINIL": 80,
+                "TADALAFIL": 1123
+              },
+              "seconds": 126.5
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.10743147726422589,
+              "lift": 22.115536962535643,
+              "MRR": 0.045245570923958776,
+              "Hits@10": 0.14285714285714285,
+              "Hits@50": 0.5714285714285714,
+              "positive_ranks": {
+                "SILDENAFIL": 350,
+                "MACITENTAN": 13,
+                "EPOPROSTENOL": 9,
+                "ILOPROST": 17,
+                "BOSENTAN": 51,
+                "TREPROSTINIL": 22,
+                "TADALAFIL": 515
+              },
+              "seconds": 124.9
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.21892252312734928,
+              "lift": 45.0667651180729,
+              "MRR": 0.1656530969596166,
+              "Hits@10": 0.14285714285714285,
+              "Hits@50": 0.7142857142857143,
+              "positive_ranks": {
+                "SILDENAFIL": 737,
+                "MACITENTAN": 23,
+                "EPOPROSTENOL": 20,
+                "ILOPROST": 32,
+                "BOSENTAN": 1,
+                "TREPROSTINIL": 31,
+                "TADALAFIL": 814
+              },
+              "seconds": 116.8
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.04634543791793648,
+              "lift": 9.540539434249496,
+              "MRR": 0.01739710995132729,
+              "Hits@10": 0.0,
+              "Hits@50": 0.42857142857142855,
+              "positive_ranks": {
+                "SILDENAFIL": 644,
+                "MACITENTAN": 75,
+                "EPOPROSTENOL": 54,
+                "ILOPROST": 49,
+                "BOSENTAN": 34,
+                "TREPROSTINIL": 28,
+                "TADALAFIL": 352
+              },
+              "seconds": 117.7
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.06730666605468093,
+              "lift": 13.85555796925646,
+              "MRR": 0.029570929170125892,
+              "Hits@10": 0.0,
+              "Hits@50": 0.5714285714285714,
+              "positive_ranks": {
+                "SILDENAFIL": 623,
+                "MACITENTAN": 13,
+                "EPOPROSTENOL": 29,
+                "ILOPROST": 39,
+                "BOSENTAN": 92,
+                "TREPROSTINIL": 18,
+                "TADALAFIL": 521
+              },
+              "seconds": 119.7
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.09427406950303854,
+            "sd": 0.06736823464502638
+          },
+          "lift": {
+            "mean": 19.406990593411216,
+            "sd": 13.868232303354715
+          },
+          "MRR": {
+            "mean": 0.055293025418563825,
+            "sd": 0.05607943907933193
+          },
+          "Hits@10": {
+            "mean": 0.05714285714285714,
+            "sd": 0.06998542122237653
+          },
+          "Hits@50": {
+            "mean": 0.48571428571428565,
+            "sd": 0.19378085666072195
+          },
+          "median_positive_rank": {
+            "SILDENAFIL": 644.0,
+            "MACITENTAN": 13.0,
+            "EPOPROSTENOL": 29.0,
+            "ILOPROST": 39.0,
+            "BOSENTAN": 51.0,
+            "TREPROSTINIL": 28.0,
+            "TADALAFIL": 521.0
+          }
+        },
+        "distmult": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.25560307587510145,
+              "lift": 52.617718905145885,
+              "MRR": 0.17720111067099803,
+              "Hits@10": 0.2857142857142857,
+              "Hits@50": 0.8571428571428571,
+              "positive_ranks": {
+                "SILDENAFIL": 258,
+                "MACITENTAN": 28,
+                "EPOPROSTENOL": 10,
+                "ILOPROST": 36,
+                "BOSENTAN": 1,
+                "TREPROSTINIL": 19,
+                "TADALAFIL": 49
+              },
+              "seconds": 305.4
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.08480874990916308,
+              "lift": 17.458486945586287,
+              "MRR": 0.03671364340021212,
+              "Hits@10": 0.0,
+              "Hits@50": 0.42857142857142855,
+              "positive_ranks": {
+                "SILDENAFIL": 115,
+                "MACITENTAN": 910,
+                "EPOPROSTENOL": 51,
+                "ILOPROST": 12,
+                "BOSENTAN": 11,
+                "TREPROSTINIL": 29,
+                "TADALAFIL": 53
+              },
+              "seconds": 301.1
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.041231860261178914,
+              "lift": 8.48787294805126,
+              "MRR": 0.021712948882128442,
+              "Hits@10": 0.0,
+              "Hits@50": 0.2857142857142857,
+              "positive_ranks": {
+                "SILDENAFIL": 374,
+                "MACITENTAN": 869,
+                "EPOPROSTENOL": 135,
+                "ILOPROST": 142,
+                "BOSENTAN": 21,
+                "TREPROSTINIL": 109,
+                "TADALAFIL": 13
+              },
+              "seconds": 298.6
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.2824025219844035,
+              "lift": 58.13457631136078,
+              "MRR": 0.1250489464078314,
+              "Hits@10": 0.42857142857142855,
+              "Hits@50": 1.0,
+              "positive_ranks": {
+                "SILDENAFIL": 30,
+                "MACITENTAN": 50,
+                "EPOPROSTENOL": 6,
+                "ILOPROST": 4,
+                "BOSENTAN": 21,
+                "TREPROSTINIL": 3,
+                "TADALAFIL": 41
+              },
+              "seconds": 291.3
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.011684733563242141,
+              "lift": 2.4053858663759895,
+              "MRR": 0.006377332265963448,
+              "Hits@10": 0.0,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "SILDENAFIL": 490,
+                "MACITENTAN": 548,
+                "EPOPROSTENOL": 764,
+                "ILOPROST": 1176,
+                "BOSENTAN": 39,
+                "TREPROSTINIL": 934,
+                "TADALAFIL": 84
+              },
+              "seconds": 464.8
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.13514618831861785,
+            "sd": 0.11206317780154561
+          },
+          "lift": {
+            "mean": 27.82080819530404,
+            "sd": 23.069005601718178
+          },
+          "MRR": {
+            "mean": 0.07341079632542667,
+            "sd": 0.06625973387025326
+          },
+          "Hits@10": {
+            "mean": 0.14285714285714285,
+            "sd": 0.18070158058105024
+          },
+          "Hits@50": {
+            "mean": 0.5428571428571428,
+            "sd": 0.33073819722257786
+          },
+          "median_positive_rank": {
+            "SILDENAFIL": 258.0,
+            "MACITENTAN": 548.0,
+            "EPOPROSTENOL": 51.0,
+            "ILOPROST": 36.0,
+            "BOSENTAN": 21.0,
+            "TREPROSTINIL": 29.0,
+            "TADALAFIL": 49.0
+          }
+        }
+      },
+      "random_baseline": 0.004857737682165163
+    },
+    "PulmoKG__PAH": {
+      "task": "PulmoKG__PAH",
+      "evaluable": true,
+      "graph": "PulmoKG",
+      "disease": "PAH",
+      "n_ent": 40001,
+      "disease_idx": 32766,
+      "composition": {
+        "drug_target": 14597,
+        "gene_disease": 331217,
+        "indication": 9297
+      },
+      "held_out_concepts": 33,
+      "merged_salt_forms": 5,
+      "candidates": 1441,
+      "positives": 7,
+      "models": {
+        "distmult": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.09690770312253062,
+              "lift": 19.949142885652375,
+              "MRR": 0.049853792156476624,
+              "Hits@10": 0.2857142857142857,
+              "Hits@50": 0.5714285714285714,
+              "positive_ranks": {
+                "SILDENAFIL": 183,
+                "MACITENTAN": 48,
+                "EPOPROSTENOL": 36,
+                "ILOPROST": 9,
+                "BOSENTAN": 67,
+                "TREPROSTINIL": 6,
+                "TADALAFIL": 455
+              },
+              "seconds": 248.2
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.04075637546166897,
+              "lift": 8.389991005752142,
+              "MRR": 0.029336212621806777,
+              "Hits@10": 0.14285714285714285,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "SILDENAFIL": 767,
+                "MACITENTAN": 871,
+                "EPOPROSTENOL": 339,
+                "ILOPROST": 94,
+                "BOSENTAN": 6,
+                "TREPROSTINIL": 185,
+                "TADALAFIL": 58
+              },
+              "seconds": 256.1
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.029146257655476304,
+              "lift": 5.999965325934479,
+              "MRR": 0.01007399322746524,
+              "Hits@10": 0.0,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "SILDENAFIL": 153,
+                "MACITENTAN": 273,
+                "EPOPROSTENOL": 40,
+                "ILOPROST": 109,
+                "BOSENTAN": 148,
+                "TREPROSTINIL": 142,
+                "TADALAFIL": 81
+              },
+              "seconds": 267.1
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.05726624328872779,
+              "lift": 11.788665225579535,
+              "MRR": 0.034366765906437786,
+              "Hits@10": 0.14285714285714285,
+              "Hits@50": 0.42857142857142855,
+              "positive_ranks": {
+                "SILDENAFIL": 20,
+                "MACITENTAN": 269,
+                "EPOPROSTENOL": 1070,
+                "ILOPROST": 570,
+                "BOSENTAN": 7,
+                "TREPROSTINIL": 767,
+                "TADALAFIL": 25
+              },
+              "seconds": 290.5
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.06173650852868732,
+              "lift": 12.708901255691204,
+              "MRR": 0.03729055520610769,
+              "Hits@10": 0.14285714285714285,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "SILDENAFIL": 98,
+                "MACITENTAN": 88,
+                "EPOPROSTENOL": 96,
+                "ILOPROST": 194,
+                "BOSENTAN": 5,
+                "TREPROSTINIL": 54,
+                "TADALAFIL": 186
+              },
+              "seconds": 311.3
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.0571626176114182,
+            "sd": 0.023042066944381646
+          },
+          "lift": {
+            "mean": 11.767333139721947,
+            "sd": 4.743374066693422
+          },
+          "MRR": {
+            "mean": 0.032184263823658826,
+            "sd": 0.012961675971982408
+          },
+          "Hits@10": {
+            "mean": 0.14285714285714285,
+            "sd": 0.09035079029052512
+          },
+          "Hits@50": {
+            "mean": 0.2857142857142857,
+            "sd": 0.18070158058105024
+          },
+          "median_positive_rank": {
+            "SILDENAFIL": 153.0,
+            "MACITENTAN": 269.0,
+            "EPOPROSTENOL": 96.0,
+            "ILOPROST": 109.0,
+            "BOSENTAN": 7.0,
+            "TREPROSTINIL": 142.0,
+            "TADALAFIL": 81.0
+          }
+        },
+        "complex": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.03145249247362957,
+              "lift": 6.474720236357173,
+              "MRR": 0.012628769497436304,
+              "Hits@10": 0.0,
+              "Hits@50": 0.2857142857142857,
+              "positive_ranks": {
+                "SILDENAFIL": 113,
+                "MACITENTAN": 225,
+                "EPOPROSTENOL": 386,
+                "ILOPROST": 111,
+                "BOSENTAN": 29,
+                "TREPROSTINIL": 45,
+                "TADALAFIL": 147
+              },
+              "seconds": 1237.5
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.025978905193612838,
+              "lift": 5.347943197713729,
+              "MRR": 0.016897259072670565,
+              "Hits@10": 0.0,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "SILDENAFIL": 405,
+                "MACITENTAN": 123,
+                "EPOPROSTENOL": 352,
+                "ILOPROST": 395,
+                "BOSENTAN": 11,
+                "TREPROSTINIL": 96,
+                "TADALAFIL": 1017
+              },
+              "seconds": 1281.1
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.006235374647452766,
+              "lift": 1.2835964095684909,
+              "MRR": 0.0021254318673059086,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "SILDENAFIL": 1141,
+                "MACITENTAN": 1328,
+                "EPOPROSTENOL": 720,
+                "ILOPROST": 256,
+                "BOSENTAN": 302,
+                "TREPROSTINIL": 342,
+                "TADALAFIL": 582
+              },
+              "seconds": 1394.1
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.01008174757160936,
+              "lift": 2.0753997500984416,
+              "MRR": 0.005301796346788489,
+              "Hits@10": 0.0,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "SILDENAFIL": 776,
+                "MACITENTAN": 440,
+                "EPOPROSTENOL": 942,
+                "ILOPROST": 778,
+                "BOSENTAN": 41,
+                "TREPROSTINIL": 211,
+                "TADALAFIL": 482
+              },
+              "seconds": 1148.4
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.06805361394042223,
+              "lift": 14.009322526878346,
+              "MRR": 0.055303264814867865,
+              "Hits@10": 0.14285714285714285,
+              "Hits@50": 0.2857142857142857,
+              "positive_ranks": {
+                "SILDENAFIL": 644,
+                "MACITENTAN": 26,
+                "EPOPROSTENOL": 554,
+                "ILOPROST": 177,
+                "BOSENTAN": 3,
+                "TREPROSTINIL": 242,
+                "TADALAFIL": 457
+              },
+              "seconds": 1071.2
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.028360426765345347,
+            "sd": 0.02197457470689088
+          },
+          "lift": {
+            "mean": 5.838196424123236,
+            "sd": 4.523623164661394
+          },
+          "MRR": {
+            "mean": 0.018451304319813826,
+            "sd": 0.01915112337167303
+          },
+          "Hits@10": {
+            "mean": 0.02857142857142857,
+            "sd": 0.05714285714285714
+          },
+          "Hits@50": {
+            "mean": 0.17142857142857143,
+            "sd": 0.10690449676496976
+          },
+          "median_positive_rank": {
+            "SILDENAFIL": 644.0,
+            "MACITENTAN": 225.0,
+            "EPOPROSTENOL": 554.0,
+            "ILOPROST": 256.0,
+            "BOSENTAN": 29.0,
+            "TREPROSTINIL": 211.0,
+            "TADALAFIL": 482.0
+          }
+        },
+        "rotate": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.014274498036596554,
+              "lift": 2.938507381533662,
+              "MRR": 0.006323956264086626,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "SILDENAFIL": 93,
+                "MACITENTAN": 579,
+                "EPOPROSTENOL": 63,
+                "ILOPROST": 81,
+                "BOSENTAN": 1025,
+                "TREPROSTINIL": 541,
+                "TADALAFIL": 1342
+              },
+              "seconds": 1083.0
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.007719295976475781,
+              "lift": 1.5890722145859428,
+              "MRR": 0.0029825756124917465,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "SILDENAFIL": 223,
+                "MACITENTAN": 1121,
+                "EPOPROSTENOL": 690,
+                "ILOPROST": 310,
+                "BOSENTAN": 1258,
+                "TREPROSTINIL": 417,
+                "TADALAFIL": 131
+              },
+              "seconds": 1165.5
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.007568333638187908,
+              "lift": 1.557995538946968,
+              "MRR": 0.0038458820504766113,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "SILDENAFIL": 293,
+                "MACITENTAN": 947,
+                "EPOPROSTENOL": 963,
+                "ILOPROST": 578,
+                "BOSENTAN": 1229,
+                "TREPROSTINIL": 58,
+                "TADALAFIL": 614
+              },
+              "seconds": 1204.7
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.005221906494780438,
+              "lift": 1.0749667512826588,
+              "MRR": 0.001995723590099578,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "SILDENAFIL": 600,
+                "MACITENTAN": 477,
+                "EPOPROSTENOL": 603,
+                "ILOPROST": 1036,
+                "BOSENTAN": 1221,
+                "TREPROSTINIL": 165,
+                "TADALAFIL": 1421
+              },
+              "seconds": 1196.6
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.010814955246527319,
+              "lift": 2.226335787177981,
+              "MRR": 0.006028971850868031,
+              "Hits@10": 0.0,
+              "Hits@50": 0.14285714285714285,
+              "positive_ranks": {
+                "SILDENAFIL": 1191,
+                "MACITENTAN": 886,
+                "EPOPROSTENOL": 1099,
+                "ILOPROST": 70,
+                "BOSENTAN": 681,
+                "TREPROSTINIL": 44,
+                "TADALAFIL": 1186
+              },
+              "seconds": 1088.3
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.009119797878513601,
+            "sd": 0.003130702679210333
+          },
+          "lift": {
+            "mean": 1.8773755347054426,
+            "sd": 0.6444775086774414
+          },
+          "MRR": {
+            "mean": 0.004235421873604518,
+            "sd": 0.0016921235681882198
+          },
+          "Hits@10": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "Hits@50": {
+            "mean": 0.02857142857142857,
+            "sd": 0.05714285714285714
+          },
+          "median_positive_rank": {
+            "SILDENAFIL": 293.0,
+            "MACITENTAN": 886.0,
+            "EPOPROSTENOL": 690.0,
+            "ILOPROST": 310.0,
+            "BOSENTAN": 1221.0,
+            "TREPROSTINIL": 165.0,
+            "TADALAFIL": 1186.0
+          }
+        },
+        "rgcn": {
+          "per_seed": [
+            {
+              "seed": 42,
+              "AUPRC": 0.0072748893510747575,
+              "lift": 1.4975879364141036,
+              "MRR": 0.0031682730408938006,
+              "Hits@10": 0.0,
+              "Hits@50": 0.0,
+              "positive_ranks": {
+                "SILDENAFIL": 377,
+                "MACITENTAN": 944,
+                "EPOPROSTENOL": 761,
+                "ILOPROST": 984,
+                "BOSENTAN": 89,
+                "TREPROSTINIL": 936,
+                "TADALAFIL": 261
+              },
+              "seconds": 110.7
+            },
+            {
+              "seed": 43,
+              "AUPRC": 0.052104285981040444,
+              "lift": 10.726039442668469,
+              "MRR": 0.019694471061087352,
+              "Hits@10": 0.0,
+              "Hits@50": 0.5714285714285714,
+              "positive_ranks": {
+                "SILDENAFIL": 517,
+                "MACITENTAN": 27,
+                "EPOPROSTENOL": 38,
+                "ILOPROST": 30,
+                "BOSENTAN": 103,
+                "TREPROSTINIL": 36,
+                "TADALAFIL": 570
+              },
+              "seconds": 114.5
+            },
+            {
+              "seed": 44,
+              "AUPRC": 0.1835281144212019,
+              "lift": 37.78057326870742,
+              "MRR": 0.11134274281848898,
+              "Hits@10": 0.42857142857142855,
+              "Hits@50": 0.5714285714285714,
+              "positive_ranks": {
+                "SILDENAFIL": 214,
+                "MACITENTAN": 41,
+                "EPOPROSTENOL": 2,
+                "ILOPROST": 8,
+                "BOSENTAN": 84,
+                "TREPROSTINIL": 9,
+                "TADALAFIL": 431
+              },
+              "seconds": 117.6
+            },
+            {
+              "seed": 45,
+              "AUPRC": 0.0573379678150116,
+              "lift": 11.803430231633103,
+              "MRR": 0.021979499327222412,
+              "Hits@10": 0.0,
+              "Hits@50": 0.5714285714285714,
+              "positive_ranks": {
+                "SILDENAFIL": 469,
+                "MACITENTAN": 151,
+                "EPOPROSTENOL": 32,
+                "ILOPROST": 28,
+                "BOSENTAN": 24,
+                "TREPROSTINIL": 29,
+                "TADALAFIL": 503
+              },
+              "seconds": 137.4
+            },
+            {
+              "seed": 46,
+              "AUPRC": 0.12799158984554174,
+              "lift": 26.34798299534652,
+              "MRR": 0.09531657137959589,
+              "Hits@10": 0.2857142857142857,
+              "Hits@50": 0.2857142857142857,
+              "positive_ranks": {
+                "SILDENAFIL": 433,
+                "MACITENTAN": 7,
+                "EPOPROSTENOL": 139,
+                "ILOPROST": 172,
+                "BOSENTAN": 2,
+                "TREPROSTINIL": 249,
+                "TADALAFIL": 199
+              },
+              "seconds": 210.9
+            }
+          ],
+          "AUPRC": {
+            "mean": 0.0856473694827741,
+            "sd": 0.06235780551529501
+          },
+          "lift": {
+            "mean": 17.631122774953923,
+            "sd": 12.836799678220016
+          },
+          "MRR": {
+            "mean": 0.050300311525457685,
+            "sd": 0.04407461172881357
+          },
+          "Hits@10": {
+            "mean": 0.14285714285714285,
+            "sd": 0.18070158058105024
+          },
+          "Hits@50": {
+            "mean": 0.4,
+            "sd": 0.22857142857142856
+          },
+          "median_positive_rank": {
+            "SILDENAFIL": 433.0,
+            "MACITENTAN": 41.0,
+            "EPOPROSTENOL": 38.0,
+            "ILOPROST": 30.0,
+            "BOSENTAN": 84.0,
+            "TREPROSTINIL": 36.0,
+            "TADALAFIL": 431.0
+          }
+        }
+      },
+      "random_baseline": 0.004857737682165163
+    }
+  }
+}

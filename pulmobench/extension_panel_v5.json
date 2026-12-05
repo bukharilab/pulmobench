@@ -1,0 +1,339 @@
+{
+  "generated": "2026-10-12 22:25:00",
+  "tier": "extension",
+  "review_status": "automatically derived; clinical review pending",
+  "diseases": [
+    {
+      "abbrev": "CF",
+      "canonical": "cystic fibrosis",
+      "mondo": "MONDO_0009061",
+      "efo": null,
+      "orphanet": "ORPHA:586",
+      "identifier_check": [
+        {
+          "curie": "MONDO:0009061",
+          "ontology": "mondo",
+          "found": true,
+          "label": "cystic fibrosis",
+          "obsolete": false,
+          "replaced_by": null,
+          "ontology_version": null
+        },
+        {
+          "curie": "ORPHA:586",
+          "ontology": "ordo",
+          "found": true,
+          "label": "Cystic fibrosis",
+          "obsolete": false,
+          "replaced_by": null,
+          "ontology_version": null
+        }
+      ],
+      "therapies": [
+        {
+          "chembl": "CHEMBL600",
+          "name": "acetylcysteine",
+          "resolution_route": "label",
+          "labels": 7,
+          "brand_names": [
+            "Acetylcysteine"
+          ],
+          "evidence_sentence": "INDICATIONS AND USAGE Acetylcysteine is indicated as adjuvant therapy for patients with abnormal, viscid, or inspissated mucous secretions in such conditions as: Chronic bronchopulmonary disease (chronic emphysema, emphysema with bronchitis, chronic asthmatic bronchitis, tuberculosis, bronchiectasis and primary amyloidosis of the lung) Acute bronchopulmonary disease (pneumonia, bronchitis, tracheo",
+          "indication_status": "approved",
+          "source": "FDA label indication text (openFDA)",
+          "independence": "same_source_family",
+          "review_flag": "auto-derived; confirm indication and approval"
+        },
+        {
+          "chembl": "CHEMBL158",
+          "name": "aztreonam",
+          "resolution_route": "label",
+          "labels": 1,
+          "brand_names": [
+            "Cayston"
+          ],
+          "evidence_sentence": "1 INDICATIONS AND USAGE CAYSTON \u00ae is indicated to improve respiratory symptoms in cystic fibrosis (CF) patients with Pseudomonas aeruginosa .",
+          "indication_status": "approved",
+          "source": "FDA label indication text (openFDA)",
+          "independence": "same_source_family",
+          "review_flag": "auto-derived; confirm indication and approval"
+        },
+        {
+          "chembl": "CHEMBL4297603",
+          "name": "deutivacaftor",
+          "resolution_route": "label",
+          "labels": 1,
+          "brand_names": [
+            "ALYFTREK"
+          ],
+          "evidence_sentence": "1 INDICATIONS AND USAGE ALYFTREK is indicated for the treatment of cystic fibrosis (CF) in adult and pediatric patients 6 years of age and older who have a clinical diagnosis of CF and who have at least one variant in the cystic fibrosis transmembrane conductance regulator ( CFTR ) gene that is either responsive based on clinical and/or in vitro data (see Table 5 ) or results in production of CFTR",
+          "indication_status": "approved",
+          "source": "FDA label indication text (openFDA)",
+          "independence": "same_source_family",
+          "review_flag": "auto-derived; confirm indication and approval"
+        },
+        {
+          "chembl": "CHEMBL1201431",
+          "name": "dornase alfa",
+          "resolution_route": "label",
+          "labels": 1,
+          "brand_names": [
+            "Pulmozyme"
+          ],
+          "evidence_sentence": "1 INDICATIONS AND USAGE PULMOZYME \u00ae is indicated, in conjunction with standard therapies, for the management of pediatric and adult patients with cystic fibrosis (CF) to improve pulmonary function.",
+          "indication_status": "approved",
+          "source": "FDA label indication text (openFDA)",
+          "independence": "same_source_family",
+          "review_flag": "auto-derived; confirm indication and approval"
+        },
+        {
+          "chembl": "CHEMBL4298128",
+          "name": "elexacaftor",
+          "resolution_route": "label",
+          "labels": 1,
+          "brand_names": [
+            "Trikafta"
+          ],
+          "evidence_sentence": "1 INDICATIONS AND USAGE TRIKAFTA is indicated for the treatment of cystic fibrosis (CF) in adult and pediatric patients aged 2 years and older who have a clinical diagnosis of CF and who have at least one variant in the cystic fibrosis transmembrane conductance regulator ( CFTR ) gene that is either responsive based on clinical and/or in vitro data (see Table 6 ) or results in production of CFTR p",
+          "indication_status": "approved",
+          "source": "FDA label indication text (openFDA)",
+          "independence": "same_source_family",
+          "review_flag": "auto-derived; confirm indication and approval"
+        },
+        {
+          "chembl": "CHEMBL2010601",
+          "name": "ivacaftor",
+          "resolution_route": "label",
+          "labels": 4,
+          "brand_names": [
+            "Kalydeco",
+            "ORKAMBI",
+            "SYMDEKO",
+            "Trikafta"
+          ],
+          "evidence_sentence": "1 INDICATIONS AND USAGE KALYDECO is indicated for the treatment of cystic fibrosis (CF) in patients aged 1 month and older who have at least one mutation in the CFTR gene that is responsive to ivacaftor potentiation based on clinical and/or in vitro assay data [see Clinical Pharmacology (12.1) and Clinical Studies (14) ] .",
+          "indication_status": "approved",
+          "source": "FDA label indication text (openFDA)",
+          "independence": "same_source_family",
+          "review_flag": "auto-derived; confirm indication and approval"
+        },
+        {
+          "chembl": "CHEMBL2103870",
+          "name": "lumacaftor",
+          "resolution_route": "label",
+          "labels": 1,
+          "brand_names": [
+            "ORKAMBI"
+          ],
+          "evidence_sentence": "1 INDICATIONS AND USAGE ORKAMBI is indicated for the treatment of cystic fibrosis (CF) in patients aged 1 year and older who are homozygous for the F508del mutation in the CFTR gene.",
+          "indication_status": "approved",
+          "source": "FDA label indication text (openFDA)",
+          "independence": "same_source_family",
+          "review_flag": "auto-derived; confirm indication and approval"
+        },
+        {
+          "chembl": "CHEMBL3544914",
+          "name": "tezacaftor",
+          "resolution_route": "label",
+          "labels": 3,
+          "brand_names": [
+            "ALYFTREK",
+            "SYMDEKO",
+            "Trikafta"
+          ],
+          "evidence_sentence": "1 INDICATIONS AND USAGE SYMDEKO is indicated for the treatment of cystic fibrosis (CF) in patients aged 6 years and older who are homozygous for the F508del mutation or who have at least one mutation in the cystic fibrosis transmembrane conductance regulator ( CFTR ) gene that is responsive to tezacaftor/ivacaftor based on in vitro data and/or clinical evidence [see Clinical Pharmacology (12.1) an",
+          "indication_status": "approved",
+          "source": "FDA label indication text (openFDA)",
+          "independence": "same_source_family",
+          "review_flag": "auto-derived; confirm indication and approval"
+        },
+        {
+          "chembl": "CHEMBL1747",
+          "name": "tobramycin",
+          "resolution_route": "label",
+          "labels": 19,
+          "brand_names": [
+            "BETHKIS",
+            "Kitabis Pak",
+            "TOBI",
+            "TOBI Podhaler",
+            "TOBRAMYCIN",
+            "Tobramycin"
+          ],
+          "evidence_sentence": "1 INDICATIONS AND USAGE Tobramycin inhalation solution is indicated for the management of cystic fibrosis in adults and pediatric patients 6 years of age and older with Pseudomonas aeruginosa .",
+          "indication_status": "approved",
+          "source": "FDA label indication text (openFDA)",
+          "independence": "same_source_family",
+          "review_flag": "auto-derived; confirm indication and approval"
+        },
+        {
+          "chembl": "CHEMBL5314934",
+          "name": "vanzacaftor",
+          "resolution_route": "label",
+          "labels": 1,
+          "brand_names": [
+            "ALYFTREK"
+          ],
+          "evidence_sentence": "1 INDICATIONS AND USAGE ALYFTREK is indicated for the treatment of cystic fibrosis (CF) in adult and pediatric patients 6 years of age and older who have a clinical diagnosis of CF and who have at least one variant in the cystic fibrosis transmembrane conductance regulator ( CFTR ) gene that is either responsive based on clinical and/or in vitro data (see Table 5 ) or results in production of CFTR",
+          "indication_status": "approved",
+          "source": "FDA label indication text (openFDA)",
+          "independence": "same_source_family",
+          "review_flag": "auto-derived; confirm indication and approval"
+        }
+      ],
+      "identifier_problems": [],
+      "phrases_used": [
+        "cystic fibrosis"
+      ]
+    },
+    {
+      "abbrev": "LAM",
+      "canonical": "lymphangioleiomyomatosis",
+      "mondo": "MONDO_0011705",
+      "efo": null,
+      "orphanet": "ORPHA:538",
+      "identifier_check": [
+        {
+          "curie": "MONDO:0011705",
+          "ontology": "mondo",
+          "found": true,
+          "label": "lymphangioleiomyomatosis",
+          "obsolete": false,
+          "replaced_by": null,
+          "ontology_version": null
+        },
+        {
+          "curie": "ORPHA:538",
+          "ontology": "ordo",
+          "found": true,
+          "label": "Lymphangioleiomyomatosis",
+          "obsolete": false,
+          "replaced_by": null,
+          "ontology_version": null
+        }
+      ],
+      "therapies": [
+        {
+          "chembl": "CHEMBL413",
+          "name": "sirolimus",
+          "resolution_route": "label",
+          "labels": 20,
+          "brand_names": [
+            "SIROLIMUS",
+            "Sirolimus",
+            "sirolimus"
+          ],
+          "evidence_sentence": "Sirolimus is an mTOR inhibitor indicated for the treatment of patients with lymphangioleiomyomatosis ( 1.3 ).",
+          "indication_status": "approved",
+          "source": "FDA label indication text (openFDA)",
+          "independence": "same_source_family",
+          "review_flag": "auto-derived; confirm indication and approval"
+        }
+      ],
+      "identifier_problems": [],
+      "phrases_used": [
+        "lymphangioleiomyomatosis"
+      ]
+    },
+    {
+      "abbrev": "CTEPH",
+      "canonical": "chronic thromboembolic pulmonary hypertension",
+      "mondo": "MONDO_0013024",
+      "efo": "EFO_0022954",
+      "orphanet": "ORPHA:70591",
+      "identifier_check": [
+        {
+          "curie": "MONDO:0013024",
+          "ontology": "mondo",
+          "found": true,
+          "label": "chronic thromboembolic pulmonary hypertension",
+          "obsolete": false,
+          "replaced_by": null,
+          "ontology_version": null
+        },
+        {
+          "curie": "EFO:0022954",
+          "ontology": "efo",
+          "found": true,
+          "label": "chronic thromboembolic pulmonary hypertension",
+          "obsolete": false,
+          "replaced_by": null,
+          "ontology_version": null
+        },
+        {
+          "curie": "ORPHA:70591",
+          "ontology": "ordo",
+          "found": true,
+          "label": "Chronic thromboembolic pulmonary hypertension",
+          "obsolete": false,
+          "replaced_by": null,
+          "ontology_version": null
+        }
+      ],
+      "therapies": [
+        {
+          "chembl": "CHEMBL2107834",
+          "name": "riociguat",
+          "resolution_route": "label",
+          "labels": 1,
+          "brand_names": [
+            "Adempas"
+          ],
+          "evidence_sentence": "1 INDICATIONS AND USAGE Adempas is a soluble guanylate cyclase (sGC) stimulator indicated for the treatment of adults with: \u2022 Persistent/recurrent Chronic Thromboembolic Pulmonary Hypertension (CTEPH) (WHO Group 4) after surgical treatment or inoperable CTEPH to improve exercise capacity and WHO functional class.",
+          "indication_status": "approved",
+          "source": "FDA label indication text (openFDA)",
+          "independence": "same_source_family",
+          "review_flag": "auto-derived; confirm indication and approval"
+        }
+      ],
+      "identifier_problems": [],
+      "phrases_used": [
+        "chronic thromboembolic pulmonary hypertension"
+      ]
+    },
+    {
+      "abbrev": "AATD",
+      "canonical": "alpha 1-antitrypsin deficiency",
+      "mondo": "MONDO_0013282",
+      "efo": null,
+      "orphanet": "ORPHA:60",
+      "identifier_check": [
+        {
+          "curie": "MONDO:0013282",
+          "ontology": "mondo",
+          "found": true,
+          "label": "alpha 1-antitrypsin deficiency",
+          "obsolete": false,
+          "replaced_by": null,
+          "ontology_version": null
+        },
+        {
+          "curie": "ORPHA:60",
+          "ontology": "ordo",
+          "found": true,
+          "label": "Alpha-1-antitrypsin deficiency",
+          "obsolete": false,
+          "replaced_by": null,
+          "ontology_version": null
+        }
+      ],
+      "therapies": [],
+      "identifier_problems": [],
+      "phrases_used": [
+        "alpha1-antitrypsin deficiency",
+        "alpha 1-antitrypsin deficiency",
+        "alpha1-proteinase inhibitor deficiency",
+        "alpha 1-proteinase inhibitor deficiency",
+        "alpha-1 antitrypsin deficiency",
+        "Alpha1-PI",
+        "alpha1-antitrypsin"
+      ]
+    }
+  ],
+  "not_added": [
+    {
+      "canonical": "systemic sclerosis-associated interstitial lung disease",
+      "reason": "no exact label or synonym match in MONDO, EFO or ORDO (OLS4 exact search); the concept cannot be represented by identifier"
+    }
+  ]
+}

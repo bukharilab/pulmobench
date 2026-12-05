@@ -1,0 +1,170 @@
+"""Generate the V1.5 manuscript assets from the executed CQ outputs (no number is typed by hand):
+  Overleaf/v15_numbers.tex   macros for new V1.5 results
+  Overleaf/v15_tab_cq.tex    Table: competency-question answers per graph
+  Overleaf/v15_tab_expl.tex  Table: explanation evaluation per graph
+  Supplements/CQ_Execution_Results.csv, Explanation_Evaluation.csv (copies with a summary)
+Run after run_cqs.py, run_cypher_pulmokg.py and run_sparql.py.
+"""
+import csv
+import json
+import os
+from collections import Counter, defaultdict
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+V15 = os.path.dirname(os.path.dirname(HERE))
+OUT = f"{V15}/Experiments/Outputs"
+OV = f"{V15}/Overleaf"
+G = ["PulmoKG", "PrimeKG", "Hetionet", "DRKG", "BioKG"]
+A = list(csv.DictReader(open(f"{OUT}/cq_answers.csv")))
+E = list(csv.DictReader(open(f"{OUT}/explanation_evaluation.csv")))
+P = list(csv.DictReader(open(f"{OUT}/explanation_paths.csv")))
+R = list(csv.DictReader(open(f"{OUT}/cq_reconciliation.csv")))
+C = list(csv.DictReader(open(f"{OUT}/cq_cypher_vs_python_pulmokg.csv")))
+S = list(csv.DictReader(open(f"{OUT}/cq_sparql_vs_graph_native.csv")))
+by = defaultdict(list)
+for r in A:
+    by[(r["cq_id"], r["graph"])].append(r)
+
+
+def frac(rows):
+    n = sum(int(r["numerator"]) for r in rows if r["numerator"] not in ("",))
+    d = sum(int(r["denominator"]) for r in rows if r["denominator"] not in ("",))
+    return n, d
+
+
+def cell(cq, g):
+    rows = by[(cq, g)]
+    st = Counter(r["status"] for r in rows)
+    ne = [r["scope"] for r in rows if r["status"] == "not_evaluable"]
+    if cq == "CQ-D1-1":
+        return f"{sum(r['answer'] == 'present' for r in rows)}/2"
+    if cq in ("CQ-D1-2", "CQ-D1-3"):
+        n, d = frac(rows); return f"{n}/{d}"
+    if cq == "CQ-D2-1":
+        return f"{float(rows[0]['answer']):.4f}"
+    if cq == "CQ-D2-2":
+        a = rows[0]["answer"]
+        return "distinct" if a.startswith("specific") else ("broader only" if "only the broader" in a else "absent")
+    if cq == "CQ-D3-1":
+        if st.get("not_in_schema"): return "not in schema"
+        n = sum(r["answer"] == "linked" for r in rows); return f"{n}/{len(rows)}"
+    if cq == "CQ-D3-2":
+        if st.get("not_in_schema"): return "not in schema"
+        ok = [r for r in rows if r["status"] == "answered"]
+        n, d = frac(ok); s = f"{n}/{d}"
+        return s + (r"$^\ddagger$" if ne else "")
+    if cq == "CQ-D4-1":
+        ok = [r for r in rows if r["status"] == "answered"]
+        return f"{sum(int(r['numerator']) > 0 for r in ok)}/{sum(1 for r in rows if r['status'] != 'not_available')}"
+    if cq == "CQ-D4-2":
+        ok = [r for r in rows if r["status"] == "answered"]
+        return f"{sum(int(r['numerator']) > 0 for r in ok)}/{len(ok)}" if ok else "n/e"
+    if cq == "CQ-D4-3":
+        ok = [r for r in rows if r["status"] == "answered"]
+        n, d = frac(ok); return f"{n}/{d}" + (r"$^\ddagger$" if ne else "")
+    if cq in ("CQ-D5-1", "CQ-D5-2"):
+        r = rows[0]
+        if r["status"] == "not_in_schema": return "not in schema"
+        return "--" if r["denominator"] in ("", "0") else f"{r['numerator']}/{r['denominator']}"
+    if cq in ("CQ-D6-1", "CQ-D6-2"):
+        out = []
+        for ab in ("PAH", "IPF"):
+            rr = [r for r in rows if r["scope"] == ab][0]
+            out.append(f"{json.loads(rr['answer'])['percentile']:.0f}" if rr["status"] == "answered" else "n/e")
+        return ", ".join(out)
+    return "?"
+
+
+QTEXT = [
+    ("CQ-D1-1", "D1", "Are PAH and IPF present as concepts?"),
+    ("CQ-D1-2", "D1", "Which panel PAH subtypes are present?"),
+    ("CQ-D1-3", "D1", "Which panel therapies and genes are present?"),
+    ("CQ-D2-1", "D2", "What share of classifiable disease entities are diseases?"),
+    ("CQ-D2-2", "D2", "Is PAH distinct from broader pulmonary hypertension?"),
+    ("CQ-D3-1", "D3", "Is each approved therapy linked to its indication?"),
+    ("CQ-D3-2", "D3", "Which drugs are asserted as approved treatments (panel/all)?"),
+    ("CQ-D4-1", "D4", "Is each therapy linked to its recorded target?"),
+    ("CQ-D4-2", "D4", "Is each therapy linked to its disease through a target gene?"),
+    ("CQ-D4-3", "D4", "Which panel disease genes are linked to the disease?"),
+    ("CQ-D5-1", "D5", "Do approved-treatment edges record a source?"),
+    ("CQ-D5-2", "D5", "Do the edges of explanation paths record a source?"),
+    ("CQ-D6-1", "D6", "Where do PAH, IPF rank by degree among controls (pctl)?"),
+    ("CQ-D6-2", "D6", "Where do they rank by gene associations (pctl)?"),
+]
+lines = [r"\begin{tabular}{@{}llccccc@{}}", r"\toprule",
+         r"CQ & Question & PulmoKG & PrimeKG & Hetionet & DRKG & BioKG\\", r"\midrule"]
+prev = None
+for cq, dim, q in QTEXT:
+    if prev and dim != prev:
+        lines.append(r"\addlinespace[1pt]")
+    prev = dim
+    lines.append(f"{cq.replace('CQ-', '')} & {q} & " + " & ".join(cell(cq, g) for g in G) + r"\\")
+lines += [r"\bottomrule", r"\end{tabular}"]
+open(f"{OV}/v15_tab_cq.tex", "w").write("% Generated by make_v15_assets.py from Experiments/Outputs/cq_answers.csv\n" + "\n".join(lines) + "\n")
+
+# ---------------- explanation table ----------------
+ex = {}
+for g in G:
+    rows = [r for r in E if r["graph"] == g]
+    evals = [r for r in rows if r["mechanistic_path_available"] in ("yes", "no")]
+    withp = [r for r in evals if r["mechanistic_path_available"] == "yes"]
+    viap = [r for r in withp if r["path_via_panel_target"] == "yes"]
+    paths = [p for p in P if p["graph"] == g]
+    surv = [p for p in paths if p["survives_without_known_drug_evidence"] == "True"]
+    d52 = by[("CQ-D5-2", g)][0]
+    ans = [r for r in A if r["graph"] == g]
+    ex[g] = {"present": sum(1 for r in rows if r["mechanistic_path_available"] != "absent"), "total": len(rows),
+             "evaluable": len(evals), "with_path": len(withp), "via_panel": len(viap), "paths": len(paths),
+             "surviving": len(surv) if g == "PulmoKG" else None,
+             "drugs_surviving": len({p["drug"] for p in surv}) if g == "PulmoKG" else None,
+             "src_n": int(d52["numerator"] or 0), "src_d": int(d52["denominator"] or 0),
+             "answered": sum(r["status"] == "answered" for r in ans), "instances": len(ans)}
+
+
+def row(label, f):
+    return f"{label} & " + " & ".join(f(ex[g], g) for g in G) + r"\\"
+
+
+tl = [r"\begin{tabular}{@{}lccccc@{}}", r"\toprule", r"Measure & PulmoKG & PrimeKG & Hetionet & DRKG & BioKG\\", r"\midrule",
+      row("Therapies present", lambda e, g: f"{e['present']}/{e['total']}"),
+      row("Evaluable", lambda e, g: f"{e['evaluable']}"),
+      row("With a path", lambda e, g: f"{e['with_path']}/{e['evaluable']}" if e["evaluable"] else "n/e"),
+      row("\\quad via a recorded target", lambda e, g: f"{e['via_panel']}/{e['evaluable']}" if e["evaluable"] else "n/e"),
+      row("Distinct paths", lambda e, g: f"{e['paths']}"),
+      row("Paths without KD evidence", lambda e, g: f"{e['surviving']}/{e['paths']}" if e["surviving"] is not None else "n/s"),
+      row("Path edges with a source", lambda e, g: f"{e['src_n']}/{e['src_d']}" if e["src_d"] else "--"),
+      r"\midrule",
+      row("CQ instances answered", lambda e, g: f"{e['answered']}/{e['instances']}"),
+      r"\bottomrule", r"\end{tabular}"]
+open(f"{OV}/v15_tab_expl.tex", "w").write("% Generated by make_v15_assets.py from Experiments/Outputs/explanation_*.csv and cq_answers.csv\n" + "\n".join(tl) + "\n")
+
+# ---------------- macros ----------------
+pk, dr = ex["PulmoKG"], ex["DRKG"]
+mac = {
+    "NCQ": len(QTEXT),
+    "NCQInstances": len(A),
+    "NCQPerGraph": pk["instances"],
+    "NReconChecks": len(R), "NReconMismatch": sum(r["agreement"] != "match" for r in R),
+    "NCypherChecks": len(C), "NCypherMismatch": sum(r["agreement"] != "match" for r in C),
+    "NSparqlChecks": len(S), "NSparqlMismatch": sum(r["agreement"] != "match" for r in S),
+    "NExplTherapies": pk["total"],
+    "NPkExplWithPath": pk["with_path"], "NPkExplEvaluable": pk["evaluable"],
+    "NPkExplPaths": pk["paths"], "NPkExplSurviving": pk["surviving"], "NPkExplDrugsSurviving": pk["drugs_surviving"],
+    "NPkExplEdges": pk["src_d"],
+    "NDrExplWithPath": dr["with_path"], "NDrExplEvaluable": dr["evaluable"], "NDrExplPaths": dr["paths"],
+    "NDrExplEdgesSrc": dr["src_n"], "NDrExplEdges": dr["src_d"],
+    "NPkAnswered": pk["answered"], "NPmAnswered": ex["PrimeKG"]["answered"], "NHeAnswered": ex["Hetionet"]["answered"],
+    "NDrAnswered": dr["answered"], "NBkAnswered": ex["BioKG"]["answered"],
+}
+d62 = {(r["graph"], r["scope"]): r for r in A if r["cq_id"] == "CQ-D6-2" and r["status"] == "answered"}
+mac["NDSixGeneN"] = len(d62)
+mac["NDSixGeneSig"] = sum(json.loads(r["answer"])["p"] < 0.05 for r in d62.values())
+mac["NDSixGeneMinP"] = f"{min(json.loads(r['answer'])['p'] for r in d62.values()):.2f}"
+drpaths = sorted({p["via_gene"] for p in P if p["graph"] == "DRKG"})
+mac["DrExplGenes"] = ", ".join(drpaths)
+with open(f"{OV}/v15_numbers.tex", "w") as f:
+    f.write("% Generated by make_v15_assets.py from the executed V1.5 CQ outputs. Do not edit by hand.\n")
+    for k, v in mac.items():
+        f.write(f"\\newcommand{{\\{k}}}{{{v}}}\n")
+json.dump({"explanation_summary": ex, "macros": mac}, open(f"{OUT}/v15_assets_summary.json", "w"), indent=1)
+print(json.dumps(ex, indent=1)); print(mac)

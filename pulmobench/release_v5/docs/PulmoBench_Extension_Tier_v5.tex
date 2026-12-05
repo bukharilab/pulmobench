@@ -1,0 +1,105 @@
+\documentclass[10pt]{article}
+\usepackage[letterpaper,landscape,margin=0.7in]{geometry}
+\usepackage{times}
+\usepackage{longtable,booktabs,array}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.2}
+\definecolor{muted}{HTML}{52514E}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\statusbox}[1]{\par\noindent\fcolorbox{orange!70!black}{orange!8}{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{\small #1}}\par}
+\begin{document}
+{\LARGE\bfseries PulmoBench Extension Tier v5}\\[3pt]{\large Four further rare pulmonary diseases with automatically derived approved therapies}\\[3pt]{\color{muted}Generated 2026-10-12 \textbullet{} 4 diseases \textbullet{} 12 therapies \textbullet{} generated from \texttt{extension\_panel\_v5.json}}
+
+\statusbox{\textbf{Review status.} automatically derived; clinical review pending. Every assertion below is flagged for clinical review.}
+
+\section*{1. Purpose and how it differs from the core panel}
+The extension tier answers the review request for more diseases. A full core-panel entry (subtypes, molecular targets, disease genes) needs clinical curation, so the extension tier uses only what can be derived reproducibly from sources outside every evaluated knowledge graph:
+\begin{itemize}
+\item \textbf{Disease concept:} MONDO, EFO and Orphanet identifiers verified in EBI OLS4.
+\item \textbf{Approved therapies:} FDA drug labels (openFDA), selected by indication text. The sentence that produced each match is recorded below.
+\item \textbf{Controls:} the same pre-specified matched-control rule as the core panel.
+\end{itemize}
+Extension diseases have no curated disease-gene list, so the genetics-dependent measures (disease-gene recall and the association-layer probe) are not computed for them. They are evaluated on domain coverage (D1), therapeutic coverage (D3), drug--target edges (D4), matched controls (D6) and the downstream diagnostic.
+
+\section*{2. Derivation rules}
+\begin{itemize}
+\item A label qualifies when a sentence in its \emph{Indications and Usage} section names the disease and states an indication (``indicated'', ``treatment of'' or ``management of'').
+\item A sentence is rejected if the disease is negated (``non-cystic fibrosis''), mentioned only as an underlying cause (``secondary to'', ``e.g.''), or appears in limitation or not-established language.
+\item Drug names are resolved to ChEMBL identifiers through the Open Targets 26.06 molecule index; names that do not resolve are dropped.
+\item All therapies are recorded as approved, US label only, and as \emph{same source family} with every graph's indication layer.
+\end{itemize}
+\section*{3. Diseases (4 assertions)}
+{\scriptsize
+\begin{longtable}{L{0.8in}L{1.5in}L{1.2in}L{0.8in}L{0.6in}L{2.6in}L{1.8in}}
+\toprule
+\textbf{ID} & \textbf{Disease} & \textbf{MONDO / EFO} & \textbf{Orphanet} & \textbf{Therapies} & \textbf{OLS4 check} & \textbf{Label search phrases} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Disease} & \textbf{MONDO / EFO} & \textbf{Orphanet} & \textbf{Therapies} & \textbf{OLS4 check} & \textbf{Label search phrases} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+PB-X-CF & cystic fibrosis & MONDO\_0009061 & ORPHA:586 & 10 & MONDO:0009061 = cystic fibrosis; ORPHA:586 = Cystic fibrosis & cystic fibrosis \\
+PB-X-LAM & lymphangioleiomyomatosis & MONDO\_0011705 & ORPHA:538 & 1 & MONDO:0011705 = lymphangioleiomyomatosis; ORPHA:538 = Lymphangioleiomyomatosis & lymphangioleiomyomatosis \\
+PB-X-CTEPH & chronic thromboembolic pulmonary hypertension & MONDO\_0013024, EFO\_0022954 & ORPHA:70591 & 1 & MONDO:0013024 = chronic thromboembolic pulmonary hypertension; EFO:0022954 = chronic thromboembolic pulmonary hypertension; ORPHA:70591 = Chronic thromboembolic pulmonary hypertension & chronic thromboembolic pulmonary hypertension \\
+PB-X-AATD & alpha 1-antitrypsin deficiency & MONDO\_0013282 & ORPHA:60 & 0 & MONDO:0013282 = alpha 1-antitrypsin deficiency; ORPHA:60 = Alpha-1-antitrypsin deficiency & alpha1-antitrypsin deficiency; alpha 1-antitrypsin deficiency; alpha1-proteinase inhibitor deficiency; alpha 1-proteinase inhibitor deficiency; alpha-1 antitrypsin deficiency; Alpha1-PI; alpha1-antitrypsin \\
+\end{longtable}}
+\section*{4. Label-derived therapies (12 assertions)}
+{\scriptsize
+\begin{longtable}{L{0.95in}L{0.4in}L{0.9in}L{0.95in}L{1.2in}L{0.45in}L{4.4in}}
+\toprule
+\textbf{ID} & \textbf{Dis.} & \textbf{Drug} & \textbf{ChEMBL} & \textbf{Brand names} & \textbf{Labels} & \textbf{Evidence sentence (FDA label)} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Dis.} & \textbf{Drug} & \textbf{ChEMBL} & \textbf{Brand names} & \textbf{Labels} & \textbf{Evidence sentence (FDA label)} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+PB-X-CF-T01 & CF & acetylcysteine & CHEMBL600 & Acetylcysteine & 7 & ``INDICATIONS AND USAGE Acetylcysteine is indicated as adjuvant therapy for patients with abnormal, viscid, or inspissated mucous secretions in such conditions as: Chronic bronchopulmonary disease (chronic emphysema, emphysema with bronchitis, chronic asthmatic bronchitis, tuberculosis, bronchiectasis and primary amyloidosis of th\ldots'' \\
+PB-X-CF-T02 & CF & aztreonam & CHEMBL158 & Cayston & 1 & ``1 INDICATIONS AND USAGE CAYSTON \textregistered{} is indicated to improve respiratory symptoms in cystic fibrosis (CF) patients with Pseudomonas aeruginosa .'' \\
+PB-X-CF-T03 & CF & deutivacaftor & CHEMBL4297603 & ALYFTREK & 1 & ``1 INDICATIONS AND USAGE ALYFTREK is indicated for the treatment of cystic fibrosis (CF) in adult and pediatric patients 6 years of age and older who have a clinical diagnosis of CF and who have at least one variant in the cystic fibrosis transmembrane conductance regulator ( CFTR ) gene that is either responsive based on clinica\ldots'' \\
+PB-X-CF-T04 & CF & dornase alfa & CHEMBL1201431 & Pulmozyme & 1 & ``1 INDICATIONS AND USAGE PULMOZYME \textregistered{} is indicated, in conjunction with standard therapies, for the management of pediatric and adult patients with cystic fibrosis (CF) to improve pulmonary function.'' \\
+PB-X-CF-T05 & CF & elexacaftor & CHEMBL4298128 & Trikafta & 1 & ``1 INDICATIONS AND USAGE TRIKAFTA is indicated for the treatment of cystic fibrosis (CF) in adult and pediatric patients aged 2 years and older who have a clinical diagnosis of CF and who have at least one variant in the cystic fibrosis transmembrane conductance regulator ( CFTR ) gene that is either responsive based on clinical \ldots'' \\
+PB-X-CF-T06 & CF & ivacaftor & CHEMBL2010601 & Kalydeco, ORKAMBI, SYMDEKO, Trikafta & 4 & ``1 INDICATIONS AND USAGE KALYDECO is indicated for the treatment of cystic fibrosis (CF) in patients aged 1 month and older who have at least one mutation in the CFTR gene that is responsive to ivacaftor potentiation based on clinical and/or in vitro assay data [see Clinical Pharmacology (12.1) and Clinical Studies (14) ] .'' \\
+PB-X-CF-T07 & CF & lumacaftor & CHEMBL2103870 & ORKAMBI & 1 & ``1 INDICATIONS AND USAGE ORKAMBI is indicated for the treatment of cystic fibrosis (CF) in patients aged 1 year and older who are homozygous for the F508del mutation in the CFTR gene.'' \\
+PB-X-CF-T08 & CF & tezacaftor & CHEMBL3544914 & ALYFTREK, SYMDEKO, Trikafta & 3 & ``1 INDICATIONS AND USAGE SYMDEKO is indicated for the treatment of cystic fibrosis (CF) in patients aged 6 years and older who are homozygous for the F508del mutation or who have at least one mutation in the cystic fibrosis transmembrane conductance regulator ( CFTR ) gene that is responsive to tezacaftor/ivacaftor based on in vi\ldots'' \\
+PB-X-CF-T09 & CF & tobramycin & CHEMBL1747 & BETHKIS, Kitabis Pak, TOBI, TOBI Podhaler & 19 & ``1 INDICATIONS AND USAGE Tobramycin inhalation solution is indicated for the management of cystic fibrosis in adults and pediatric patients 6 years of age and older with Pseudomonas aeruginosa .'' \\
+PB-X-CF-T10 & CF & vanzacaftor & CHEMBL5314934 & ALYFTREK & 1 & ``1 INDICATIONS AND USAGE ALYFTREK is indicated for the treatment of cystic fibrosis (CF) in adult and pediatric patients 6 years of age and older who have a clinical diagnosis of CF and who have at least one variant in the cystic fibrosis transmembrane conductance regulator ( CFTR ) gene that is either responsive based on clinica\ldots'' \\
+PB-X-LAM-T01 & LAM & sirolimus & CHEMBL413 & SIROLIMUS, Sirolimus, sirolimus & 20 & ``Sirolimus is an mTOR inhibitor indicated for the treatment of patients with lymphangioleiomyomatosis ( 1.3 ).'' \\
+PB-X-CTEPH-T01 & CTEPH & riociguat & CHEMBL2107834 & Adempas & 1 & ``1 INDICATIONS AND USAGE Adempas is a soluble guanylate cyclase (sGC) stimulator indicated for the treatment of adults with: • Persistent/recurrent Chronic Thromboembolic Pulmonary Hypertension (CTEPH) (WHO Group 4) after surgical treatment or inoperable CTEPH to improve exercise capacity and WHO functional class.'' \\
+\end{longtable}}
+No qualifying label was returned for AATD. The disease is still evaluated on presence (D1) and matched controls (D6).
+
+\section*{5. Considered and not added}
+{\small
+\begin{longtable}{L{3.0in}L{6.3in}}
+\toprule
+\textbf{Disease} & \textbf{Reason} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Disease} & \textbf{Reason} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+systemic sclerosis-associated interstitial lung disease & no exact label or synonym match in MONDO, EFO or ORDO (OLS4 exact search); the concept cannot be represented by identifier \\
+\end{longtable}}
+\section*{6. Limitations}
+\begin{itemize}
+\item Therapies are derived automatically from US labels; EU-only approvals are not captured, and label wording can include adjunctive or supportive uses (e.g. mucolytics, inhaled antibiotics).
+\item openFDA does not return every label (for example, plasma-derived biologics may be missing).
+\item No disease-gene list, no subtypes and no curated molecular targets.
+\item Same-source-family with every graph's indication layer, so therapeutic coverage measures shared upstream evidence.
+\item Not clinically reviewed.
+\end{itemize}
+\section*{7. Review}
+The extension tier is the second sheet of \texttt{PulmoBench\_clinical\_review\_packet\_v1.2.xlsx}. The reviewer should confirm each disease concept, each therapy's approval for the stated indication, and whether supportive therapies should remain in the positive set.
+\end{document}

@@ -1,0 +1,6 @@
+cross_check,macro,CQs_covered,PulmoKG_checks/agreed,PrimeKG_checks/agreed,Hetionet_checks/agreed,DRKG_checks/agreed,BioKG_checks/agreed,total_checks,total_agreed
+Reconciliation: direct query vs re-run benchmark function vs stored result,\NReconChecks,D1-1 D1-2 D1-3 D2-1 D3-1 D4-1 D4-2 D4-3 D6-1,13/13,13/13,11/11,12/12,12/12,61,61
+"Raw-file re-implementation (original release files, no study loaders)",\NRawChecks,D1-1 D1-2 D1-3 D3-1 D4-1 D4-2 D4-3,not run,46/46,26/26,32/32,46/46,150,150
+Cypher on PulmoKG Neo4j 5.20 store,\NCypherChecks,D1-1 D1-2 D1-3 D3-1 D3-2 D4-1 D4-2 D4-3 D5-1,51/51,not run,not run,not run,not run,51,51
+SPARQL on RDF (Turtle) export of CQ-relevant subgraph,\NSparqlChecks,D1-1 D1-2 D3-1 D4-1 D4-2 D4-3,6/6,6/6,6/6,6/6,6/6,30,30
+Full re-execution of all CQ code (V1.6 vs V1.5 answers; output files byte-identical),\NCQTests,all 14,59/59,59/59,59/59,59/59,59/59,295,295

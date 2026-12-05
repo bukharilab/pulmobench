@@ -1,0 +1,28 @@
+% From v15_tab_cq.tex (values unchanged). CQ IDs renumbered CQ1--CQ14 in the original order
+% (D1-1..D6-2) and grouped by what each question measures, 2026-12-05.
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{0.34\textwidth}ccccc@{}}
+\toprule
+CQ & Question & PulmoKG & PrimeKG & Hetionet & DRKG & BioKG\\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Panel entities (reachability, graph level)}}\\
+CQ1 & Are PAH and IPF present as concepts? & 2/2 & 2/2 & 1/2 & 1/2 & 2/2\\
+CQ2 & Which panel PAH subtypes are present? & 9/9 & 9/9 & 0/9 & 0/9 & 0/9\\
+CQ3 & Which panel therapies and genes are present? & 38/38 & 37/38 & 30/38 & 36/38 & 35/38\\
+\multicolumn{7}{@{}l}{\emph{Disease vocabulary}}\\
+CQ4 & What share of classifiable disease entities are diseases? & 0.7168 & 0.9899 & 1.0000 & 0.9794 & 1.0000\\
+CQ5 & Is PAH distinct from broader pulmonary hypertension? & distinct & distinct & absent & broader only & distinct\\
+\multicolumn{7}{@{}l}{\emph{Drug--disease edges (ranking task only)}}\\
+CQ6 & Is each approved therapy linked to its indication? & 11/13 & 11/13 & 0/13 & 1/13 & not in schema\\
+CQ7 & Which drugs are asserted as approved treatments (panel/all)? & 11/19 & 11/13 & 0/0$^\ddagger$ & 1/2$^\ddagger$ & not in schema\\
+\multicolumn{7}{@{}l}{\emph{Drug--gene and gene--disease edges (reachability, specificity)}}\\
+CQ8 & Is each therapy linked to its recorded target? & 14/14 & 11/14 & 8/14 & 12/14 & 11/14\\
+CQ9 & Is each therapy linked to its disease through a target gene? & 14/15 & 0/14 & n/e & 2/2 & 0/14\\
+CQ10 & Which panel disease genes are linked to the disease? & 17/23 & 19/23 & 5/10$^\ddagger$ & 7/10$^\ddagger$ & 7/23\\
+\multicolumn{7}{@{}l}{\emph{Sources (provenance)}}\\
+CQ11 & Do approved-treatment edges record a source? & 0/12 & 0/11 & -- & 1/1 & not in schema\\
+CQ12 & Do the edges of explanation paths record a source? & 0/60 & -- & -- & 8/8 & --\\
+\multicolumn{7}{@{}l}{\emph{Disease sparsity}}\\
+CQ13 & Where do PAH, IPF rank by degree among controls (pctl)? & 84, 87 & 46, 43 & n/e, n/e & n/e, 92 & 2, 69\\
+CQ14 & Where do they rank by gene associations (pctl)? & 60, 87 & 79, 79 & n/e, n/e & n/e, 92 & 28, 77\\
+\bottomrule
+\end{tabular}

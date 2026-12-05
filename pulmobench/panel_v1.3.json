@@ -1,0 +1,2050 @@
+{
+  "panel": "PulmoBench reference panel",
+  "version": "1.3",
+  "created": "2026-10-06",
+  "expert_review_status": "Clinical expert review pending - required before external submission.",
+  "independence_policy": "Assertions are drawn from clinical guidelines, regulatory approval records and primary genetics literature, not from any knowledge graph under evaluation. However, the graphs are themselves built by integrating overlapping upstream sources, so per-assertion independence relative to each graph's construction evidence is recorded in the independence field and audited in the manuscript rather than asserted.",
+  "inclusion_rules": [
+    "Diseases: the two funded RESPOND indications (PAH, IPF) plus their clinically recognised subtypes as defined by the WHO/ESC-ERS classification for PAH.",
+    "Therapies: agents with a regulatory approval for the indication in at least one of US/EU. Investigational agents are included only where a phase 3 programme exists, and are flagged indication_status=investigational and excluded from approved-recall metrics.",
+    "Drug mechanisms: the molecular target(s) of the approved mechanism of action, with direction where the pharmacology defines one.",
+    "Disease genes: genes with established disease-causing or risk-conferring variants reported in the human-genetics literature for the indication.",
+    "Common-disease controls: pre-specified before any measurement, matched on being (a) non-rare, (b) chronic, (c) pharmacologically treated, to serve as the comparison group for the rare-disease representation dimension."
+  ],
+  "exclusion_rules": [
+    "Off-label or compassionate-use-only agents.",
+    "Agents withdrawn for the indication.",
+    "Candidate genes reported only in single small association studies without replication.",
+    "Measurement and quantitative-trait concepts are never panel diseases."
+  ],
+  "diseases": [
+    {
+      "canonical": "pulmonary arterial hypertension",
+      "abbrev": "PAH",
+      "mondo": "MONDO_0015924",
+      "efo": "EFO_0001361",
+      "doid": null,
+      "orphanet": "ORPHA:182090",
+      "role": "primary",
+      "rare": true,
+      "subtypes": [
+        "idiopathic pulmonary arterial hypertension",
+        "heritable pulmonary arterial hypertension",
+        "drug- or toxin-induced pulmonary arterial hypertension",
+        "pulmonary arterial hypertension associated with connective tissue disease",
+        "pulmonary arterial hypertension associated with congenital heart disease",
+        "pulmonary arterial hypertension associated with HIV infection",
+        "pulmonary arterial hypertension associated with portal hypertension",
+        "pulmonary arterial hypertension associated with schistosomiasis",
+        "pulmonary arterial hypertension associated with chronic hemolytic anemia"
+      ],
+      "subtype_source": "WHO/ESC-ERS Group 1 classification",
+      "doid_absent_reason": "The Disease Ontology has no term equivalent to pulmonary arterial hypertension. DOID:6432 is 'pulmonary hypertension', a broader concept, and was rejected as an approximate mapping.",
+      "efo_status": "obsolete in current EFO; retained for provenance",
+      "mondo_status": "current",
+      "graph_aliases": {},
+      "verified": "EBI OLS4, 2026-09-21",
+      "orphanet_note": "v1.1 recorded ORPHA:422, which OLS4 (ORDO 4.9) labels 'Idiopathic/heritable pulmonary arterial hypertension', a narrower concept. ORPHA:182090 is 'Pulmonary arterial hypertension'.",
+      "subtype_records": [
+        {
+          "name": "idiopathic pulmonary arterial hypertension",
+          "mondo": "MONDO_0001999",
+          "efo": null,
+          "orphanet": "ORPHA:275766",
+          "doid": "DOID:14557",
+          "doid_note": "DOID:14557 'primary pulmonary hypertension' carries 'idiopathic pulmonary arterial hypertension' as an exact synonym",
+          "primekg_alias": "MONDO_0017147",
+          "primekg_alias_status": "obsolete; replaced by MONDO_0001999",
+          "assertion_id": "PB-S-PAH-01",
+          "verification": {
+            "status": "Supported",
+            "status_v13": "Verified",
+            "notes": "Identifiers resolve; listed as a Group 1 PAH category in the 2019 clinical classification (Simonneau 2019, Table). Also a Group 1 category in the 2024 classification (Kovacs 2024).",
+            "original_source": "WHO/ESC-ERS Group 1 classification (no section cited)",
+            "sources": [
+              {
+                "kind": "ontology",
+                "id": "EBI OLS4 live lookup of MONDO_0001999, ORPHA:275766",
+                "url": "https://www.ebi.ac.uk/ols4/",
+                "citation": "EBI OLS4 live lookup of MONDO_0001999, ORPHA:275766"
+              },
+              {
+                "kind": "PMID",
+                "id": "30545968",
+                "doi": "10.1183/13993003.01913-2018",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/30545968/",
+                "citation": "Simonneau G 2019, Eur Respir J"
+              },
+              {
+                "kind": "PMID",
+                "id": "39209475",
+                "doi": "10.1183/13993003.01324-2024",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/39209475/",
+                "citation": "Kovacs G 2024, Eur Respir J"
+              }
+            ]
+          }
+        },
+        {
+          "name": "heritable pulmonary arterial hypertension",
+          "mondo": "MONDO_0017148",
+          "efo": null,
+          "orphanet": "ORPHA:275777",
+          "doid": null,
+          "primekg_alias": null,
+          "primekg_alias_status": null,
+          "assertion_id": "PB-S-PAH-02",
+          "verification": {
+            "status": "Supported",
+            "status_v13": "Verified",
+            "notes": "Identifiers resolve; listed as a Group 1 PAH category in the 2019 clinical classification (Simonneau 2019, Table). Also a Group 1 category in the 2024 classification (Kovacs 2024).",
+            "original_source": "WHO/ESC-ERS Group 1 classification (no section cited)",
+            "sources": [
+              {
+                "kind": "ontology",
+                "id": "EBI OLS4 live lookup of MONDO_0017148, ORPHA:275777",
+                "url": "https://www.ebi.ac.uk/ols4/",
+                "citation": "EBI OLS4 live lookup of MONDO_0017148, ORPHA:275777"
+              },
+              {
+                "kind": "PMID",
+                "id": "30545968",
+                "doi": "10.1183/13993003.01913-2018",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/30545968/",
+                "citation": "Simonneau G 2019, Eur Respir J"
+              },
+              {
+                "kind": "PMID",
+                "id": "39209475",
+                "doi": "10.1183/13993003.01324-2024",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/39209475/",
+                "citation": "Kovacs G 2024, Eur Respir J"
+              }
+            ]
+          }
+        },
+        {
+          "name": "drug- or toxin-induced pulmonary arterial hypertension",
+          "mondo": "MONDO_0017149",
+          "efo": null,
+          "orphanet": "ORPHA:275786",
+          "doid": null,
+          "primekg_alias": null,
+          "primekg_alias_status": null,
+          "assertion_id": "PB-S-PAH-03",
+          "verification": {
+            "status": "Supported",
+            "status_v13": "Verified",
+            "notes": "Identifiers resolve; listed as a Group 1 PAH category in the 2019 clinical classification (Simonneau 2019, Table). Also a Group 1 category in the 2024 classification (Kovacs 2024).",
+            "original_source": "WHO/ESC-ERS Group 1 classification (no section cited)",
+            "sources": [
+              {
+                "kind": "ontology",
+                "id": "EBI OLS4 live lookup of MONDO_0017149, ORPHA:275786",
+                "url": "https://www.ebi.ac.uk/ols4/",
+                "citation": "EBI OLS4 live lookup of MONDO_0017149, ORPHA:275786"
+              },
+              {
+                "kind": "PMID",
+                "id": "30545968",
+                "doi": "10.1183/13993003.01913-2018",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/30545968/",
+                "citation": "Simonneau G 2019, Eur Respir J"
+              },
+              {
+                "kind": "PMID",
+                "id": "39209475",
+                "doi": "10.1183/13993003.01324-2024",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/39209475/",
+                "citation": "Kovacs G 2024, Eur Respir J"
+              }
+            ]
+          }
+        },
+        {
+          "name": "pulmonary arterial hypertension associated with connective tissue disease",
+          "mondo": null,
+          "efo": "EFO_0009196",
+          "orphanet": "ORPHA:275798",
+          "doid": null,
+          "primekg_alias": "MONDO_0017151",
+          "primekg_alias_status": "obsolete (out of scope); MONDO says consider MONDO_0015924",
+          "assertion_id": "PB-S-PAH-04",
+          "verification": {
+            "status": "Supported",
+            "status_v13": "Verified",
+            "notes": "Identifiers resolve; listed as a Group 1 PAH category in the 2019 clinical classification (Simonneau 2019, Table). Also a Group 1 category in the 2024 classification (Kovacs 2024).",
+            "original_source": "WHO/ESC-ERS Group 1 classification (no section cited)",
+            "sources": [
+              {
+                "kind": "ontology",
+                "id": "EBI OLS4 live lookup of EFO_0009196, ORPHA:275798",
+                "url": "https://www.ebi.ac.uk/ols4/",
+                "citation": "EBI OLS4 live lookup of EFO_0009196, ORPHA:275798"
+              },
+              {
+                "kind": "PMID",
+                "id": "30545968",
+                "doi": "10.1183/13993003.01913-2018",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/30545968/",
+                "citation": "Simonneau G 2019, Eur Respir J"
+              },
+              {
+                "kind": "PMID",
+                "id": "39209475",
+                "doi": "10.1183/13993003.01324-2024",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/39209475/",
+                "citation": "Kovacs G 2024, Eur Respir J"
+              }
+            ]
+          }
+        },
+        {
+          "name": "pulmonary arterial hypertension associated with congenital heart disease",
+          "mondo": null,
+          "efo": "EFO_0009054",
+          "orphanet": "ORPHA:275803",
+          "doid": null,
+          "primekg_alias": "MONDO_0017152",
+          "primekg_alias_status": "obsolete (out of scope); MONDO says consider MONDO_0015924",
+          "assertion_id": "PB-S-PAH-05",
+          "verification": {
+            "status": "Supported",
+            "status_v13": "Verified",
+            "notes": "Identifiers resolve; listed as a Group 1 PAH category in the 2019 clinical classification (Simonneau 2019, Table). Also a Group 1 category in the 2024 classification (Kovacs 2024).",
+            "original_source": "WHO/ESC-ERS Group 1 classification (no section cited)",
+            "sources": [
+              {
+                "kind": "ontology",
+                "id": "EBI OLS4 live lookup of EFO_0009054, ORPHA:275803",
+                "url": "https://www.ebi.ac.uk/ols4/",
+                "citation": "EBI OLS4 live lookup of EFO_0009054, ORPHA:275803"
+              },
+              {
+                "kind": "PMID",
+                "id": "30545968",
+                "doi": "10.1183/13993003.01913-2018",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/30545968/",
+                "citation": "Simonneau G 2019, Eur Respir J"
+              },
+              {
+                "kind": "PMID",
+                "id": "39209475",
+                "doi": "10.1183/13993003.01324-2024",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/39209475/",
+                "citation": "Kovacs G 2024, Eur Respir J"
+              }
+            ]
+          }
+        },
+        {
+          "name": "pulmonary arterial hypertension associated with HIV infection",
+          "mondo": null,
+          "efo": "EFO_0009194",
+          "orphanet": "ORPHA:275808",
+          "doid": null,
+          "primekg_alias": "MONDO_0017153",
+          "primekg_alias_status": "obsolete (out of scope); MONDO says consider MONDO_0015924",
+          "assertion_id": "PB-S-PAH-06",
+          "verification": {
+            "status": "Supported",
+            "status_v13": "Verified",
+            "notes": "Identifiers resolve; listed as a Group 1 PAH category in the 2019 clinical classification (Simonneau 2019, Table). Also a Group 1 category in the 2024 classification (Kovacs 2024).",
+            "original_source": "WHO/ESC-ERS Group 1 classification (no section cited)",
+            "sources": [
+              {
+                "kind": "ontology",
+                "id": "EBI OLS4 live lookup of EFO_0009194, ORPHA:275808",
+                "url": "https://www.ebi.ac.uk/ols4/",
+                "citation": "EBI OLS4 live lookup of EFO_0009194, ORPHA:275808"
+              },
+              {
+                "kind": "PMID",
+                "id": "30545968",
+                "doi": "10.1183/13993003.01913-2018",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/30545968/",
+                "citation": "Simonneau G 2019, Eur Respir J"
+              },
+              {
+                "kind": "PMID",
+                "id": "39209475",
+                "doi": "10.1183/13993003.01324-2024",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/39209475/",
+                "citation": "Kovacs G 2024, Eur Respir J"
+              }
+            ]
+          }
+        },
+        {
+          "name": "pulmonary arterial hypertension associated with portal hypertension",
+          "mondo": null,
+          "efo": "EFO_0009197",
+          "orphanet": "ORPHA:275813",
+          "doid": null,
+          "primekg_alias": "MONDO_0017154",
+          "primekg_alias_status": "obsolete (out of scope); MONDO says consider MONDO_0015924",
+          "assertion_id": "PB-S-PAH-07",
+          "verification": {
+            "status": "Supported",
+            "status_v13": "Verified",
+            "notes": "Identifiers resolve; listed as a Group 1 PAH category in the 2019 clinical classification (Simonneau 2019, Table). Also a Group 1 category in the 2024 classification (Kovacs 2024).",
+            "original_source": "WHO/ESC-ERS Group 1 classification (no section cited)",
+            "sources": [
+              {
+                "kind": "ontology",
+                "id": "EBI OLS4 live lookup of EFO_0009197, ORPHA:275813",
+                "url": "https://www.ebi.ac.uk/ols4/",
+                "citation": "EBI OLS4 live lookup of EFO_0009197, ORPHA:275813"
+              },
+              {
+                "kind": "PMID",
+                "id": "30545968",
+                "doi": "10.1183/13993003.01913-2018",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/30545968/",
+                "citation": "Simonneau G 2019, Eur Respir J"
+              },
+              {
+                "kind": "PMID",
+                "id": "39209475",
+                "doi": "10.1183/13993003.01324-2024",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/39209475/",
+                "citation": "Kovacs G 2024, Eur Respir J"
+              }
+            ]
+          }
+        },
+        {
+          "name": "pulmonary arterial hypertension associated with schistosomiasis",
+          "mondo": null,
+          "efo": "EFO_0009198",
+          "orphanet": "ORPHA:275823",
+          "doid": null,
+          "primekg_alias": "MONDO_0017155",
+          "primekg_alias_status": "obsolete (out of scope); MONDO says consider MONDO_0015924",
+          "assertion_id": "PB-S-PAH-08",
+          "verification": {
+            "status": "Supported",
+            "status_v13": "Verified",
+            "notes": "Identifiers resolve; listed as a Group 1 PAH category in the 2019 clinical classification (Simonneau 2019, Table). Also a Group 1 category in the 2024 classification (Kovacs 2024).",
+            "original_source": "WHO/ESC-ERS Group 1 classification (no section cited)",
+            "sources": [
+              {
+                "kind": "ontology",
+                "id": "EBI OLS4 live lookup of EFO_0009198, ORPHA:275823",
+                "url": "https://www.ebi.ac.uk/ols4/",
+                "citation": "EBI OLS4 live lookup of EFO_0009198, ORPHA:275823"
+              },
+              {
+                "kind": "PMID",
+                "id": "30545968",
+                "doi": "10.1183/13993003.01913-2018",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/30545968/",
+                "citation": "Simonneau G 2019, Eur Respir J"
+              },
+              {
+                "kind": "PMID",
+                "id": "39209475",
+                "doi": "10.1183/13993003.01324-2024",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/39209475/",
+                "citation": "Kovacs G 2024, Eur Respir J"
+              }
+            ]
+          }
+        },
+        {
+          "name": "pulmonary arterial hypertension associated with chronic hemolytic anemia",
+          "mondo": null,
+          "efo": "EFO_0009195",
+          "orphanet": "ORPHA:275828",
+          "doid": null,
+          "primekg_alias": "MONDO_0017156",
+          "primekg_alias_status": "obsolete (out of scope); MONDO says consider MONDO_0015924",
+          "assertion_id": "PB-S-PAH-09",
+          "verification": {
+            "status": "Unsupported",
+            "status_v13": "Partially verified",
+            "qualification": "Historically valid only: a Group 1 category in the 2009 classification (Simonneau 2009), moved to Group 5 in 2013 (Simonneau 2013) and listed under Group 5.1 (haematological disorders, including chronic haemolytic anaemia) in 2019 and in the 2024 7th WSPH classification (Kovacs 2024). The panel's criterion is 'clinically recognised subtypes as defined by the WHO/ESC-ERS classification' with no version or cutoff declared; under every classification since 2013 it is not a Group 1 subtype. The nine panel subtypes coincide with the 2009 Group 1 categories 1.1-1.4.6.",
+            "notes": "Identifiers resolve, but this category belongs to the 2009 classification (Simonneau 2009); since 2013 chronic hemolytic anemia is in Group 5 (Simonneau 2013; Group 5.1 in Simonneau 2019). It is not a current Group 1 subtype.",
+            "original_source": "WHO/ESC-ERS Group 1 classification (no section cited)",
+            "sources": [
+              {
+                "kind": "ontology",
+                "id": "EBI OLS4 live lookup of EFO_0009195, ORPHA:275828",
+                "url": "https://www.ebi.ac.uk/ols4/",
+                "citation": "EBI OLS4 live lookup of EFO_0009195, ORPHA:275828"
+              },
+              {
+                "kind": "PMID",
+                "id": "24355639",
+                "doi": "10.1016/j.jacc.2013.10.029",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/24355639/",
+                "citation": "Simonneau G 2013, J Am Coll Cardiol"
+              },
+              {
+                "kind": "PMID",
+                "id": "19555858",
+                "doi": "10.1016/j.jacc.2009.04.012",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/19555858/",
+                "citation": "Simonneau G 2009, J Am Coll Cardiol"
+              },
+              {
+                "kind": "PMID",
+                "id": "30545968",
+                "doi": "10.1183/13993003.01913-2018",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/30545968/",
+                "citation": "Simonneau G 2019, Eur Respir J"
+              },
+              {
+                "kind": "PMID",
+                "id": "39209475",
+                "doi": "10.1183/13993003.01324-2024",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/39209475/",
+                "citation": "Kovacs G 2024, Eur Respir J"
+              }
+            ]
+          }
+        }
+      ],
+      "subtype_identifier_note": "Six of the nine WHO Group 1 subtypes have no current MONDO term: MONDO obsoleted MONDO_0017151-0017156 as out of scope and points to the parent MONDO_0015924. MONDO_0017147 was replaced by MONDO_0001999. EFO and ORDO carry all nine.",
+      "assertion_id": "PB-D-PAH",
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "All identifiers resolve in OLS4. EFO_0001361 is obsolete (already flagged in the panel).",
+        "original_source": "Ontology identifiers (MONDO, EFO, ORDO)",
+        "sources": [
+          {
+            "kind": "ontology",
+            "id": "EBI OLS4 live lookup of MONDO_0015924, EFO_0001361, ORPHA:182090",
+            "url": "https://www.ebi.ac.uk/ols4/",
+            "citation": "EBI OLS4 live lookup of MONDO_0015924, EFO_0001361, ORPHA:182090"
+          }
+        ]
+      }
+    },
+    {
+      "canonical": "idiopathic pulmonary fibrosis",
+      "abbrev": "IPF",
+      "mondo": "MONDO_0800504",
+      "efo": "EFO_0000768",
+      "doid": "DOID:0050156",
+      "orphanet": "ORPHA:2032",
+      "role": "primary",
+      "rare": true,
+      "subtypes": [],
+      "subtype_source": null,
+      "mondo_status": "current",
+      "efo_status": "current; Open Targets 26.06 uses EFO_0000768 as the primary identifier",
+      "graph_aliases": {
+        "PrimeKG": "MONDO_0008345 (obsolete in current MONDO; used by the PrimeKG 2023 release)"
+      },
+      "doid_status": "current; OLS confirms DOID:0050156 cross-references EFO:0000768",
+      "verified": "EBI OLS4, 2026-09-21",
+      "assertion_id": "PB-D-IPF",
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "All identifiers resolve in OLS4.",
+        "original_source": "Ontology identifiers (MONDO, EFO, ORDO, DOID)",
+        "sources": [
+          {
+            "kind": "ontology",
+            "id": "EBI OLS4 live lookup of MONDO_0800504, EFO_0000768, ORPHA:2032, DOID:0050156",
+            "url": "https://www.ebi.ac.uk/ols4/",
+            "citation": "EBI OLS4 live lookup of MONDO_0800504, EFO_0000768, ORPHA:2032, DOID:0050156"
+          }
+        ]
+      }
+    }
+  ],
+  "therapies": [
+    {
+      "id": "PB-T-001",
+      "disease": "PAH",
+      "drug": "bosentan",
+      "targets": [
+        "EDNRA",
+        "EDNRB"
+      ],
+      "action": "antagonist",
+      "indication_status": "approved",
+      "evidence_category": "regulatory_approval",
+      "source": "FDA/EMA label; ESC-ERS PH guideline",
+      "independence": "same_source_family",
+      "verified": "programmatic re-verification 2026-10-06; clinical review outstanding",
+      "chembl": "CHEMBL957",
+      "drugbank": [
+        "DB00559"
+      ],
+      "chembl_moa_targets": [
+        "EDNRA",
+        "EDNRB"
+      ],
+      "fda_label_mentions_indication": true,
+      "target_ensembl": {
+        "EDNRA": "ENSG00000151617",
+        "EDNRB": "ENSG00000136160"
+      },
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "Indication named in current FDA label text.",
+        "original_source": "FDA/EMA label; ESC-ERS PH guideline",
+        "sources": [
+          {
+            "kind": "regulatory",
+            "id": "openFDA drug label set_id 39b2a85f-4322-42d4-b420-1b1d52569143 (6 of 8 labels name the indication)",
+            "url": "https://open.fda.gov/apis/drug/label/",
+            "citation": "openFDA drug label set_id 39b2a85f-4322-42d4-b420-1b1d52569143 (6 of 8 labels name the indication)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-T-002",
+      "disease": "PAH",
+      "drug": "ambrisentan",
+      "targets": [
+        "EDNRA"
+      ],
+      "action": "antagonist",
+      "indication_status": "approved",
+      "evidence_category": "regulatory_approval",
+      "source": "FDA/EMA label; ESC-ERS PH guideline",
+      "independence": "same_source_family",
+      "verified": "programmatic re-verification 2026-10-06; clinical review outstanding",
+      "chembl": "CHEMBL1111",
+      "drugbank": [
+        "DB06403"
+      ],
+      "chembl_moa_targets": [
+        "EDNRA",
+        "EDNRB"
+      ],
+      "fda_label_mentions_indication": true,
+      "target_ensembl": {
+        "EDNRA": "ENSG00000151617"
+      },
+      "review_flags": [
+        "ChEMBL mechanism targets not in panel: ['EDNRB']"
+      ],
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "Indication named in current FDA label text.; target flag recorded: ChEMBL mechanism targets not in panel: ['EDNRB']",
+        "original_source": "FDA/EMA label; ESC-ERS PH guideline",
+        "sources": [
+          {
+            "kind": "regulatory",
+            "id": "openFDA drug label set_id 0e418384-cae1-47ae-ac5e-afc845d694f6 (12 of 13 labels name the indication)",
+            "url": "https://open.fda.gov/apis/drug/label/",
+            "citation": "openFDA drug label set_id 0e418384-cae1-47ae-ac5e-afc845d694f6 (12 of 13 labels name the indication)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-T-003",
+      "disease": "PAH",
+      "drug": "macitentan",
+      "targets": [
+        "EDNRA",
+        "EDNRB"
+      ],
+      "action": "antagonist",
+      "indication_status": "approved",
+      "evidence_category": "regulatory_approval",
+      "source": "FDA/EMA label; ESC-ERS PH guideline",
+      "independence": "same_source_family",
+      "verified": "programmatic re-verification 2026-10-06; clinical review outstanding",
+      "chembl": "CHEMBL2103873",
+      "drugbank": [
+        "DB08932"
+      ],
+      "chembl_moa_targets": [
+        "EDNRA",
+        "EDNRB"
+      ],
+      "fda_label_mentions_indication": true,
+      "target_ensembl": {
+        "EDNRA": "ENSG00000151617",
+        "EDNRB": "ENSG00000136160"
+      },
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "Indication named in current FDA label text.",
+        "original_source": "FDA/EMA label; ESC-ERS PH guideline",
+        "sources": [
+          {
+            "kind": "regulatory",
+            "id": "openFDA drug label set_id 1e484a50-55db-4b85-8c57-6cd1b0353abd (15 of 15 labels name the indication)",
+            "url": "https://open.fda.gov/apis/drug/label/",
+            "citation": "openFDA drug label set_id 1e484a50-55db-4b85-8c57-6cd1b0353abd (15 of 15 labels name the indication)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-T-004",
+      "disease": "PAH",
+      "drug": "sildenafil",
+      "targets": [
+        "PDE5A"
+      ],
+      "action": "inhibitor",
+      "indication_status": "approved",
+      "evidence_category": "regulatory_approval",
+      "source": "FDA/EMA label; ESC-ERS PH guideline",
+      "independence": "same_source_family",
+      "verified": "programmatic re-verification 2026-10-06; clinical review outstanding",
+      "chembl": "CHEMBL192",
+      "drugbank": [
+        "DB00203"
+      ],
+      "chembl_moa_targets": [
+        "PDE5A"
+      ],
+      "fda_label_mentions_indication": true,
+      "target_ensembl": {
+        "PDE5A": "ENSG00000138735"
+      },
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "Indication named in current FDA label text.",
+        "original_source": "FDA/EMA label; ESC-ERS PH guideline",
+        "sources": [
+          {
+            "kind": "regulatory",
+            "id": "openFDA drug label set_id 06571775-b651-4e23-a35b-88392aae7e13 (42 of 100 labels name the indication)",
+            "url": "https://open.fda.gov/apis/drug/label/",
+            "citation": "openFDA drug label set_id 06571775-b651-4e23-a35b-88392aae7e13 (42 of 100 labels name the indication)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-T-005",
+      "disease": "PAH",
+      "drug": "tadalafil",
+      "targets": [
+        "PDE5A"
+      ],
+      "action": "inhibitor",
+      "indication_status": "approved",
+      "evidence_category": "regulatory_approval",
+      "source": "FDA/EMA label; ESC-ERS PH guideline",
+      "independence": "same_source_family",
+      "verified": "programmatic re-verification 2026-10-06; clinical review outstanding",
+      "chembl": "CHEMBL779",
+      "drugbank": [
+        "DB00820"
+      ],
+      "chembl_moa_targets": [
+        "PDE5A"
+      ],
+      "fda_label_mentions_indication": true,
+      "target_ensembl": {
+        "PDE5A": "ENSG00000138735"
+      },
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "Indication named in current FDA label text.",
+        "original_source": "FDA/EMA label; ESC-ERS PH guideline",
+        "sources": [
+          {
+            "kind": "regulatory",
+            "id": "openFDA drug label set_id 0afd0728-256a-293b-e063-6394a90a3c5f (11 of 100 labels name the indication)",
+            "url": "https://open.fda.gov/apis/drug/label/",
+            "citation": "openFDA drug label set_id 0afd0728-256a-293b-e063-6394a90a3c5f (11 of 100 labels name the indication)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-T-006",
+      "disease": "PAH",
+      "drug": "riociguat",
+      "targets": [
+        "GUCY1A1",
+        "GUCY1B1"
+      ],
+      "action": "stimulator",
+      "indication_status": "approved",
+      "evidence_category": "regulatory_approval",
+      "source": "FDA/EMA label; ESC-ERS PH guideline",
+      "independence": "same_source_family",
+      "verified": "programmatic re-verification 2026-10-06; clinical review outstanding",
+      "chembl": "CHEMBL2107834",
+      "drugbank": [
+        "DB08931"
+      ],
+      "chembl_moa_targets": [
+        "GUCY1A1",
+        "GUCY1A2",
+        "GUCY1B1"
+      ],
+      "fda_label_mentions_indication": true,
+      "target_ensembl": {
+        "GUCY1A1": "ENSG00000164116",
+        "GUCY1B1": "ENSG00000061918"
+      },
+      "review_flags": [
+        "ChEMBL mechanism targets not in panel: ['GUCY1A2']"
+      ],
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "Indication named in current FDA label text.; target flag recorded: ChEMBL mechanism targets not in panel: ['GUCY1A2']",
+        "original_source": "FDA/EMA label; ESC-ERS PH guideline",
+        "sources": [
+          {
+            "kind": "regulatory",
+            "id": "openFDA drug label set_id 7b57509a-3d5d-41d4-8fed-1471e26372a3 (1 of 1 labels name the indication)",
+            "url": "https://open.fda.gov/apis/drug/label/",
+            "citation": "openFDA drug label set_id 7b57509a-3d5d-41d4-8fed-1471e26372a3 (1 of 1 labels name the indication)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-T-007",
+      "disease": "PAH",
+      "drug": "epoprostenol",
+      "targets": [
+        "PTGIR"
+      ],
+      "action": "agonist",
+      "indication_status": "approved",
+      "evidence_category": "regulatory_approval",
+      "source": "FDA/EMA label; ESC-ERS PH guideline",
+      "independence": "same_source_family",
+      "verified": "programmatic re-verification 2026-10-06; clinical review outstanding",
+      "chembl": "CHEMBL1139",
+      "drugbank": [
+        "DB01240"
+      ],
+      "chembl_moa_targets": [
+        "PTGIR"
+      ],
+      "fda_label_mentions_indication": true,
+      "target_ensembl": {
+        "PTGIR": "ENSG00000160013"
+      },
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "Indication named in current FDA label text.",
+        "original_source": "FDA/EMA label; ESC-ERS PH guideline",
+        "sources": [
+          {
+            "kind": "regulatory",
+            "id": "openFDA drug label set_id 2a163b77-9e01-4516-b19c-f5a12ce48560 (4 of 4 labels name the indication)",
+            "url": "https://open.fda.gov/apis/drug/label/",
+            "citation": "openFDA drug label set_id 2a163b77-9e01-4516-b19c-f5a12ce48560 (4 of 4 labels name the indication)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-T-008",
+      "disease": "PAH",
+      "drug": "treprostinil",
+      "targets": [
+        "PTGIR"
+      ],
+      "action": "agonist",
+      "indication_status": "approved",
+      "evidence_category": "regulatory_approval",
+      "source": "FDA/EMA label; ESC-ERS PH guideline",
+      "independence": "same_source_family",
+      "verified": "programmatic re-verification 2026-10-06; clinical review outstanding",
+      "chembl": "CHEMBL1237119",
+      "drugbank": [
+        "DB00374"
+      ],
+      "chembl_moa_targets": [
+        "PTGIR"
+      ],
+      "fda_label_mentions_indication": true,
+      "target_ensembl": {
+        "PTGIR": "ENSG00000160013"
+      },
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "Indication named in current FDA label text.",
+        "original_source": "FDA/EMA label; ESC-ERS PH guideline",
+        "sources": [
+          {
+            "kind": "regulatory",
+            "id": "openFDA drug label set_id 33050ee2-519b-1f0b-d4df-9e14dd329c57 (9 of 9 labels name the indication)",
+            "url": "https://open.fda.gov/apis/drug/label/",
+            "citation": "openFDA drug label set_id 33050ee2-519b-1f0b-d4df-9e14dd329c57 (9 of 9 labels name the indication)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-T-009",
+      "disease": "PAH",
+      "drug": "iloprost",
+      "targets": [
+        "PTGIR"
+      ],
+      "action": "agonist",
+      "indication_status": "approved",
+      "evidence_category": "regulatory_approval",
+      "source": "FDA/EMA label; ESC-ERS PH guideline",
+      "independence": "same_source_family",
+      "verified": "programmatic re-verification 2026-10-06; clinical review outstanding",
+      "chembl": "CHEMBL494",
+      "drugbank": [
+        "DB01088"
+      ],
+      "chembl_moa_targets": [
+        "PTGIR"
+      ],
+      "fda_label_mentions_indication": false,
+      "target_ensembl": {
+        "PTGIR": "ENSG00000160013"
+      },
+      "fda_label_note": "openFDA returned only the AURLUMYN (frostbite) label; inhaled iloprost (Ventavis) is FDA-approved for PAH (WHO Group 1) but its label was not returned. Status retained; manual confirmation recorded, clinical review to confirm.",
+      "verification": {
+        "status": "Supported with qualification",
+        "status_v13": "Verified",
+        "qualification": "Meets the US-or-EU approval rule through the EU authorisation (Ventavis, 2003), whose indication is worded 'primary pulmonary hypertension' (idiopathic PAH), narrower than PAH. The US inhalation product (NDA021779) has marketing status 'Discontinued' (not a withdrawal for the indication, so the exclusion rule is not triggered).",
+        "notes": "Meets the US-or-EU approval rule through the EU authorisation; the EU indication is worded as primary pulmonary hypertension (idiopathic PAH), narrower than PAH; the US product is discontinued (marketing status, not a withdrawal for the indication).",
+        "original_source": "FDA/EMA label; ESC-ERS PH guideline",
+        "sources": [
+          {
+            "kind": "regulatory",
+            "id": "EMA EPAR Ventavis: authorised in the EU since 2003 for primary pulmonary hypertension (NYHA class III)",
+            "url": "https://www.ema.europa.eu/en/medicines",
+            "citation": "EMA EPAR Ventavis: authorised in the EU since 2003 for primary pulmonary hypertension (NYHA class III)"
+          },
+          {
+            "kind": "regulatory",
+            "id": "Drugs@FDA NDA021779 (Ventavis, inhalation): approved 2004-12-29; marketing status 'Discontinued'",
+            "url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+            "citation": "Drugs@FDA NDA021779 (Ventavis, inhalation): approved 2004-12-29; marketing status 'Discontinued'"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-T-010",
+      "disease": "PAH",
+      "drug": "selexipag",
+      "targets": [
+        "PTGIR"
+      ],
+      "action": "agonist",
+      "indication_status": "approved",
+      "evidence_category": "regulatory_approval",
+      "source": "FDA/EMA label; ESC-ERS PH guideline",
+      "independence": "same_source_family",
+      "verified": "programmatic re-verification 2026-10-06; clinical review outstanding",
+      "chembl": "CHEMBL238804",
+      "drugbank": [
+        "DB11362"
+      ],
+      "chembl_moa_targets": [
+        "PTGIR"
+      ],
+      "fda_label_mentions_indication": true,
+      "target_ensembl": {
+        "PTGIR": "ENSG00000160013"
+      },
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "Indication named in current FDA label text.",
+        "original_source": "FDA/EMA label; ESC-ERS PH guideline",
+        "sources": [
+          {
+            "kind": "regulatory",
+            "id": "openFDA drug label set_id a7a23b87-f892-4e2c-8e2e-ebf841220f90 (1 of 1 labels name the indication)",
+            "url": "https://open.fda.gov/apis/drug/label/",
+            "citation": "openFDA drug label set_id a7a23b87-f892-4e2c-8e2e-ebf841220f90 (1 of 1 labels name the indication)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-T-011",
+      "disease": "PAH",
+      "drug": "sotatercept",
+      "targets": [
+        "INHBA"
+      ],
+      "action": "ligand trap (activin receptor type IIA-Fc fusion)",
+      "indication_status": "approved",
+      "evidence_category": "regulatory_approval",
+      "source": "FDA approval 26 March 2024 (WINREVAIR); STELLAR trial",
+      "independence": "same_source_family",
+      "verified": "programmatic re-verification 2026-10-06; clinical review outstanding",
+      "correction_note": "v1.0 listed ACVR2B in addition; not supported and removed in v1.1.",
+      "chembl": "CHEMBL1743073",
+      "drugbank": [],
+      "chembl_moa_targets": [
+        "INHBA"
+      ],
+      "fda_label_mentions_indication": true,
+      "target_ensembl": {
+        "INHBA": null
+      },
+      "targets_v1_1": [
+        "ACVR2A"
+      ],
+      "target_note": "Sotatercept is an ActRIIA-Fc fusion protein that sequesters activin-class ligands. ACVR2A is the receptor domain the drug is built from, not the molecule it acts on; ChEMBL curates the mechanism target as activin A (INHBA). Other sequestered ligands (activin B, GDF8, GDF11) are not listed by ChEMBL and are left for clinical review.",
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "openFDA label endpoint returned no Winrevair label; approval verified from Drugs@FDA and EMA.",
+        "original_source": "FDA approval 26 March 2024 (WINREVAIR); STELLAR trial",
+        "sources": [
+          {
+            "kind": "regulatory",
+            "id": "Drugs@FDA BLA761363 (Winrevair, sotatercept-csrk): approved 2024-03-26",
+            "url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+            "citation": "Drugs@FDA BLA761363 (Winrevair, sotatercept-csrk): approved 2024-03-26"
+          },
+          {
+            "kind": "regulatory",
+            "id": "EMA EPAR Winrevair: authorised 2024-08-22 for PAH in adults (WHO FC II-IV)",
+            "url": "https://www.ema.europa.eu/en/medicines",
+            "citation": "EMA EPAR Winrevair: authorised 2024-08-22 for PAH in adults (WHO FC II-IV)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-T-012",
+      "disease": "PAH",
+      "drug": "imatinib",
+      "targets": [
+        "ABL1",
+        "PDGFRA",
+        "PDGFRB",
+        "KIT"
+      ],
+      "action": "inhibitor",
+      "indication_status": "investigational",
+      "evidence_category": "phase3_programme",
+      "source": "IMPRES trial; not approved for PAH",
+      "independence": "independent",
+      "verified": "programmatic re-verification 2026-10-06; clinical review outstanding",
+      "chembl": "CHEMBL941",
+      "drugbank": [
+        "DB00619"
+      ],
+      "chembl_moa_targets": [
+        "ABL1",
+        "BCR",
+        "KIT",
+        "PDGFRB"
+      ],
+      "fda_label_mentions_indication": false,
+      "target_ensembl": {
+        "ABL1": "ENSG00000097007",
+        "PDGFRA": "ENSG00000134853",
+        "PDGFRB": "ENSG00000113721",
+        "KIT": "ENSG00000157404"
+      },
+      "review_flags": [
+        "panel targets not in ChEMBL mechanism: ['PDGFRA']",
+        "ChEMBL mechanism targets not in panel: ['BCR']"
+      ],
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "Phase 3 IMPRES in PAH (Hoeper 2013, results; NCT00902174 named in the abstract). Not approved for PAH.; target flag recorded: panel targets not in ChEMBL mechanism: ['PDGFRA']; ChEMBL mechanism targets not in panel: ['BCR']",
+        "original_source": "IMPRES trial; not approved for PAH",
+        "sources": [
+          {
+            "kind": "NCT",
+            "id": "NCT00902174",
+            "url": "https://clinicaltrials.gov/study/NCT00902174",
+            "citation": "ClinicalTrials.gov NCT00902174 (IMPRES; PHASE3; Pulmonary Arterial Hypertension; first submitted 2009-05-13; start 2009-09; completion 2011-05; status COMPLETED; n=202)"
+          },
+          {
+            "kind": "PMID",
+            "id": "23403476",
+            "doi": "10.1161/circulationaha.112.000765",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/23403476/",
+            "citation": "Hoeper MM 2013, Circulation"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-T-013",
+      "disease": "PAH",
+      "drug": "seralutinib",
+      "targets": [
+        "PDGFRA",
+        "PDGFRB",
+        "CSF1R",
+        "KIT"
+      ],
+      "action": "inhibitor",
+      "indication_status": "investigational",
+      "evidence_category": "phase3_programme",
+      "source": "PROSERA programme",
+      "independence": "independent",
+      "verified": "programmatic re-verification 2026-10-06; clinical review outstanding",
+      "chembl": "CHEMBL4650333",
+      "drugbank": [
+        "DB18072"
+      ],
+      "chembl_moa_targets": [
+        "CSF1R",
+        "KIT",
+        "PDGFRA",
+        "PDGFRB"
+      ],
+      "fda_label_mentions_indication": false,
+      "target_ensembl": {
+        "PDGFRA": "ENSG00000134853",
+        "PDGFRB": "ENSG00000113721",
+        "CSF1R": "ENSG00000182578",
+        "KIT": "ENSG00000157404"
+      },
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "Phase 3 PROSERA in PAH, completed 2025-12-22; results not yet published (no results posted on ClinicalTrials.gov). Phase 2 TORREY in PAH published (Frantz 2024).",
+        "original_source": "PROSERA programme",
+        "sources": [
+          {
+            "kind": "NCT",
+            "id": "NCT05934526",
+            "url": "https://clinicaltrials.gov/study/NCT05934526",
+            "citation": "ClinicalTrials.gov NCT05934526 (PROSERA; PHASE3; Pulmonary Arterial Hypertension; first submitted 2023-06-28; start 2023-12-28; completion 2025-12-22; status COMPLETED; n=390)"
+          },
+          {
+            "kind": "PMID",
+            "id": "38705167",
+            "doi": "10.1016/s2213-2600(24)00072-9",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38705167/",
+            "citation": "Frantz RP 2024, Lancet Respir Med"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-T-014",
+      "disease": "IPF",
+      "drug": "pirfenidone",
+      "targets": [],
+      "action": "modulator",
+      "indication_status": "approved",
+      "evidence_category": "regulatory_approval",
+      "source": "FDA/EMA label; ATS/ERS/JRS/ALAT IPF guideline",
+      "independence": "same_source_family",
+      "note": "Antifibrotic mechanism is attributed to TGF-beta pathway modulation but no single molecular target is defined in the label. Recorded with an empty target set deliberately: it tests whether a graph asserts a target that the pharmacology does not define.",
+      "verified": "programmatic re-verification 2026-10-06; clinical review outstanding",
+      "chembl": "CHEMBL1256391",
+      "drugbank": [
+        "DB04951"
+      ],
+      "chembl_moa_targets": [],
+      "fda_label_mentions_indication": true,
+      "target_ensembl": {},
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "Indication named in current FDA label text.",
+        "original_source": "FDA/EMA label; ATS/ERS/JRS/ALAT IPF guideline",
+        "sources": [
+          {
+            "kind": "regulatory",
+            "id": "openFDA drug label set_id 07ff87b3-0a88-15b4-e063-6294a90a72ab (33 of 33 labels name the indication)",
+            "url": "https://open.fda.gov/apis/drug/label/",
+            "citation": "openFDA drug label set_id 07ff87b3-0a88-15b4-e063-6294a90a72ab (33 of 33 labels name the indication)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-T-015",
+      "disease": "IPF",
+      "drug": "nintedanib",
+      "targets": [
+        "FGFR1",
+        "FGFR2",
+        "FGFR3",
+        "PDGFRA",
+        "PDGFRB",
+        "KDR",
+        "FLT1",
+        "FLT4"
+      ],
+      "action": "inhibitor",
+      "indication_status": "approved",
+      "evidence_category": "regulatory_approval",
+      "source": "FDA/EMA label; ATS/ERS/JRS/ALAT IPF guideline",
+      "independence": "same_source_family",
+      "verified": "programmatic re-verification 2026-10-06; clinical review outstanding",
+      "chembl": "CHEMBL502835",
+      "drugbank": [
+        "DB09079"
+      ],
+      "chembl_moa_targets": [
+        "FGFR1",
+        "FGFR2",
+        "FGFR3",
+        "FGFR4",
+        "FLT1",
+        "FLT4",
+        "KDR",
+        "PDGFRA",
+        "PDGFRB"
+      ],
+      "fda_label_mentions_indication": true,
+      "target_ensembl": {
+        "FGFR1": "ENSG00000077782",
+        "FGFR2": "ENSG00000066468",
+        "FGFR3": "ENSG00000068078",
+        "PDGFRA": "ENSG00000134853",
+        "PDGFRB": "ENSG00000113721",
+        "KDR": "ENSG00000128052",
+        "FLT1": "ENSG00000102755",
+        "FLT4": "ENSG00000037280"
+      },
+      "review_flags": [
+        "ChEMBL mechanism targets not in panel: ['FGFR4']"
+      ],
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "Indication named in current FDA label text.; target flag recorded: ChEMBL mechanism targets not in panel: ['FGFR4']",
+        "original_source": "FDA/EMA label; ATS/ERS/JRS/ALAT IPF guideline",
+        "sources": [
+          {
+            "kind": "regulatory",
+            "id": "openFDA drug label set_id 0e12f080-fcb4-465f-b988-4fa2c79f49aa (12 of 12 labels name the indication)",
+            "url": "https://open.fda.gov/apis/drug/label/",
+            "citation": "openFDA drug label set_id 0e12f080-fcb4-465f-b988-4fa2c79f49aa (12 of 12 labels name the indication)"
+          }
+        ]
+      }
+    }
+  ],
+  "disease_genes": [
+    {
+      "id": "PB-G-001",
+      "disease": "PAH",
+      "gene": "BMPR2",
+      "role": "primary causal; most frequent heritable PAH variant",
+      "evidence_category": "human_genetics",
+      "independence": "independent",
+      "ensembl": "ENSG00000204217",
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "Heterozygous germline BMPR2 mutations cause familial primary pulmonary hypertension (Lane 2000); ClinGen-based curation: definitive (Welch 2023).",
+        "original_source": "none recorded",
+        "sources": [
+          {
+            "kind": "PMID",
+            "id": "10973254",
+            "doi": "10.1038/79226",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/10973254/",
+            "citation": "International PPH Consortium 2000, Nat Genet"
+          },
+          {
+            "kind": "PMID",
+            "id": "37422716",
+            "doi": "10.1016/j.gim.2023.100925",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37422716/",
+            "citation": "Welch CL 2023, Genet Med"
+          },
+          {
+            "kind": "PMID",
+            "id": "39209481",
+            "doi": "10.1183/13993003.01370-2024",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39209481/",
+            "citation": "Austin ED 2024, Eur Respir J"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-G-002",
+      "disease": "PAH",
+      "gene": "ACVRL1",
+      "role": "causal; HHT-associated PAH",
+      "evidence_category": "human_genetics",
+      "independence": "independent",
+      "ensembl": "ENSG00000139567",
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "ALK1 (ACVRL1) mutations in PAH with HHT (Trembath 2001); definitive (Welch 2023).",
+        "original_source": "none recorded",
+        "sources": [
+          {
+            "kind": "PMID",
+            "id": "11484689",
+            "doi": "10.1056/nejm200108023450503",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11484689/",
+            "citation": "Trembath RC 2001, N Engl J Med"
+          },
+          {
+            "kind": "PMID",
+            "id": "37422716",
+            "doi": "10.1016/j.gim.2023.100925",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37422716/",
+            "citation": "Welch CL 2023, Genet Med"
+          },
+          {
+            "kind": "PMID",
+            "id": "39209481",
+            "doi": "10.1183/13993003.01370-2024",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39209481/",
+            "citation": "Austin ED 2024, Eur Respir J"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-G-003",
+      "disease": "PAH",
+      "gene": "ENG",
+      "role": "causal; HHT-associated PAH",
+      "evidence_category": "human_genetics",
+      "independence": "independent",
+      "ensembl": "ENSG00000106991",
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "Endoglin missense mutations in HHT-related PAH, with ALK-1 the predominant cause (Harrison 2003); definitive (Welch 2023).",
+        "original_source": "none recorded",
+        "sources": [
+          {
+            "kind": "PMID",
+            "id": "14684682",
+            "doi": "10.1136/jmg.40.12.865",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/14684682/",
+            "citation": "Harrison RE 2003, J Med Genet"
+          },
+          {
+            "kind": "PMID",
+            "id": "37422716",
+            "doi": "10.1016/j.gim.2023.100925",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37422716/",
+            "citation": "Welch CL 2023, Genet Med"
+          },
+          {
+            "kind": "PMID",
+            "id": "39209481",
+            "doi": "10.1183/13993003.01370-2024",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39209481/",
+            "citation": "Austin ED 2024, Eur Respir J"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-G-004",
+      "disease": "PAH",
+      "gene": "SMAD9",
+      "role": "causal; BMP signalling",
+      "evidence_category": "human_genetics",
+      "independence": "independent",
+      "ensembl": "ENSG00000120693",
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "SMAD8 (SMAD9) nonsense mutation in IPAH with functional loss (Shintani 2009, single family); definitive in the ClinGen-based curation (Welch 2023).",
+        "original_source": "none recorded",
+        "sources": [
+          {
+            "kind": "PMID",
+            "id": "19211612",
+            "doi": "10.1136/jmg.2008.062703",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/19211612/",
+            "citation": "Shintani M 2009, J Med Genet"
+          },
+          {
+            "kind": "PMID",
+            "id": "37422716",
+            "doi": "10.1016/j.gim.2023.100925",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37422716/",
+            "citation": "Welch CL 2023, Genet Med"
+          },
+          {
+            "kind": "PMID",
+            "id": "39209481",
+            "doi": "10.1183/13993003.01370-2024",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39209481/",
+            "citation": "Austin ED 2024, Eur Respir J"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-G-005",
+      "disease": "PAH",
+      "gene": "CAV1",
+      "role": "causal",
+      "evidence_category": "human_genetics",
+      "independence": "independent",
+      "ensembl": "ENSG00000105974",
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "CAV1 frameshift mutations in familial and idiopathic PAH (Austin 2012); definitive (Welch 2023).",
+        "original_source": "none recorded",
+        "sources": [
+          {
+            "kind": "PMID",
+            "id": "22474227",
+            "doi": "10.1161/circgenetics.111.961888",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/22474227/",
+            "citation": "Austin ED 2012, Circ Cardiovasc Genet"
+          },
+          {
+            "kind": "PMID",
+            "id": "37422716",
+            "doi": "10.1016/j.gim.2023.100925",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37422716/",
+            "citation": "Welch CL 2023, Genet Med"
+          },
+          {
+            "kind": "PMID",
+            "id": "39209481",
+            "doi": "10.1183/13993003.01370-2024",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39209481/",
+            "citation": "Austin ED 2024, Eur Respir J"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-G-006",
+      "disease": "PAH",
+      "gene": "KCNK3",
+      "role": "causal; potassium channel",
+      "evidence_category": "human_genetics",
+      "independence": "independent",
+      "ensembl": "ENSG00000171303",
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "KCNK3 mutations in familial and idiopathic PAH (Ma 2013); definitive (Welch 2023).",
+        "original_source": "none recorded",
+        "sources": [
+          {
+            "kind": "PMID",
+            "id": "23883380",
+            "doi": "10.1056/nejmoa1211097",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/23883380/",
+            "citation": "Ma L 2013, N Engl J Med"
+          },
+          {
+            "kind": "PMID",
+            "id": "37422716",
+            "doi": "10.1016/j.gim.2023.100925",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37422716/",
+            "citation": "Welch CL 2023, Genet Med"
+          },
+          {
+            "kind": "PMID",
+            "id": "39209481",
+            "doi": "10.1183/13993003.01370-2024",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39209481/",
+            "citation": "Austin ED 2024, Eur Respir J"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-G-007",
+      "disease": "PAH",
+      "gene": "EIF2AK4",
+      "role": "causal; PVOD/PCH",
+      "evidence_category": "human_genetics",
+      "independence": "independent",
+      "ensembl": "ENSG00000128829",
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "Biallelic EIF2AK4 mutations cause PVOD (Eyries 2014) and PCH (Best 2014); definitive (Welch 2023). PVOD/PCH falls in Group 1 (1.6) of the 2019 classification.",
+        "original_source": "none recorded",
+        "sources": [
+          {
+            "kind": "PMID",
+            "id": "24292273",
+            "doi": "10.1038/ng.2844",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/24292273/",
+            "citation": "Eyries M 2014, Nat Genet"
+          },
+          {
+            "kind": "PMID",
+            "id": "24135949",
+            "doi": "10.1378/chest.13-2366",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/24135949/",
+            "citation": "Best DH 2014, Chest"
+          },
+          {
+            "kind": "PMID",
+            "id": "37422716",
+            "doi": "10.1016/j.gim.2023.100925",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37422716/",
+            "citation": "Welch CL 2023, Genet Med"
+          },
+          {
+            "kind": "PMID",
+            "id": "39209481",
+            "doi": "10.1183/13993003.01370-2024",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39209481/",
+            "citation": "Austin ED 2024, Eur Respir J"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-G-008",
+      "disease": "PAH",
+      "gene": "TBX4",
+      "role": "causal; paediatric PAH",
+      "evidence_category": "human_genetics",
+      "independence": "independent",
+      "ensembl": "ENSG00000121075",
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "TBX4 mutations associated with childhood-onset PAH (Kerstjens-Frederikse 2013); definitive (Welch 2023).",
+        "original_source": "none recorded",
+        "sources": [
+          {
+            "kind": "PMID",
+            "id": "23592887",
+            "doi": "10.1136/jmedgenet-2012-101152",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/23592887/",
+            "citation": "Kerstjens-Frederikse WS 2013, J Med Genet"
+          },
+          {
+            "kind": "PMID",
+            "id": "37422716",
+            "doi": "10.1016/j.gim.2023.100925",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37422716/",
+            "citation": "Welch CL 2023, Genet Med"
+          },
+          {
+            "kind": "PMID",
+            "id": "39209481",
+            "doi": "10.1183/13993003.01370-2024",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39209481/",
+            "citation": "Austin ED 2024, Eur Respir J"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-G-009",
+      "disease": "PAH",
+      "gene": "SOX17",
+      "role": "risk; congenital-heart-disease-associated PAH",
+      "evidence_category": "human_genetics",
+      "independence": "independent",
+      "ensembl": "ENSG00000164736",
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "Rare SOX17 variants associated with PAH-CHD (Zhu 2018); case-control enrichment in PAH (Gräf 2018); definitive (Welch 2023).",
+        "original_source": "none recorded",
+        "sources": [
+          {
+            "kind": "PMID",
+            "id": "30029678",
+            "doi": "10.1186/s13073-018-0566-x",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/30029678/",
+            "citation": "Zhu N 2018, Genome Med"
+          },
+          {
+            "kind": "PMID",
+            "id": "29650961",
+            "doi": "10.1038/s41467-018-03672-4",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/29650961/",
+            "citation": "Gräf S 2018, Nat Commun"
+          },
+          {
+            "kind": "PMID",
+            "id": "37422716",
+            "doi": "10.1016/j.gim.2023.100925",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37422716/",
+            "citation": "Welch CL 2023, Genet Med"
+          },
+          {
+            "kind": "PMID",
+            "id": "39209481",
+            "doi": "10.1183/13993003.01370-2024",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39209481/",
+            "citation": "Austin ED 2024, Eur Respir J"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-G-010",
+      "disease": "PAH",
+      "gene": "ATP13A3",
+      "role": "causal",
+      "evidence_category": "human_genetics",
+      "independence": "independent",
+      "ensembl": "ENSG00000133657",
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "Rare ATP13A3 variants over-represented in PAH cases (Gräf 2018); definitive (Welch 2023).",
+        "original_source": "none recorded",
+        "sources": [
+          {
+            "kind": "PMID",
+            "id": "29650961",
+            "doi": "10.1038/s41467-018-03672-4",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/29650961/",
+            "citation": "Gräf S 2018, Nat Commun"
+          },
+          {
+            "kind": "PMID",
+            "id": "37422716",
+            "doi": "10.1016/j.gim.2023.100925",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37422716/",
+            "citation": "Welch CL 2023, Genet Med"
+          },
+          {
+            "kind": "PMID",
+            "id": "39209481",
+            "doi": "10.1183/13993003.01370-2024",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39209481/",
+            "citation": "Austin ED 2024, Eur Respir J"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-G-011",
+      "disease": "PAH",
+      "gene": "GDF2",
+      "role": "causal; encodes BMP9, BMPR2 ligand",
+      "evidence_category": "human_genetics",
+      "independence": "independent",
+      "ensembl": "ENSG00000263761",
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "GDF2 (BMP9, a BMPR2 ligand) variants validated in PAH (Gräf 2018); definitive (Welch 2023).",
+        "original_source": "none recorded",
+        "sources": [
+          {
+            "kind": "PMID",
+            "id": "29650961",
+            "doi": "10.1038/s41467-018-03672-4",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/29650961/",
+            "citation": "Gräf S 2018, Nat Commun"
+          },
+          {
+            "kind": "PMID",
+            "id": "37422716",
+            "doi": "10.1016/j.gim.2023.100925",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37422716/",
+            "citation": "Welch CL 2023, Genet Med"
+          },
+          {
+            "kind": "PMID",
+            "id": "39209481",
+            "doi": "10.1183/13993003.01370-2024",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39209481/",
+            "citation": "Austin ED 2024, Eur Respir J"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-G-012",
+      "disease": "PAH",
+      "gene": "AQP1",
+      "role": "causal",
+      "evidence_category": "human_genetics",
+      "independence": "independent",
+      "ensembl": "ENSG00000240583",
+      "verification": {
+        "status": "Unsupported",
+        "status_v13": "Partially verified",
+        "qualification": "Rare AQP1 variants were reported in PAH families (Graf 2018), but the ClinGen-framework curation (Welch 2023) and the 7th WSPH genetics task force (Austin 2024) classify the AQP1-PAH evidence as LIMITED, whereas 11 of the 12 panel PAH human-genetics genes are DEFINITIVE. The panel criterion requires 'established disease-causing or risk-conferring variants'; limited evidence does not meet it, and the recorded role 'causal' overstates current evidence.",
+        "notes": "Rare AQP1 variants over-represented and segregating in PAH families (Gräf 2018), but the ClinGen-based curation classifies the evidence as limited (Welch 2023); the panel's 'causal' label is stronger than current curated evidence.",
+        "original_source": "none recorded",
+        "sources": [
+          {
+            "kind": "PMID",
+            "id": "29650961",
+            "doi": "10.1038/s41467-018-03672-4",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/29650961/",
+            "citation": "Gräf S 2018, Nat Commun"
+          },
+          {
+            "kind": "PMID",
+            "id": "37422716",
+            "doi": "10.1016/j.gim.2023.100925",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37422716/",
+            "citation": "Welch CL 2023, Genet Med"
+          },
+          {
+            "kind": "PMID",
+            "id": "39209481",
+            "doi": "10.1183/13993003.01370-2024",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39209481/",
+            "citation": "Austin ED 2024, Eur Respir J"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-G-013",
+      "disease": "PAH",
+      "gene": "SMURF1",
+      "role": "pathogenic mechanism; E3 ligase promoting BMPR2 degradation; programme Aim 1 target",
+      "evidence_category": "mechanistic_literature",
+      "independence": "independent",
+      "ensembl": "ENSG00000198742",
+      "verification": {
+        "status": "Supported with qualification",
+        "status_v13": "Verified",
+        "qualification": "Mechanistic (experimental) evidence only; outside the panel's written human-genetics inclusion rule, which covers no mechanistic category. The recorded role contains project wording ('programme Aim 1 target').",
+        "notes": "Mechanistic (experimental): Smurf1 ubiquitinates and degrades BMP receptors and is induced in PAH models (Murakami 2010); SMURF1 increased in PAH and its deletion protects mice (Rothman 2016). Not human-genetic evidence, consistent with its category.",
+        "original_source": "none recorded",
+        "sources": [
+          {
+            "kind": "PMID",
+            "id": "20558834",
+            "doi": "10.1258/ebm.2010.009383",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/20558834/",
+            "citation": "Murakami K 2010, Exp Biol Med (Maywood)"
+          },
+          {
+            "kind": "PMID",
+            "id": "27214554",
+            "doi": "10.1172/jci83361",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/27214554/",
+            "citation": "Rothman AM 2016, J Clin Invest"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-G-014",
+      "disease": "IPF",
+      "gene": "MUC5B",
+      "role": "strongest common risk variant (promoter)",
+      "evidence_category": "human_genetics",
+      "independence": "independent",
+      "ensembl": "ENSG00000117983",
+      "verification": {
+        "status": "Supported with qualification",
+        "status_v13": "Verified",
+        "qualification": "The MUC5B promoter variant is associated with IPF and familial interstitial pneumonia (Seibold 2011). The recorded ranking 'strongest common risk variant' was not verified from the sources reviewed.",
+        "notes": "A common MUC5B promoter polymorphism is associated with familial interstitial pneumonia and IPF (Seibold 2011). The 'strongest common risk variant' ranking was not separately assessed.",
+        "original_source": "none recorded",
+        "sources": [
+          {
+            "kind": "PMID",
+            "id": "21506741",
+            "doi": "10.1056/nejmoa1013660",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/21506741/",
+            "citation": "Seibold MA 2011, N Engl J Med"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-G-015",
+      "disease": "IPF",
+      "gene": "TERT",
+      "role": "causal; telomere maintenance",
+      "evidence_category": "human_genetics",
+      "independence": "independent",
+      "ensembl": "ENSG00000164362",
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "Telomerase (TERT) mutations in familial IPF (Armanios 2007; Tsakiri 2007). Confirmed in sporadic IPF by exome case-control analysis (Petrovski 2017).",
+        "original_source": "none recorded",
+        "sources": [
+          {
+            "kind": "PMID",
+            "id": "17392301",
+            "doi": "10.1056/nejmoa066157",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/17392301/",
+            "citation": "Armanios MY 2007, N Engl J Med"
+          },
+          {
+            "kind": "PMID",
+            "id": "17460043",
+            "doi": "10.1073/pnas.0701009104",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/17460043/",
+            "citation": "Tsakiri KD 2007, Proc Natl Acad Sci U S A"
+          },
+          {
+            "kind": "PMID",
+            "id": "28099038",
+            "doi": "10.1164/rccm.201610-2088oc",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/28099038/",
+            "citation": "Petrovski S 2017, Am J Respir Crit Care Med"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-G-016",
+      "disease": "IPF",
+      "gene": "TERC",
+      "role": "causal; telomere maintenance",
+      "evidence_category": "human_genetics",
+      "independence": "independent",
+      "ensembl": "ENSG00000270141",
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "Telomerase RNA component (TERC/TR) mutations in familial IPF (Armanios 2007).",
+        "original_source": "none recorded",
+        "sources": [
+          {
+            "kind": "PMID",
+            "id": "17392301",
+            "doi": "10.1056/nejmoa066157",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/17392301/",
+            "citation": "Armanios MY 2007, N Engl J Med"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-G-017",
+      "disease": "IPF",
+      "gene": "RTEL1",
+      "role": "causal; telomere maintenance",
+      "evidence_category": "human_genetics",
+      "independence": "independent",
+      "ensembl": "ENSG00000258366",
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "RTEL1 mutations in familial pulmonary fibrosis with short telomeres (Stuart 2015); evidence is from familial pulmonary fibrosis, which includes IPF. Confirmed in sporadic IPF by exome case-control analysis (Petrovski 2017).",
+        "original_source": "none recorded",
+        "sources": [
+          {
+            "kind": "PMID",
+            "id": "25848748",
+            "doi": "10.1038/ng.3278",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25848748/",
+            "citation": "Stuart BD 2015, Nat Genet"
+          },
+          {
+            "kind": "PMID",
+            "id": "28099038",
+            "doi": "10.1164/rccm.201610-2088oc",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/28099038/",
+            "citation": "Petrovski S 2017, Am J Respir Crit Care Med"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-G-018",
+      "disease": "IPF",
+      "gene": "PARN",
+      "role": "causal; telomere maintenance",
+      "evidence_category": "human_genetics",
+      "independence": "independent",
+      "ensembl": "ENSG00000140694",
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "PARN mutations in familial pulmonary fibrosis with short telomeres (Stuart 2015); evidence is from familial pulmonary fibrosis, which includes IPF. Confirmed in sporadic IPF by exome case-control analysis (Petrovski 2017).",
+        "original_source": "none recorded",
+        "sources": [
+          {
+            "kind": "PMID",
+            "id": "25848748",
+            "doi": "10.1038/ng.3278",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25848748/",
+            "citation": "Stuart BD 2015, Nat Genet"
+          },
+          {
+            "kind": "PMID",
+            "id": "28099038",
+            "doi": "10.1164/rccm.201610-2088oc",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/28099038/",
+            "citation": "Petrovski S 2017, Am J Respir Crit Care Med"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-G-019",
+      "disease": "IPF",
+      "gene": "SFTPC",
+      "role": "causal; surfactant protein C",
+      "evidence_category": "human_genetics",
+      "independence": "independent",
+      "ensembl": "ENSG00000168484",
+      "verification": {
+        "status": "Supported with qualification",
+        "status_v13": "Partially verified",
+        "qualification": "SFTPC mutations segregate with familial pulmonary fibrosis including adults with usual interstitial pneumonia, the histological pattern of IPF (Nogee 2001; Thomas 2002). In sporadic IPF they are rare or absent (1 coding variant in 89 sporadic UIP cases, Lawson 2004; none of significance in 25 sporadic IPF cases, Markart 2007). 'Causal' holds for a small familial subset of IPF, not for IPF generally.",
+        "notes": "SFTPC mutations segregate with familial interstitial lung disease, including adults with usual interstitial pneumonitis (Nogee 2001; Thomas 2002); evidence is from familial ILD rather than sporadic IPF.",
+        "original_source": "none recorded",
+        "sources": [
+          {
+            "kind": "PMID",
+            "id": "11207353",
+            "doi": "10.1056/nejm200102223440805",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11207353/",
+            "citation": "Nogee LM 2001, N Engl J Med"
+          },
+          {
+            "kind": "PMID",
+            "id": "11991887",
+            "doi": "10.1164/rccm.200112-123oc",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11991887/",
+            "citation": "Thomas AQ 2002, Am J Respir Crit Care Med"
+          },
+          {
+            "kind": "PMID",
+            "id": "15516475",
+            "doi": "10.1136/thx.2004.026336",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/15516475/",
+            "citation": "Lawson WE 2004, Thorax"
+          },
+          {
+            "kind": "PMID",
+            "id": "17005585",
+            "doi": "10.1183/09031936.00034406",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/17005585/",
+            "citation": "Markart P 2007, Eur Respir J"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-G-020",
+      "disease": "IPF",
+      "gene": "SFTPA2",
+      "role": "causal; surfactant protein A2",
+      "evidence_category": "human_genetics",
+      "independence": "independent",
+      "ensembl": "ENSG00000185303",
+      "verification": {
+        "status": "Supported",
+        "status_v13": "Verified",
+        "notes": "SFTPA2 germline mutations in familial IPF and lung cancer (Wang 2009).",
+        "original_source": "none recorded",
+        "sources": [
+          {
+            "kind": "PMID",
+            "id": "19100526",
+            "doi": "10.1016/j.ajhg.2008.11.010",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/19100526/",
+            "citation": "Wang Y 2009, Am J Hum Genet"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-G-021",
+      "disease": "IPF",
+      "gene": "TGFB1",
+      "role": "central profibrotic mediator",
+      "evidence_category": "mechanistic_literature",
+      "independence": "independent",
+      "ensembl": "ENSG00000105329",
+      "verification": {
+        "status": "Supported with qualification",
+        "status_v13": "Verified",
+        "qualification": "Mechanistic (experimental) evidence only; outside the panel's written human-genetics inclusion rule.",
+        "notes": "Mechanistic (experimental): active TGF-beta1 overexpression induces severe pulmonary fibrosis in rat lung (Sime 1997).",
+        "original_source": "none recorded",
+        "sources": [
+          {
+            "kind": "PMID",
+            "id": "9259574",
+            "doi": "10.1172/jci119590",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9259574/",
+            "citation": "Sime PJ 1997, J Clin Invest"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-G-022",
+      "disease": "IPF",
+      "gene": "MMP7",
+      "role": "biomarker and mediator",
+      "evidence_category": "mechanistic_literature",
+      "independence": "independent",
+      "ensembl": "ENSG00000137673",
+      "verification": {
+        "status": "Supported with qualification",
+        "status_v13": "Verified",
+        "qualification": "Mechanistic and biomarker evidence only; outside the panel's written human-genetics inclusion rule.",
+        "notes": "Mechanistic and biomarker: matrilysin (MMP7) knockout protects mice from fibrosis and is increased in human fibrotic lung (Zuo 2002); MMP7 elevated in IPF blood (Rosas 2008).",
+        "original_source": "none recorded",
+        "sources": [
+          {
+            "kind": "PMID",
+            "id": "11983918",
+            "doi": "10.1073/pnas.092134099",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11983918/",
+            "citation": "Zuo F 2002, Proc Natl Acad Sci U S A"
+          },
+          {
+            "kind": "PMID",
+            "id": "18447576",
+            "doi": "10.1371/journal.pmed.0050093",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18447576/",
+            "citation": "Rosas IO 2008, PLoS Med"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PB-G-023",
+      "disease": "IPF",
+      "gene": "COL1A1",
+      "role": "matrix deposition",
+      "evidence_category": "mechanistic_literature",
+      "independence": "independent",
+      "ensembl": "ENSG00000108821",
+      "verification": {
+        "status": "Supported with qualification",
+        "status_v13": "Partially verified",
+        "qualification": "Gene-specific transcript evidence exists: COL1A1 is upregulated in primary IPF lung fibroblasts by RNA-seq (Seo 2026), and type I collagen expression is pathologically increased in IPF fibroblasts (Khalil 2015). This supports COL1A1 as a downstream effector of matrix deposition, not as a disease-causing or risk-conferring gene; like the other three mechanistic genes it falls outside the panel's written human-genetics inclusion rule.",
+        "notes": "Mechanistic: pathological increase of type I collagen expression in IPF fibroblasts (Khalil 2015); supports type I collagen deposition rather than COL1A1-specific evidence.",
+        "original_source": "none recorded",
+        "sources": [
+          {
+            "kind": "PMID",
+            "id": "25612003",
+            "doi": "10.1165/rcmb.2014-0150oc",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25612003/",
+            "citation": "Khalil W 2015, Am J Respir Cell Mol Biol"
+          },
+          {
+            "kind": "PMID",
+            "id": "42329017",
+            "doi": "10.36141/svdld.2026.18053",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42329017/",
+            "citation": "Seo EJ 2026, Sarcoidosis Vasc Diffuse Lung Dis"
+          }
+        ]
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "version": "1.1",
+      "date": "2026-09-21",
+      "changes": [
+        "Identifiers verified against EBI OLS4 rather than asserted.",
+        "PAH: removed DOID:6432. OLS confirms DOID:6432 is 'pulmonary hypertension', a broader concept than PAH; the Disease Ontology has no PAH-specific term. Recorded as a null with an explicit reason rather than an approximate mapping.",
+        "PAH: recorded that its EFO cross-reference EFO_0001361 is obsolete in current EFO.",
+        "IPF: MONDO_0008345 is obsolete in current MONDO; the current term is MONDO_0800504. Both are retained, the obsolete one flagged, because PrimeKG's 2023 release uses the obsolete identifier and a harmonization layer must reach it.",
+        "Sotatercept: target corrected from [ACVR2A, ACVR2B] to [ACVR2A]. Sotatercept is an ActRIIA-Fc fusion protein; ACVR2B was not supported.",
+        "Added per-assertion verification status and a graph_aliases field."
+      ]
+    },
+    {
+      "version": "1.2",
+      "date": "2026-10-06",
+      "changes": [
+        "PAH: Orphanet identifier corrected from ORPHA:422 (idiopathic/heritable PAH, narrower) to ORPHA:182090 (PAH).",
+        "PAH subtypes: identifiers added (MONDO where current, else EFO; ORDO for all nine; DOID:14557 for idiopathic PAH via exact synonym). v1.1 named subtypes without identifiers, which forced label matching against PrimeKG.",
+        "PAH subtypes: recorded that 7 of the 9 MONDO identifiers used by the PrimeKG 2023 release are obsolete in MONDO 2026-09-01 (MONDO_0017147, 0017151-0017156); retained as flagged graph aliases.",
+        "Sotatercept: target corrected from [ACVR2A] to [INHBA] (ChEMBL mechanism; ACVR2A is the drug's own receptor domain). Flagged for clinical review.",
+        "Sotatercept: independence corrected from 'independent' to 'same_source_family', consistent with every other approved therapy.",
+        "Hand-picked v2 common-disease controls moved to superseded_controls_v2; the matching rule is the only control definition used.",
+        "ChEMBL and DrugBank identifiers, ChEMBL mechanism targets, FDA label check and Ensembl identifiers added to every therapy and gene assertion."
+      ]
+    },
+    {
+      "version": "1.3",
+      "date": "2026-11-29",
+      "changes": [
+        "Merged the retrospective verification of all 49 assertions into the panel file, joined on assertion id, as a 'verification' block per assertion.",
+        "Each block carries named, resolvable sources: 81 PMIDs (with DOIs), 15 openFDA drug-label set_ids, 11 EBI OLS4 lookups and 2 ClinicalTrials.gov NCT numbers, every one with a URL. Previously the panel recorded sources only by type.",
+        "Added 'assertion_id' to the two disease records and the nine PAH subtype records, which had no identifier field; therapy and gene records already carried one.",
+        "Curation-time fields are unchanged. 'source' on therapies and 'subtype_source' on PAH were not edited, and 'original_source' records that no source was captured for any of the 23 disease-gene assertions at curation time.",
+        "panel_v1.2.json remains the pipeline input of record; no result changes, because no pipeline code reads the added fields."
+      ]
+    }
+  ],
+  "review": {
+    "clinical_expert_review": "NOT PERFORMED",
+    "reviewer_name": null,
+    "reviewer_affiliation": null,
+    "review_date": null,
+    "required_before_submission": true,
+    "what_review_must_cover": [
+      "PAH subtype list and its correspondence to the WHO/ESC-ERS Group 1 classification",
+      "approval status and indication wording for every therapy",
+      "molecular target assignments and their direction",
+      "disease-gene inclusion and the genetics vs mechanistic evidence split",
+      "the pre-specified common-control matching rule"
+    ],
+    "automated_verification_performed": {
+      "date": "2026-10-06",
+      "identifier_resolution": "every disease, subtype and alias identifier resolved in EBI OLS4 (versions in pulmobench_v4_panel_verification.json)",
+      "therapy_verification": "ChEMBL identifier and mechanism targets from Open Targets 26.06; indication text from openFDA drug labels",
+      "gene_verification": "approved symbol and Ensembl identifier from Open Targets 26.06",
+      "limitation": "automated verification is not clinical review and does not substitute for it"
+    }
+  },
+  "superseded_controls_v2": [
+    {
+      "canonical": "asthma",
+      "doid": "DOID:2841",
+      "rationale": "chronic, pharmacologically treated, respiratory, non-rare"
+    },
+    {
+      "canonical": "chronic obstructive pulmonary disease",
+      "doid": "DOID:3083",
+      "rationale": "chronic, pharmacologically treated, respiratory, non-rare"
+    },
+    {
+      "canonical": "type 2 diabetes mellitus",
+      "doid": "DOID:9352",
+      "rationale": "chronic, pharmacologically treated, non-respiratory, non-rare"
+    },
+    {
+      "canonical": "rheumatoid arthritis",
+      "doid": "DOID:7148",
+      "rationale": "chronic, pharmacologically treated, immune-mediated, non-rare"
+    },
+    {
+      "canonical": "hypertension",
+      "doid": "DOID:10763",
+      "rationale": "chronic, pharmacologically treated, cardiovascular, non-rare"
+    }
+  ],
+  "superseded_controls_note": "Five hand-picked controls used by the v2 draft. Superseded by the pre-specified matching rule in inclusion_rules; retained for history only and not used by any v4 analysis.",
+  "verification": {
+    "performed": "retrospective, against current literature, regulatory, trial and ontology records",
+    "date": "2026-11-02",
+    "merged_from": "assertion_verification_v1_3.json",
+    "merged_on": "2026-11-29",
+    "status_counts": {
+      "Supported": 40,
+      "Unsupported": 2,
+      "Supported with qualification": 7
+    },
+    "pipeline_input_of_record": "panel_v1.2.json",
+    "note": "Each assertion carries a verification block joined on its assertion id. 'sources' are the records consulted during this retrospective verification; 'original_source' is what was recorded when the panel was curated, and reads 'none recorded' for all 23 disease-gene assertions. The retrospective sources therefore support the assertions but do not reconstruct the original curation. A non-empty 'qualification' appears on 9 assertions while 7 carry status 'Supported with qualification': on the 2 'Unsupported' assertions the field states why the panel criterion is not met. No pipeline code reads any field added in v1.3."
+  }
+}

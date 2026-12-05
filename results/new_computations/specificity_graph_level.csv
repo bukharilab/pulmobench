@@ -1,0 +1,6 @@
+graph,specific_pairs,drug_gene_pairs,S_bar
+PulmoKG,29,33,0.879
+PrimeKG,23,48,0.479
+Hetionet,13,86,0.151
+DRKG,25,163,0.153
+BioKG,23,48,0.479

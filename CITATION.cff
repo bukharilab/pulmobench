@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use PulmoBench, please cite the preprint."
+title: "PulmoBench: Evaluating Biomedical Knowledge Graph Readiness for Explainable Drug Repurposing in PAH and IPF"
+type: software
+authors:
+  - family-names: Shakeel
+    given-names: Khawar
+    affiliation: "St. John's University"
+  - family-names: Hayder
+    given-names: Neeam Shahriar
+    affiliation: "St. John's University"
+  - family-names: Khan
+    given-names: Behraj
+    affiliation: "St. John's University"
+  - family-names: Bukhari
+    given-names: Syed Ahmad Chan
+    affiliation: "St. John's University"
+    email: bukharis@stjohns.edu
+license: MIT
+keywords:
+  - knowledge graphs
+  - drug repurposing
+  - benchmark
+  - pulmonary arterial hypertension
+  - idiopathic pulmonary fibrosis

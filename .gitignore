@@ -1,0 +1,18 @@
+# Environment
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Inputs and build products (downloaded and rebuilt by reproduce_v5.sh)
+Data_26.06/
+csvExports_26.06/
+neo4j_db/
+external_kgs/
+tempResults/
+
+# LaTeX intermediates
+*.aux
+*.log
+*.out
