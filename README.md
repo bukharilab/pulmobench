@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="figures/pulmobench_network_logo.png"
+  <img src="figures/PulmoBench%20Network%20Logo.png"
        alt="PulmoBench" width="500">
 </p>
 
@@ -12,8 +12,6 @@
   An NIH-funded research initiative<br>
   <strong>Bukhari Lab | St. John's University</strong>
 </p>
-
-**Evaluating biomedical knowledge graph readiness for explainable drug repurposing in PAH and IPF**
 
 Khawar Shakeel, Neeam Shahriar Hayder, Behraj Khan, Syed Ahmad Chan Bukhari
 St. John's University
