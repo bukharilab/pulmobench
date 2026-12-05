@@ -1,4 +1,17 @@
-# PulmoBench
+<p align="center">
+  <img src="figures/pulmobench_network_logo.png"
+       alt="PulmoBench" width="500">
+</p>
+
+<h3 align="center">
+  Evaluating Biomedical Knowledge Graph Readiness for
+  Explainable Drug Repurposing in Pulmonary Diseases
+</h3>
+
+<p align="center">
+  An NIH-funded research initiative<br>
+  <strong>Bukhari Lab | St. John's University</strong>
+</p>
 
 **Evaluating biomedical knowledge graph readiness for explainable drug repurposing in PAH and IPF**
 
