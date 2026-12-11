@@ -1,0 +1,69 @@
+{
+  "dropped_relations": [
+    "GNBR::D::Gene:Disease",
+    "GNBR::Te::Gene:Disease"
+  ],
+  "ipf_nodes": [
+    "Disease::MESH:D054990"
+  ],
+  "original": {
+    "ipf_gene_disease_pairs": 575,
+    "graph_gene_disease_pairs": 120598,
+    "paths": {
+      "pirfenidone": {
+        "paths": 1,
+        "through_recorded_target": 0,
+        "genes": [
+          "Gene::7040"
+        ]
+      },
+      "nintedanib": {
+        "paths": 3,
+        "through_recorded_target": 0,
+        "genes": [
+          "Gene::3055",
+          "Gene::5979",
+          "Gene::7525"
+        ]
+      }
+    },
+    "mechanistic_native": {
+      "pool": 10551,
+      "positives": 2,
+      "AUPRC": 0.00789,
+      "lift": 41.6,
+      "lift_sd": 8.8,
+      "p_permutation": 0.0135
+    }
+  },
+  "without_GNBR_D_Te": {
+    "ipf_gene_disease_pairs": 567,
+    "graph_gene_disease_pairs": 117535,
+    "paths": {
+      "pirfenidone": {
+        "paths": 1,
+        "through_recorded_target": 0,
+        "genes": [
+          "Gene::7040"
+        ]
+      },
+      "nintedanib": {
+        "paths": 3,
+        "through_recorded_target": 0,
+        "genes": [
+          "Gene::3055",
+          "Gene::5979",
+          "Gene::7525"
+        ]
+      }
+    },
+    "mechanistic_native": {
+      "pool": 10551,
+      "positives": 2,
+      "AUPRC": 0.00824,
+      "lift": 43.5,
+      "lift_sd": 9.8,
+      "p_permutation": 0.0126
+    }
+  }
+}

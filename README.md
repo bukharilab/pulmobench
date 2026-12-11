@@ -78,6 +78,10 @@ none of its 33 panel paths. The full tables and figures are in `results/` and
 │   ├── specificity_graph_level.py
 │   │                           graph-level specificity
 │   ├── path_level.py           path-level tests, graph-level shares, known-drug loss vs controls
+│   ├── removal_sensitivity_v5.py
+│   │                           known-drug removal by gene and at five thresholds (0.10–0.50)
+│   ├── drkg_gnbr_ablation_v5.py
+│   │                           DRKG with its two drug-literature gene–disease relations removed
 │   ├── verify_panel_v4.py, make_panel_v1_2.py, make_panel_v1_3.py, extension_panel_v5.py
 │   │                           panel construction and verification
 │   ├── result_digest.py        canonical digests of the result files
@@ -85,12 +89,13 @@ none of its 33 panel paths. The full tables and figures are in `results/` and
 ├── build_csvs.py, derive_pathway_disease.py, run_load.py, Scripts_26.06/
 │                               build PulmoKG from Open Targets 26.06 into Neo4j 5.20
 ├── download_ot.sh              download the Open Targets 26.06 inputs
+├── experiments/ot_releases.py  Open Targets archive layout, read by the known-drug removal scripts
 ├── docker-compose.yml          Neo4j 5.20 for PulmoKG
 ├── results/
 │   ├── released/               result files behind every number in the paper
 │   └── new_computations/       path-level and graph-level tables added for the preprint
 ├── competency_questions/       14 competency questions and their cross-checks
-└── figures/                    paper figures (PNG and PDF)
+└── figures/                    paper figures (PDF, PNG or SVG) and the scripts for Figures 1 and 3
 ```
 
 ## Using the released results
@@ -138,6 +143,35 @@ python pulmobench/path_level.py
 
 `path_level.py` reads the released result files by default; pass
 `--results tempResults` to use a fresh run instead.
+
+The known-drug removal by gene and by threshold (Table 7, Table 14, Figure 5)
+and the DRKG relation-removal test are computed by:
+
+```bash
+PYTHONHASHSEED=0 python pulmobench/removal_sensitivity_v5.py
+PYTHONHASHSEED=0 python pulmobench/drkg_gnbr_ablation_v5.py --kg-dir external_kgs
+```
+
+Both write to `results/new_computations/` and reproduce the files there exactly.
+
+## Evaluating another disease
+
+The reference panel is the only disease-specific input. Every step reads the
+panel's diseases from the panel file, so a panel of the same shape for another
+disease runs without changes to the code. Point `PULMOBENCH_PANEL` at it:
+
+```bash
+PULMOBENCH_PANEL=path/to/my_panel.json PYTHONHASHSEED=0 \
+    python pulmobench/benchmark_v5.py --kg-dir external_kgs --output-dir my_results
+```
+
+The default is `pulmobench/panel_v1.2.json`, the PAH and IPF panel of the paper.
+A panel needs, for each disease, its identifiers and subtypes, its therapies with
+approval status and recorded targets, and its disease genes (see
+`panel_v1.2.json`). Learned models are trained for a panel disease only when the
+panel records at least 3 approved therapies for it (`MIN_LEARNED_POSITIVES` in
+`learned_v5.py`). A new graph needs its own loader in `benchmark_v4.py` or
+`benchmark_v5.py`.
 
 ## Graphs and inputs
 

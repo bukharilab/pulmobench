@@ -1,0 +1,4 @@
+gene,chembl_target,in_chembl_mechanism_of_action,best_measurement,assay,source_document,all_measurements
+HCK,CHEMBL3234,no,Kd 1503 nM (pChEMBL 5.82),Kinobeads (cell lysate),CHEMBL3991601 (Science 2017),"Kd 5300 nM (CHEMBL1908390, Nat Biotechnol 2011); Kd app 1503 nM (CHEMBL3991601); 84% inhibition at 1 uM (CHEMBL4130560)"
+YES1,CHEMBL2073,no,Kd 80 nM (pChEMBL 7.10),kinase domain binding,CHEMBL1908390 (Nat Biotechnol 2011),"Kd 80 nM (CHEMBL1908390); Kd app 969 nM (CHEMBL3991601); 99% inhibition at 1 uM (CHEMBL4130560)"
+RET,CHEMBL2041,no,Kd 3 nM (pChEMBL 8.52),Kinobeads (cell lysate),CHEMBL3991601 (Science 2017),"Kd 31 nM wild type (CHEMBL1908390); Kd app 3 nM (CHEMBL3991601); IC50 35 nM (CHEMBL5550150, Bioorg Med Chem 2024); 100% inhibition at 1 uM (CHEMBL4130560)"

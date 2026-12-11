@@ -35,6 +35,11 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# A panel disease gets learned models only if the panel records at least this
+# many approved therapies for it; with fewer, AUPRC rests on one or two ranks.
+MIN_LEARNED_POSITIVES = 3
+# Extension-tier diseases with learned models (supplement).
+EXTENSION_LEARNED = ("CF",)
 TASKS = f"{BASE}/tempResults/learned_v5_tasks"
 OUT = f"{BASE}/tempResults/pulmobench_v5_learned.json"
 SEEDS = [42, 43, 44, 45, 46]
@@ -92,28 +97,35 @@ def prepare(kg_dir, class_holdout=False):
             row["PulmoKG-noKD"] = row["PulmoKG"]
             common.append(row)
     log(f"common universe: {len(common)}")
+    core = [ab for ab in B4.panel_diseases(panel)
+            if sum(1 for t in panel["therapies"] if t["disease"] == ab
+                   and t["indication_status"] == "approved") >= MIN_LEARNED_POSITIVES]
+    log(f"panel diseases with learned models: {core}")
     os.makedirs(TASKS, exist_ok=True)
     for g in graphs:
         name = lab(g)
         if not hasattr(g, "treats_all"):
             g.treats_all = getattr(g, "treats_any", set())
         _, _, K, T, _ = B4.run_graph(g, panel, ents, DI, DR, GI, hgnc, controls)
-        targets = {"PAH": (K["PB-D-PAH"],
-                           [K[e["panel_id"]] for e in ents if e["abbrev"] == "PAH"
+        targets = {}
+        for ab in core:
+            targets[ab] = (K[f"PB-D-{ab}"],
+                           [K[e["panel_id"]] for e in ents if e["abbrev"] == ab
                             and K[e["panel_id"]] is not None],
-                           {T[t["drug"]] for t in panel["therapies"] if t["disease"] == "PAH"
-                            and t["indication_status"] == "approved" and T[t["drug"]] is not None})}
-        cf_ent = next(e for e in xents if e["abbrev"] == "CF")
-        r = B4.map_disease(g, cf_ent, DI)
-        cf_pos = set()
-        for t in next(d for d in ext["diseases"] if d["abbrev"] == "CF")["therapies"]:
-            m = B4.map_drug(g, DR.by_chembl.get(t["chembl"]), t["name"])
-            if m["key"] is not None:
-                cf_pos.add(m["key"])
-        targets["CF"] = (r["key"], [r["key"]] if r["key"] is not None else [], cf_pos)
+                           {T[t["drug"]] for t in panel["therapies"] if t["disease"] == ab
+                            and t["indication_status"] == "approved" and T[t["drug"]] is not None})
+        for ab in EXTENSION_LEARNED:
+            x_ent = next(e for e in xents if e["abbrev"] == ab)
+            r = B4.map_disease(g, x_ent, DI)
+            x_pos = set()
+            for t in next(d for d in ext["diseases"] if d["abbrev"] == ab)["therapies"]:
+                m = B4.map_drug(g, DR.by_chembl.get(t["chembl"]), t["name"])
+                if m["key"] is not None:
+                    x_pos.add(m["key"])
+            targets[ab] = (r["key"], [r["key"]] if r["key"] is not None else [], x_pos)
         base = g.treats_approved if g.name != "BioKG" else g.treats_any
         for ab, (dmain, dk, pos) in targets.items():
-            if class_holdout and ab != "PAH":
+            if class_holdout and ab not in core:
                 continue
             tag = f"{name}__{ab}" + ("-classout" if class_holdout else "")
             if dmain is None:

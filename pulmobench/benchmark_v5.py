@@ -603,7 +603,11 @@ def run_extension(g, gi, ext, ents, DI, DR, GI, hgnc, MOA, common, MONDO, DOID):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--kg-dir", required=True)
+    ap.add_argument("--output-dir", default=f"{BASE}/tempResults")
     a = ap.parse_args()
+    os.makedirs(a.output_dir, exist_ok=True)
+    output = os.path.join(a.output_dir, os.path.basename(OUT))
+    mapping_output = os.path.join(a.output_dir, os.path.basename(MAP_OUT))
     panel = json.load(open(B4.PANEL))
     ext = json.load(open(EXT))
     ents = B4.disease_entities(panel)
@@ -649,9 +653,11 @@ def main():
         elif lab(g) != "PulmoKG-noKD":
             r["D2_native"] = B4.classify_native(g, DI, MONDO, DOIDO)
         if g.name == "DRKG":
-            k = K["PB-D-IPF"]
-            r["DRKG_druglike_gene_disease_IPF"] = (
-                sum(1 for (x, _) in g.disease_gene_druglike if x == k) if k else None)
+            for ab in B4.panel_diseases(panel):
+                k = K[f"PB-D-{ab}"]
+                if k:
+                    r[f"DRKG_druglike_gene_disease_{ab}"] = sum(
+                        1 for (x, _) in g.disease_gene_druglike if x == k)
         res[lab(g)] = r
         if lab(g) != "PulmoKG-noKD":
             rows_all += rows
@@ -734,16 +740,16 @@ def main():
                "matched_controls": controls, "graphs": res,
                "sensitivity_exclude_label_mappings": sens,
                "downstream": down, "extension": extres},
-              open(OUT, "w"), indent=2, default=str)
+              open(output, "w"), indent=2, default=str)
     cols = ["graph", "kind", "panel_assertion", "canonical_entity", "canonical_id", "graph_id",
             "route", "status", "deprecated_id", "approximate", "label_based", "manual_review",
             "confidence", "reason"]
-    with open(MAP_OUT, "w", newline="") as f:
+    with open(mapping_output, "w", newline="") as f:
         w = csv.writer(f, delimiter="\t")
         w.writerow(cols)
         for r in rows_all + xrows:
             w.writerow([r.get(c, "") for c in cols])
-    log(f"wrote {OUT} and {MAP_OUT} ({len(rows_all) + len(xrows)} rows)")
+    log(f"wrote {output} and {mapping_output} ({len(rows_all) + len(xrows)} rows)")
 
 
 def classify_mesh(g, MS, DOIDO):

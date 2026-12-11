@@ -1,0 +1,6 @@
+cutoff,graph_edges,graph_kept,panel_disease_edges,panel_disease_kept,panel_paths,panel_paths_kept
+0.1,603803,567161,502,352,33,0
+0.2,411385,382988,287,178,33,0
+0.25,331217,304530,219,114,33,0
+0.3,209221,191262,104,69,33,0
+0.5,32114,27614,39,20,25,0

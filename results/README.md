@@ -12,8 +12,12 @@ The files behind every number in the paper.
 - `released/pulmokg_association_nokd_v5.tsv` is the rebuilt gene–disease edge set
   without known-drug evidence (written E_GX^- in the paper), from the same run.
 - `new_computations/` holds the tables added for the preprint, written by
-  `pulmobench/specificity_graph_level.py` and `pulmobench/path_level.py`. Both
-  scripts reproduce these files exactly.
+  `pulmobench/specificity_graph_level.py`, `pulmobench/path_level.py`,
+  `pulmobench/removal_sensitivity_v5.py` and `pulmobench/drkg_gnbr_ablation_v5.py`.
+  Each script reproduces its files exactly. `learned_paired_seeds.csv` is read
+  from `released/pulmobench_v5_learned.json` (per-seed lifts, PulmoKG minus
+  PulmoKG−KD); `nintedanib_kinases_chembl.csv` lists ChEMBL binding measurements
+  for nintedanib, retrieved by hand for Section 7.2.
 
 ## Files
 
@@ -29,6 +33,11 @@ The files behind every number in the paper.
 | `new_computations/path_level_per_therapy.csv` | Path-level tests per therapy and graph |
 | `new_computations/graph_level_shares.csv` | Graph-level shares for the four properties |
 | `new_computations/known_drug_loss_vs_controls.csv` | Share of each disease's gene–disease edges lost to the known-drug ablation, PAH and IPF vs matched controls |
+| `new_computations/gene_level_removal.csv` | Each panel gene and recorded target at the PAH and IPF nodes and subtypes: published score, clinical-precedence score, score without it, kept at 0.25, remaining datasources (Table 14) |
+| `new_computations/threshold_sensitivity.csv` | Known-drug removal at 0.10, 0.20, 0.25, 0.30 and 0.50: edges kept over the whole graph, at the panel disease nodes and on the panel paths (Table 7) |
+| `new_computations/drkg_gnbr_ablation.json` | DRKG with `GNBR::D` and `GNBR::Te` removed: IPF gene–disease pairs, paths and mechanistic lift |
+| `new_computations/learned_paired_seeds.csv` | Learned-model lift per seed on PulmoKG and PulmoKG−KD (Table 10) |
+| `new_computations/nintedanib_kinases_chembl.csv` | ChEMBL binding measurements of nintedanib for HCK, RET and YES1 (Section 7.2) |
 
 ## Paper quantity → file and field
 

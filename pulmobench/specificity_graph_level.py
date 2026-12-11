@@ -36,7 +36,7 @@ def main():
     a = ap.parse_args()
     k = a.kg_dir
 
-    panel = json.load(open(f"{BASE}/pulmobench/panel_v1.2.json"))
+    panel = json.load(open(os.environ.get("PULMOBENCH_PANEL", f"{BASE}/pulmobench/panel_v1.2.json")))
     tstar = {t["id"]: t["targets"] for t in panel["therapies"] if t["targets"]}
     drug, gene = {g: {} for g in GRAPHS}, {g: {} for g in GRAPHS}
     with open(f"{BASE}/tempResults/pulmobench_mapping_v5.tsv") as f:

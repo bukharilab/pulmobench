@@ -61,7 +61,17 @@ import benchmark_v3 as V3
 from xrefs import DiseaseIndex, DrugIndex, GeneIndex, norm
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PANEL = f"{BASE}/pulmobench/panel_v1.2.json"
+# The reference panel is the only disease-specific input. Point
+# PULMOBENCH_PANEL at another panel file of the same shape to evaluate
+# other diseases; the default is the PAH/IPF case-study panel.
+PANEL = os.environ.get("PULMOBENCH_PANEL", f"{BASE}/pulmobench/panel_v1.2.json")
+
+
+def panel_diseases(panel):
+    """Abbreviations of the reference panel's diseases, in panel order.
+    Every per-disease step reads the diseases from here, so a new panel
+    needs no change to the code."""
+    return [d["abbrev"] for d in panel["diseases"]]
 OUT = f"{BASE}/tempResults/pulmobench_v4.json"
 MAP_OUT = f"{BASE}/tempResults/pulmobench_mapping_v4.tsv"
 SEED = 42
@@ -678,9 +688,14 @@ def run_graph(g, panel, ents, DI, DR, GI, hgnc, controls, exclude_label=False):
 
     # ---- D1 ----------------------------------------------------------------
     subs = [e for e in ents if e["kind"] == "disease_subtype"]
+    d1 = {f"{ab}_present": K[f"PB-D-{ab}"] is not None for ab in panel_diseases(panel)}
+    for ab in panel_diseases(panel):
+        sub_ab = [e for e in subs if e["abbrev"] == ab]
+        if sub_ab:
+            d1[f"{ab}_subtypes"] = [sum(1 for e in sub_ab if K[e["panel_id"]] is not None),
+                                    len(sub_ab)]
     out["D1"] = {
-        "PAH_present": K["PB-D-PAH"] is not None, "IPF_present": K["PB-D-IPF"] is not None,
-        "PAH_subtypes": [sum(1 for e in subs if K[e["panel_id"]] is not None), len(subs)],
+        **d1,
         "therapies": [sum(1 for v in T.values() if v is not None), len(T)],
         "genes": [sum(1 for s in panel_genes if Gk[s] is not None), len(panel_genes)]}
 
@@ -731,7 +746,7 @@ def run_graph(g, panel, ents, DI, DR, GI, hgnc, controls, exclude_label=False):
             if any((x, y) in g.disease_gene for x in dkeys(t["disease"]) for y in tg):
                 chain.append(t["drug"])
     gene_rec = {}
-    for ab in ("PAH", "IPF"):
+    for ab in panel_diseases(panel):
         gl = [x["gene"] for x in panel["disease_genes"] if x["disease"] == ab]
         dk = dkeys(ab)
         if not dk:
@@ -758,7 +773,7 @@ def run_graph(g, panel, ents, DI, DR, GI, hgnc, controls, exclude_label=False):
         if x["evidence_category"] == "human_genetics":
             genet.setdefault(x["disease"], set()).add(x["gene"])
     probe = {}
-    for ab in ("PAH", "IPF"):
+    for ab in panel_diseases(panel):
         k = K[f"PB-D-{ab}"]
         if k is None:
             probe[ab] = {"evaluable": False}
@@ -788,7 +803,7 @@ def run_graph(g, panel, ents, DI, DR, GI, hgnc, controls, exclude_label=False):
 
     # ---- D6 ---------------------------------------------------------------
     d6 = {}
-    for ab in ("PAH", "IPF"):
+    for ab in panel_diseases(panel):
         k = K[f"PB-D-{ab}"]
         if k is None:
             d6[ab] = {"evaluable": False, "reason": "disease concept absent from this graph"}
@@ -912,7 +927,7 @@ def downstream(g, gi, panel, ents, K, T, common, treats_attr, rng,
     base = getattr(g, treats_attr)
     gg.treats = base
     res = {}
-    for ab in ("PAH", "IPF"):
+    for ab in panel_diseases(panel):
         if K[f"PB-D-{ab}"] is None:
             res[ab] = {"evaluable": False,
                        "reason": f"{ab} concept absent from {g.name}; ranking is not defined"}

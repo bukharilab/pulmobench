@@ -1,0 +1,58 @@
+disease,gene,ensembl,category,node,node_name,published,recomputed,clinical_precedence,without_kd,kept_025,remaining_sources
+IPF,FGFR1,ENSG00000077782,recorded target of nintedanib,EFO_0000768,idiopathic pulmonary fibrosis,0.5962,0.5962,0.9639,0.0394,False,europepmc=0.32
+IPF,FGFR2,ENSG00000066468,recorded target of nintedanib,EFO_0000768,idiopathic pulmonary fibrosis,0.6057,0.6057,0.9639,0.0714,False,impc=0.52; europepmc=0.26
+IPF,FGFR3,ENSG00000068078,recorded target of nintedanib,EFO_0000768,idiopathic pulmonary fibrosis,0.5989,0.5989,0.9639,0.0478,False,impc=0.37; europepmc=0.10
+IPF,FLT1,ENSG00000102755,recorded target of nintedanib,EFO_0000768,idiopathic pulmonary fibrosis,0.5952,0.5952,0.9639,0.0355,False,europepmc=0.29
+IPF,FLT4,ENSG00000037280,recorded target of nintedanib,EFO_0000768,idiopathic pulmonary fibrosis,0.5895,0.5895,0.9647,0.0107,False,europepmc=0.09
+IPF,KDR,ENSG00000128052,recorded target of nintedanib,EFO_0000768,idiopathic pulmonary fibrosis,0.592,0.592,0.9647,0.0206,False,europepmc=0.17
+IPF,MUC5B,ENSG00000117983,human_genetics,EFO_0000768,idiopathic pulmonary fibrosis,0.6005,0.6005,0.0,0.6005,True,europepmc=0.97; gwas_credible_sets=0.77; genomics_england=0.61; eva=0.44; impc=0.26; expression_atlas=0.02
+IPF,PARN,ENSG00000140694,human_genetics,EFO_0000768,idiopathic pulmonary fibrosis,0.7907,0.7907,0.0,0.7907,True,genomics_england=0.94; eva=0.93; clingen=0.61; uniprot_literature=0.61; uniprot_variants=0.61; europepmc=0.18
+IPF,PDGFRA,ENSG00000134853,recorded target of nintedanib,EFO_0000768,idiopathic pulmonary fibrosis,0.6033,0.6033,0.9639,0.0595,False,impc=0.40; europepmc=0.34
+IPF,PDGFRB,ENSG00000113721,recorded target of nintedanib,EFO_0000768,idiopathic pulmonary fibrosis,0.5976,0.5976,0.9653,0.0415,False,europepmc=0.34
+IPF,RTEL1,ENSG00000258366,human_genetics,EFO_0000768,idiopathic pulmonary fibrosis,0.7339,0.7339,0.0,0.7339,True,genomics_england=0.91; eva=0.87; clingen=0.61; gwas_credible_sets=0.21; europepmc=0.15
+IPF,SFTPA2,ENSG00000185303,human_genetics,EFO_0000768,idiopathic pulmonary fibrosis,0.7269,0.7269,0.0,0.7269,True,genomics_england=0.87; eva=0.87; clingen=0.61; reactome=0.61; impc=0.59; europepmc=0.42
+IPF,SFTPC,ENSG00000168484,human_genetics,EFO_0000768,idiopathic pulmonary fibrosis,0.3894,0.3894,0.0,0.3894,True,eva=0.60; impc=0.52; europepmc=0.52
+IPF,TERT,ENSG00000164362,human_genetics,EFO_0000768,idiopathic pulmonary fibrosis,0.7197,0.7197,0.0,0.7197,True,eva=0.91; gwas_credible_sets=0.79; europepmc=0.70; gene_burden=0.61
+PAH,ABL1,ENSG00000097007,recorded target of imatinib,MONDO_0015924,pulmonary arterial hypertension,0.3995,0.3995,0.6278,0.0635,False,impc=0.45; europepmc=0.30
+PAH,ACVRL1,ENSG00000139567,human_genetics,MONDO_0015924,pulmonary arterial hypertension,0.6153,0.6153,0.0,0.6153,True,europepmc=0.87; eva=0.84; genomics_england=0.61; impc=0.40
+PAH,ACVRL1,ENSG00000139567,human_genetics,MONDO_0017148,heritable pulmonary arterial hypertension,0.4957,0.4957,0.0,0.4957,True,genomics_england=0.76; europepmc=0.26; eva=0.19
+PAH,ATP13A3,ENSG00000133657,human_genetics,MONDO_0015924,pulmonary arterial hypertension,0.6322,0.6322,0.0,0.6322,True,eva=0.81; europepmc=0.73; clingen=0.61; genomics_england=0.61; impc=0.48
+PAH,ATP13A3,ENSG00000133657,human_genetics,MONDO_0017148,heritable pulmonary arterial hypertension,0.3733,0.3733,0.0,0.3733,True,orphanet=0.61; europepmc=0.11
+PAH,BMPR2,ENSG00000204217,human_genetics,EFO_0009054,Pulmonary arterial hypertension associated with congenital heart disease,0.5089,0.5089,0.0,0.5089,True,eva=0.84
+PAH,BMPR2,ENSG00000204217,human_genetics,MONDO_0001999,idiopathic pulmonary arterial hypertension,0.6771,0.6771,0.0,0.6771,True,eva=0.91; genomics_england=0.76; europepmc=0.42; impc=0.33
+PAH,BMPR2,ENSG00000204217,human_genetics,MONDO_0015924,pulmonary arterial hypertension,0.7489,0.7489,0.0,0.7489,True,europepmc=0.98; eva=0.96; genomics_england=0.76; clingen=0.61; impc=0.60
+PAH,BMPR2,ENSG00000204217,human_genetics,MONDO_0017148,heritable pulmonary arterial hypertension,0.5651,0.5651,0.0,0.5651,True,genomics_england=0.76; europepmc=0.74; orphanet=0.61
+PAH,CAV1,ENSG00000105974,human_genetics,MONDO_0015924,pulmonary arterial hypertension,0.44,0.44,0.0,0.44,True,clingen=0.61; europepmc=0.60; impc=0.54; genomics_england=0.38
+PAH,CAV1,ENSG00000105974,human_genetics,MONDO_0017148,heritable pulmonary arterial hypertension,0.4294,0.4294,0.0,0.4294,True,orphanet=0.61; genomics_england=0.38; europepmc=0.12
+PAH,CSF1R,ENSG00000182578,recorded target of seralutinib,MONDO_0015924,pulmonary arterial hypertension,0.3513,0.3513,0.5558,0.053,False,europepmc=0.44
+PAH,EDNRA,ENSG00000151617,recorded target of ambrisentan; recorded target of bosentan; recorded target of macitentan,EFO_0009197,Pulmonary arterial hypertension associated with portal hypertension,0.2743,0.2743,0.4486,0.0056,False,europepmc=0.05
+PAH,EDNRA,ENSG00000151617,recorded target of ambrisentan; recorded target of bosentan; recorded target of macitentan,MONDO_0015924,pulmonary arterial hypertension,0.6147,0.6147,0.9858,0.0602,False,europepmc=0.49
+PAH,EDNRB,ENSG00000136160,recorded target of bosentan; recorded target of macitentan,EFO_0009197,Pulmonary arterial hypertension associated with portal hypertension,0.2729,0.2729,0.4486,0.0,False,
+PAH,EDNRB,ENSG00000136160,recorded target of bosentan; recorded target of macitentan,MONDO_0015924,pulmonary arterial hypertension,0.621,0.621,0.9858,0.0853,False,europepmc=0.70
+PAH,EIF2AK4,ENSG00000128829,human_genetics,MONDO_0001999,idiopathic pulmonary arterial hypertension,0.4789,0.4789,0.0,0.4789,True,genomics_england=0.76; europepmc=0.54
+PAH,EIF2AK4,ENSG00000128829,human_genetics,MONDO_0015924,pulmonary arterial hypertension,0.5486,0.5486,0.0,0.5486,True,europepmc=0.82; eva=0.73; genomics_england=0.61
+PAH,EIF2AK4,ENSG00000128829,human_genetics,MONDO_0017148,heritable pulmonary arterial hypertension,0.5592,0.5592,0.0,0.5592,True,genomics_england=0.76; orphanet=0.61; europepmc=0.31
+PAH,ENG,ENSG00000106991,human_genetics,MONDO_0015924,pulmonary arterial hypertension,0.4516,0.4516,0.0,0.4516,True,eva=0.70; europepmc=0.63; impc=0.44
+PAH,ENG,ENSG00000106991,human_genetics,MONDO_0017148,heritable pulmonary arterial hypertension,0.4678,0.4678,0.0,0.4678,True,genomics_england=0.76; europepmc=0.17
+PAH,GDF2,ENSG00000263761,human_genetics,MONDO_0015924,pulmonary arterial hypertension,0.4546,0.4546,0.0,0.4546,True,europepmc=0.95; clingen=0.61; eva=0.47
+PAH,GDF2,ENSG00000263761,human_genetics,MONDO_0017148,heritable pulmonary arterial hypertension,0.5569,0.5569,0.0,0.5569,True,genomics_england=0.76; orphanet=0.61; europepmc=0.14
+PAH,GUCY1A1,ENSG00000164116,recorded target of riociguat,MONDO_0015924,pulmonary arterial hypertension,0.599,0.599,0.9555,0.0706,False,impc=0.57; europepmc=0.03
+PAH,GUCY1B1,ENSG00000061918,recorded target of riociguat,MONDO_0015924,pulmonary arterial hypertension,0.5823,0.5823,0.9555,0.0044,False,europepmc=0.04
+PAH,KCNK3,ENSG00000171303,human_genetics,MONDO_0015924,pulmonary arterial hypertension,0.5013,0.5013,0.0,0.5013,True,europepmc=0.90; clingen=0.61; genomics_england=0.61; eva=0.47
+PAH,KCNK3,ENSG00000171303,human_genetics,MONDO_0017148,heritable pulmonary arterial hypertension,0.3753,0.3753,0.0,0.3753,True,orphanet=0.61; europepmc=0.17
+PAH,KIT,ENSG00000157404,recorded target of imatinib; recorded target of seralutinib,MONDO_0015924,pulmonary arterial hypertension,0.4186,0.4186,0.6489,0.0954,False,europepmc=0.78
+PAH,PDE5A,ENSG00000138735,recorded target of sildenafil; recorded target of tadalafil,MONDO_0015924,pulmonary arterial hypertension,0.6097,0.6097,0.9761,0.064,False,europepmc=0.53
+PAH,PDGFRA,ENSG00000134853,recorded target of imatinib; recorded target of seralutinib,MONDO_0015924,pulmonary arterial hypertension,0.3431,0.3431,0.5558,0.0201,False,europepmc=0.17
+PAH,PDGFRB,ENSG00000113721,recorded target of imatinib; recorded target of seralutinib,MONDO_0015924,pulmonary arterial hypertension,0.4131,0.4131,0.6489,0.0645,False,impc=0.44; europepmc=0.37
+PAH,PTGIR,ENSG00000160013,recorded target of epoprostenol; recorded target of iloprost; recorded target of selexipag; recorded target of treprostinil,MONDO_0001999,idiopathic pulmonary arterial hypertension,0.5113,0.5113,0.8347,0.014,False,europepmc=0.12
+PAH,PTGIR,ENSG00000160013,recorded target of epoprostenol; recorded target of iloprost; recorded target of selexipag; recorded target of treprostinil,MONDO_0015924,pulmonary arterial hypertension,0.6104,0.6104,0.9864,0.0414,False,europepmc=0.34
+PAH,PTGIR,ENSG00000160013,recorded target of epoprostenol; recorded target of iloprost; recorded target of selexipag; recorded target of treprostinil,MONDO_0017148,heritable pulmonary arterial hypertension,0.259,0.259,0.4258,0.0,False,
+PAH,SMAD9,ENSG00000120693,human_genetics,EFO_0009054,Pulmonary arterial hypertension associated with congenital heart disease,0.296,0.296,0.0,0.296,True,eva=0.49
+PAH,SMAD9,ENSG00000120693,human_genetics,MONDO_0001999,idiopathic pulmonary arterial hypertension,0.4685,0.4685,0.0,0.4685,True,genomics_england=0.76; europepmc=0.20
+PAH,SMAD9,ENSG00000120693,human_genetics,MONDO_0015924,pulmonary arterial hypertension,0.5643,0.5643,0.0,0.5643,True,genomics_england=0.76; clingen=0.61; impc=0.54; europepmc=0.27
+PAH,SMAD9,ENSG00000120693,human_genetics,MONDO_0017148,heritable pulmonary arterial hypertension,0.5571,0.5571,0.0,0.5571,True,genomics_england=0.76; orphanet=0.61; europepmc=0.15
+PAH,SOX17,ENSG00000164736,human_genetics,MONDO_0015924,pulmonary arterial hypertension,0.4875,0.4875,0.0,0.4875,True,europepmc=0.96; clingen=0.61; eva=0.56; gwas_credible_sets=0.37
+PAH,SOX17,ENSG00000164736,human_genetics,MONDO_0017148,heritable pulmonary arterial hypertension,0.4675,0.4675,0.0,0.4675,True,genomics_england=0.76; europepmc=0.16
+PAH,TBX4,ENSG00000121075,human_genetics,EFO_0009054,Pulmonary arterial hypertension associated with congenital heart disease,0.3748,0.3748,0.0,0.3748,True,eva=0.62
+PAH,TBX4,ENSG00000121075,human_genetics,MONDO_0015924,pulmonary arterial hypertension,0.4987,0.4987,0.0,0.4987,True,europepmc=0.78; eva=0.65; clingen=0.61
+PAH,TBX4,ENSG00000121075,human_genetics,MONDO_0017148,heritable pulmonary arterial hypertension,0.3756,0.3756,0.0,0.3756,True,orphanet=0.61; europepmc=0.18
