@@ -18,6 +18,10 @@ St. John's University
 
 Preprint: arXiv (link to be added on posting)
 
+[![Hugging Face benchmark card](https://img.shields.io/badge/Hugging_Face-Benchmark_Card-DAA520?style=for-the-badge)](https://huggingface.co/datasets/BukhariLab/PulmoBench)
+
+The Hugging Face card documents the benchmark and release plan. Code, public panel files and reproducibility materials remain here; no source graph data or benchmark files have been uploaded to Hugging Face.
+
 ---
 
 Knowledge graphs (KGs) are often proposed as the explanation layer for drug
