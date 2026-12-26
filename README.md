@@ -1,6 +1,6 @@
 <p align="center">
-  <img src="figures/PulmoBench%20Network%20Logo.png"
-       alt="PulmoBench" width="500">
+  <img src="logo.svg"
+       alt="PulmoBench" width="630">
 </p>
 
 <h3 align="center">
