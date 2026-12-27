@@ -1,3 +1,5 @@
+> **Part of [RESPOND](https://github.com/bukharilab/RESPOND-Research)** — NIH/NHLBI research on hybrid neuro-symbolic drug repurposing for respiratory disorders. PulmoBench remains an independent benchmark repository with its own artifacts, releases and citation. [Explore the research atlas](https://huggingface.co/spaces/BukhariLab/ResearchAtlas).
+
 <p align="center">
   <img src="logo.svg"
        alt="PulmoBench" width="630">
